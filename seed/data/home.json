@@ -1,0 +1,1165 @@
+{
+ "header": {
+  "vinachem": "/images/Vinachem-New1-01-01.png",
+  "logo": "/images/logo_phanbonmiennam.png",
+  "groupLogos": [
+   "/images/phan-bon-con-o.png",
+   "/images/long-thanh.png",
+   "/images/yogen-mitsuivina-e1766032787120.png"
+  ]
+ },
+ "menu": [
+  {
+   "label": "Giới thiệu",
+   "href": "/gioi-thieu/",
+   "children": [
+    {
+     "label": "Giới thiệu công ty",
+     "href": "/gioi-thieu/gioi-thieu-cong-ty/"
+    },
+    {
+     "label": "Sơ đồ tổ chức",
+     "href": "/gioi-thieu/so-do-to-chuc/"
+    },
+    {
+     "label": "Giải thưởng",
+     "href": "/gioi-thieu/giai-thuong/"
+    },
+    {
+     "label": "Lịch sử hình thành",
+     "href": "/gioi-thieu/lich-su-hinh-thanh/"
+    },
+    {
+     "label": "Thương hiệu Quốc gia",
+     "href": "/gioi-thieu/thuong-hieu-quoc-gia-viet-nam-2026/"
+    },
+    {
+     "label": "Đại lý phân phối",
+     "href": "/gioi-thieu/dai-ly-phan-phoi/"
+    },
+    {
+     "label": "Kỷ yếu 50 năm",
+     "href": "/gioi-thieu/ky-yeu-50-nam/"
+    }
+   ]
+  },
+  {
+   "label": "Sản phẩm-Dịch vụ",
+   "href": "/san-pham-dich-vu/",
+   "children": [
+    {
+     "label": "Phân bón",
+     "href": "/san-pham-dich-vu/phan-bon/"
+    },
+    {
+     "label": "Bao bì",
+     "href": "/san-pham-dich-vu/bao-bi/"
+    },
+    {
+     "label": "Hóa chất",
+     "href": "/san-pham-dich-vu/hoa-chat/"
+    },
+    {
+     "label": "Dịch vụ logistics",
+     "href": "/san-pham-dich-vu/dich-vu-logistics/"
+    }
+   ]
+  },
+  {
+   "label": "Đồng hành cùng nhà Nông",
+   "href": "/dong-hanh-cung-nha-nong",
+   "children": [
+    {
+     "label": "Kỹ thuật canh tác",
+     "href": "/danh-muc-nha-nong/ky-thuat-canh-tac/"
+    },
+    {
+     "label": "Mô hình Phân Bón Miền Nam",
+     "href": "/danh-muc-nha-nong/mo-hinh-phan-bon-mien-nam/"
+    },
+    {
+     "label": "Chương trình đồng hành",
+     "href": "/danh-muc-nha-nong/chuong-trinh-dong-hanh/"
+    },
+    {
+     "label": "Truy xuất nguồn gốc sản phẩm",
+     "href": "/danh-muc-nha-nong/truy-xuat-nguon-goc-san-pham/"
+    }
+   ]
+  },
+  {
+   "label": "Tin tức",
+   "href": "/tin-tuc/",
+   "children": [
+    {
+     "label": "Hoạt động Công ty",
+     "href": "/category/tin-tuc/hoat-dong-cong-ty/"
+    },
+    {
+     "label": "Đảng & Đoàn thể",
+     "href": "/tin-tuc/dang-doan-the/"
+    },
+    {
+     "label": "Tin khuyến mại",
+     "href": "/category/tin-tuc/tin-khuyen-mai/"
+    },
+    {
+     "label": "Thông báo",
+     "href": "/category/tin-tuc/thong-bao/"
+    },
+    {
+     "label": "Hoạt động xã hội",
+     "href": "/tin-tuc/hoat-dong-xa-hoi/"
+    }
+   ]
+  },
+  {
+   "label": "Cổ đông",
+   "href": "/co-dong",
+   "children": []
+  },
+  {
+   "label": "Phát triển bền vững",
+   "href": "/phat-trien-ben-vung/",
+   "children": []
+  },
+  {
+   "label": "Tuyển dụng",
+   "href": "/tuyen-dung/",
+   "children": []
+  },
+  {
+   "label": "Thư viện",
+   "href": "/thu-vien/",
+   "children": []
+  },
+  {
+   "label": "Liên hệ",
+   "href": "/lien-he/",
+   "children": []
+  }
+ ],
+ "banner": [
+  {
+   "image": "/images/LP__4272-Copy-scaled.jpg"
+  }
+ ],
+ "about": {
+  "bg": "/images/home-1-bg.png",
+  "eyebrow": "Công ty Cổ phần Phân Bón Miền Nam",
+  "title": "TỰ HÀO THƯƠNG HIỆU QUỐC GIA VIỆT NAM NĂM 2026",
+  "desc": "Hai sản phẩm “Phân Bón Miền Nam – Nâng tầm nông sản Việt” và “Supe Lân Long Thành” được vinh danh tại Lễ công bố sản phẩm đạt Thương hiệu quốc gia Việt Nam 2026. Đây là niềm tự hào và cũng là trách nhiệm để Công ty tiếp tục đổi mới, nâng cao chất lượng phân bón, đồng hành cùng nhà nông trong sản xuất.",
+  "href": "/phan-bon-mien-nam-tu-hao-thuong-hieu-quoc-gia-2026/",
+  "images": [
+   "/images/Ve-chung-toi.jpg",
+   "/images/ve-chung-toi2.jpg",
+   "/images/ve-chung-toi3.jpg",
+   "/images/ve-chung-toi4-scaled.jpg",
+   "/images/Image_782-2-e1764516488614.jpg"
+  ],
+  "yearsLabel": "Năm hình thành và phát triển (19/4/1976-nay)"
+ },
+ "stats": [
+  {
+   "icon": "/images/icon1.png",
+   "number": "800.000",
+   "plus": true,
+   "label": "Năng lực sản xuất phân bón tấn/năm"
+  },
+  {
+   "icon": "/images/icon2.png",
+   "number": "2.000",
+   "plus": true,
+   "label": "Tỷ đồng Doanh thu"
+  },
+  {
+   "icon": "/images/icon3.png",
+   "number": "500",
+   "plus": true,
+   "label": "Cán bộ công nhân viên"
+  },
+  {
+   "icon": "/images/icon4.png",
+   "number": "05",
+   "plus": false,
+   "label": "04 Đơn vị trực thuộc + 01 Đơn vị liên doanh"
+  }
+ ],
+ "services": [
+  {
+   "title": "Phân bón NPK",
+   "href": "/san-pham-dich-vu/phan-bon/phan-bon-npk/",
+   "image": "/images/ss_1923750416-e1764515728911.jpg",
+   "tag": ""
+  },
+  {
+   "title": "Phân bón hữu cơ",
+   "href": "/san-pham-dich-vu/phan-bon/phan-bon-huu-co/",
+   "image": "/images/ss_380433403.jpg",
+   "tag": ""
+  },
+  {
+   "title": "Phân bón lá",
+   "href": "/san-pham-dich-vu/phan-bon/phan-bon-la/",
+   "image": "/images/Rectangle-2222.png",
+   "tag": ""
+  },
+  {
+   "title": "Phân lân",
+   "href": "/san-pham-dich-vu/phan-bon/phan-lan/",
+   "image": "/images/phan-lan.jpg",
+   "tag": ""
+  },
+  {
+   "title": "Phân đơn các loại",
+   "href": "/san-pham-dich-vu/phan-bon/phan-don-cac-loai/",
+   "image": "/images/phan_nguyen_lieu.png",
+   "tag": ""
+  },
+  {
+   "title": "Phân bón nông nghiệp đô thị",
+   "href": "/san-pham-dich-vu/phan-bon/phan-bon-nong-nghiep-do-thi/",
+   "image": "/images/Image_546.jpg",
+   "tag": "HỮU CƠ, NPK..."
+  },
+  {
+   "title": "Hóa chất",
+   "href": "/san-pham-dich-vu/hoa-chat/",
+   "image": "/images/hoa_chat_cong_nghiep.png",
+   "tag": "AXIT, CHẾ PHẨM..."
+  },
+  {
+   "title": "Bao bì",
+   "href": "/san-pham-dich-vu/bao-bi/",
+   "image": "/images/1-e1764548065554.png",
+   "tag": "PP, PE..."
+  },
+  {
+   "title": "Dịch vụ logistics",
+   "href": "/san-pham-dich-vu/dich-vu-logistics/",
+   "image": "/images/Image_070.jpg",
+   "tag": "Liên hệ"
+  }
+ ],
+ "brands": [
+  {
+   "href": "/san-pham-dich-vu/?_product_brand=phan-bon-con-o",
+   "image": "/images/pb-con-o.png"
+  },
+  {
+   "href": "/san-pham-dich-vu/?_product_brand=supe-lan-long-thanh",
+   "image": "/images/longthanh.png"
+  },
+  {
+   "href": "/san-pham-dich-vu/?_product_brand=phan-bon-con-en-do",
+   "image": "/images/yogen-1.png"
+  }
+ ],
+ "products": [
+  {
+   "href": "/san-pham/sfjc-npk-15-9-1235ste-2/",
+   "image": "/images/24940101-SFJC-BIO-GOLD-GAP-CL-PD20240705_L-1-scaled-e1766904738656.png",
+   "line1": "Phân hữu cơ",
+   "line2": "SFJC BIO-GOLD G.A.P",
+   "alt": "Phân hữu cơ SFJC BIO-GOLD G.A.P",
+   "rows": [
+    {
+     "k": "Chất hữu cơ",
+     "v": "55%"
+    },
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "4%"
+    },
+    {
+     "k": "Tổng axit humic, axit fulvic (C)",
+     "v": "1.8%"
+    },
+    {
+     "k": "Trichoderma spp",
+     "v": "1 x 10<sup>3</sup> CFU/g"
+    },
+    {
+     "k": "Tỷ lệ C/N",
+     "v": "8"
+    },
+    {
+     "k": "pH<sub>H2O</sub>",
+     "v": "6,8"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "30%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/phan-bon-mien-nam-npk-22-4-413ste/",
+   "image": "/images/05185104-NPK-22-4-413STE_L-scaled-e1766904429228.png",
+   "line1": "Phân Bón Miền Nam",
+   "line2": "NPK 22-4-4+13S+TE",
+   "alt": "Phân Bón Miền Nam NPK 22-4-4+13S+TE",
+   "rows": [
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "22%"
+    },
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "4%"
+    },
+    {
+     "k": "Kali hữu hiệu (K<sub>2</sub>O<sub>hh</sub>)",
+     "v": "4%"
+    },
+    {
+     "k": "Lưu huỳnh (S)",
+     "v": "13%"
+    },
+    {
+     "k": "Bo (B)",
+     "v": "150 ppm"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "4%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/phan-bon-mien-nam-npk-22-4-413ste-2/",
+   "image": "/images/05185103_L-600x937.png",
+   "line1": "Phân Bón Miền Nam",
+   "line2": "NPK 22-4-4+13S+TE",
+   "alt": "Phân Bón Miền Nam NPK 22-4-4+13S+TE",
+   "rows": [
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "22%"
+    },
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "4%"
+    },
+    {
+     "k": "Kali hữu hiệu (K<sub>2</sub>O<sub>hh</sub>)",
+     "v": "4%"
+    },
+    {
+     "k": "Lưu huỳnh (S)",
+     "v": "13%"
+    },
+    {
+     "k": "Bo (B)",
+     "v": "150 ppm"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "4%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/phan-huu-co-mina-organic/",
+   "image": "/images/minaorrganicTruoc-600x937.png",
+   "line1": "Phân hữu cơ",
+   "line2": "MINA Organic",
+   "alt": "Phân hữu cơ MINA Organic",
+   "rows": [
+    {
+     "k": "Chất hữu cơ",
+     "v": "75%"
+    },
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "3,3%"
+    },
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "2%"
+    },
+    {
+     "k": "Kali hữu hiệu (K<sub>2</sub>O<sub>hh</sub>)",
+     "v": "2%"
+    },
+    {
+     "k": "Tỷ lệ C/N",
+     "v": "12"
+    },
+    {
+     "k": "pH<sub>H2O</sub>",
+     "v": "5"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "17%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/supe-lan-long-thanh-new-dang-bot/",
+   "image": "/images/30507105-LA569223-SUPER-PHAN-LONG-THANH-PBMN_300_L-scaled-e1766903978317.png",
+   "line1": "Supe Lân Long Thành-New",
+   "line2": "(Dạng bột)",
+   "alt": "Supe Lân Long Thành-New (Dạng bột)",
+   "rows": [
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "16%"
+    },
+    {
+     "k": "Lân tan trong nước (P<sub>2</sub>O<sub>5ht)</sub>",
+     "v": "10%"
+    },
+    {
+     "k": "Canxi (Ca)",
+     "v": "16%"
+    },
+    {
+     "k": "Axit tự do quay về P<sub>2</sub>O<sub>5td</sub>",
+     "v": "4%"
+    },
+    {
+     "k": "Cadimi (Cd)",
+     "v": "12 ppm"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "12%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/lua-xanh-npk-22-14-4te-chuyen-lua-ma-va-de-nhanh/",
+   "image": "/images/29512101_L-600x937.png",
+   "line1": "Lúa Xanh",
+   "line2": "NPK 22-14-4+TE (Chuyên lúa: Mạ và đẻ nhánh)",
+   "alt": "Lúa Xanh NPK 22-14-4+TE (Chuyên lúa: Mạ và đẻ nhánh)",
+   "rows": [
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "22%"
+    },
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "14%"
+    },
+    {
+     "k": "Kali hữu hiệu (K<sub>2</sub>O<sub>hh</sub>)",
+     "v": "4%"
+    },
+    {
+     "k": "Bo (B)",
+     "v": "50 ppm"
+    },
+    {
+     "k": "Kẽm (Zn)",
+     "v": "50 ppm"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "4%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/lua-vang-npk-17-3-20te-chuyen-lua-lam-dong-va-tro-bong/",
+   "image": "/images/29513101_L-600x937.png",
+   "line1": "Lúa Vàng",
+   "line2": "NPK 17-3-20+TE (Chuyên lúa: Làm đòng và trổ bông)",
+   "alt": "Lúa Vàng NPK 17-3-20+TE (Chuyên lúa: Làm đòng và trổ bông)",
+   "rows": [
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "17%"
+    },
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "3%"
+    },
+    {
+     "k": "Kali hữu hiệu (K<sub>2</sub>O<sub>hh</sub>)",
+     "v": "20%"
+    },
+    {
+     "k": "Bo (B)",
+     "v": "50 ppm"
+    },
+    {
+     "k": "Kẽm (Zn)",
+     "v": "50 ppm"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "4%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/phan-bon-mien-nam-bong-lua-nang-suat-vang/",
+   "image": "/images/05127101-Bong-Lua-Nang-Suat-Vang_L-scaled-e1766895233483.png",
+   "line1": "Phân Bón Miền Nam",
+   "line2": "Bông Lúa Năng Suất Vàng",
+   "alt": "Phân Bón Miền Nam Bông Lúa Năng Suất Vàng",
+   "rows": [
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "17%"
+    },
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "3%"
+    },
+    {
+     "k": "Kali hữu hiệu (K<sub>2</sub>O<sub>hh</sub>)",
+     "v": "19%"
+    },
+    {
+     "k": "Bo (B)",
+     "v": "50 ppm"
+    },
+    {
+     "k": "Kẽm (Zn)",
+     "v": "50 ppm"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "4%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/phan-bon-mien-nam-bong-lua-no-bui/",
+   "image": "/images/05116101-Bong-Lua-No-Bui_L-scaled-e1766895287116.png",
+   "line1": "Phân Bón Miền Nam",
+   "line2": "Bông Lúa Nở Bụi",
+   "alt": "Phân Bón Miền Nam Bông Lúa Nở Bụi",
+   "rows": [
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "19%"
+    },
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "13%"
+    },
+    {
+     "k": "Kali hữu hiệu (K<sub>2</sub>O<sub>hh</sub>)",
+     "v": "9%"
+    },
+    {
+     "k": "Lưu huỳnh (S)",
+     "v": "4%"
+    },
+    {
+     "k": "Bo (B)",
+     "v": "100 ppm"
+    },
+    {
+     "k": "Kẽm (Zn)",
+     "v": "100 ppm"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "4%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/phan-bon-mien-nam-npk-20-5-515ste/",
+   "image": "/images/05187101KPMN16A2202-b-Bao-NPK-50kg-20-5-5-15S_L-scaled-e1766896732551.png",
+   "line1": "Phân Bón Miền Nam",
+   "line2": "NPK 20-5-5+15S+TE",
+   "alt": "Phân Bón Miền Nam NPK 20-5-5+15S+TE",
+   "rows": [
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "20%"
+    },
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "5%"
+    },
+    {
+     "k": "Kali hữu hiệu (K<sub>2</sub>O<sub>hh</sub>)",
+     "v": "5%"
+    },
+    {
+     "k": "Lưu huỳnh (S)",
+     "v": "5%"
+    },
+    {
+     "k": "Bo (B)",
+     "v": "100 ppm"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "4%"
+    }
+   ]
+  },
+  {
+   "href": "/sfjc-30507303/",
+   "image": "/images/Supe-Lan-Long-Thanh-2-600x937.png",
+   "line1": "Supe Lân Long Thành-New",
+   "line2": "(Dạng hạt)",
+   "alt": "Supe Lân Long Thành-New (Dạng hạt)",
+   "rows": [
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "16%"
+    },
+    {
+     "k": "Lân tan trong nước (P<sub>2</sub>O<sub>5ht)</sub>",
+     "v": "10%"
+    },
+    {
+     "k": "Canxi (Ca)",
+     "v": "16%"
+    },
+    {
+     "k": "Axit tự do quay về P<sub>2</sub>O<sub>5td</sub>",
+     "v": "4%"
+    },
+    {
+     "k": "Cadimi (Cd)",
+     "v": "12 ppm"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "12%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/phan-bon-huu-co-khoang-yogen-1/",
+   "image": "/images/05199101-Yogen-1-3.3.2.22-HC-CL_L-scaled-e1766895780434.png",
+   "line1": "Phân bón hữu cơ khoáng",
+   "line2": "Yogen 1",
+   "alt": "Phân bón hữu cơ khoáng Yogen 1",
+   "rows": [
+    {
+     "k": "Chất hữu cơ",
+     "v": "22%"
+    },
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "3%"
+    },
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "3%"
+    },
+    {
+     "k": "Kali hữu hiệu (K<sub>2</sub>O<sub>hh</sub>)",
+     "v": "2%"
+    },
+    {
+     "k": "pH<sub>H2O</sub>",
+     "v": "6"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "12%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/phan-bon-mien-nam-kali-mop-61te/",
+   "image": "/images/05195301-Kali-MOP-61TE-Canada-DANG-BOT-50kg-LT-PD20241004_L-scaled-e1766895568638.png",
+   "line1": "Phân Bón Miền Nam",
+   "line2": "KALI MOP 61+TE",
+   "alt": "Phân Bón Miền Nam KALI MOP 61+TE",
+   "rows": [
+    {
+     "k": "Kali hữu hiệu (K<sub>2</sub>O<sub>hh)</sub>",
+     "v": "61%"
+    },
+    {
+     "k": "Sắt (Fe)",
+     "v": "50ppm"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "1%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/phan-bon-mien-nam-nap-eco/",
+   "image": "/images/05119301_L-600x937.png",
+   "line1": "Phân Bón Miền Nam",
+   "line2": "NAP Eco",
+   "alt": "Phân Bón Miền Nam NAP Eco",
+   "rows": [
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "18%"
+    },
+    {
+     "k": "Lân hữu hiệu (P<sub>2</sub>O<sub>5hh)</sub>",
+     "v": "32%"
+    },
+    {
+     "k": "Canxi (Ca)",
+     "v": "1,2%"
+    },
+    {
+     "k": "Chất hữu cơ",
+     "v": "4%"
+    },
+    {
+     "k": "Bo (B)",
+     "v": "50 ppm"
+    },
+    {
+     "k": "Kẽm (Zn)",
+     "v": "50 ppm"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "4%"
+    }
+   ]
+  },
+  {
+   "href": "/san-pham/phan-bon-mien-nam-mua-kho-trung-vi-luong-giai-phap-ca-phe-mua-kho/",
+   "image": "/images/05190301_L-600x937.png",
+   "line1": "Phân Bón Miền Nam",
+   "line2": "MÙA KHÔ TRUNG VI LƯỢNG",
+   "alt": "Phân Bón Miền Nam MÙA KHÔ TRUNG VI LƯỢNG Giải pháp cà phê mùa khô",
+   "rows": [
+    {
+     "k": "Đạm tổng số (N<sub>ts</sub>)",
+     "v": "21%"
+    },
+    {
+     "k": "Lưu huỳnh (S)",
+     "v": "24%"
+    },
+    {
+     "k": "Bo (B)",
+     "v": "2.000 ppm"
+    },
+    {
+     "k": "Kẽm (Zn)",
+     "v": "1.000 ppm"
+    },
+    {
+     "k": "Axit tự do quy về H<sub>2</sub>SO<sub>4</sub>",
+     "v": "1%"
+    },
+    {
+     "k": "Độ ẩm",
+     "v": "1%"
+    }
+   ]
+  }
+ ],
+ "field": {
+  "big": {
+   "href": "/nha-nong/giai-phap-bon-phan-trong-mua-kho/",
+   "title": "GIẢI PHÁP BÓN PHÂN TRONG MÙA KHÔ",
+   "image": "/images/Ca-phe-trong-mua-kho.jpg",
+   "date": "12-11-2020",
+   "desc": "Về khái niệm khí hậu và mùa, chúng ta cần phân biệt vùng khí hậu ôn đới và nhiệt đới, vùng khí hậu ôn đới có 4 mùa, Xuân, Hạ, Thu, Đông còn vùng khí hậu nhiệt đới chỉ hai mùa, nắng và mưa. Việt Nam, miền Bắc có 4 mùa nên là hoàn […]"
+  },
+  "list": [
+   {
+    "href": "/nha-nong/tai-sao-nen-mua-phan-bon-co-nguon-goc-ro-rang/",
+    "title": "Tại sao nên mua phân bón có nguồn gốc rõ ràng",
+    "image": "/images/Image_782-1.jpg",
+    "date": "30-11-2025",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/the-le-chuong-trinh-khuyen-mai-duoc-mua-vang-trung-qua-to-nam-2024/",
+    "title": "Thể lệ Chương trình Khuyến mại ĐƯỢC MÙA VÀNG TRÚNG QUÀ TO năm 2024",
+    "image": "/images/Banner-web.png",
+    "date": "04-06-2024",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-mua/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ PHÊ TRONG MÙA MƯA",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CA-PHE-TRONG-MUA-MUA.png",
+    "date": "15-04-2022",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-mia-duong/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY MÍA ĐƯỜNG",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-MIA-DUONGG.png",
+    "date": "31-03-2022",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-ho-tieu/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY HỒ TIÊU",
+    "image": null,
+    "date": "15-03-2022",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-dua-hau/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY DƯA HẤU",
+    "image": null,
+    "date": "28-02-2022",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-san-khoai-mi/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY SẮN (KHOAI MÌ)",
+    "image": null,
+    "date": "15-02-2022",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-ca-chua/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ CHUA",
+    "image": null,
+    "date": "15-01-2022",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-chanh-day-chanh-leo/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CHANH DÂY (CHANH LEO)",
+    "image": null,
+    "date": "31-12-2021",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-xoai/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY XOÀI",
+    "image": null,
+    "date": "15-12-2021",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-kho/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ PHÊ TRONG MÙA KHÔ",
+    "image": null,
+    "date": "30-11-2021",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-chuoi/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CHUỐI",
+    "image": null,
+    "date": "15-11-2021",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-dieu/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY ĐIỀU",
+    "image": null,
+    "date": "31-10-2021",
+    "desc": ""
+   },
+   {
+    "href": "/nha-nong/phan-bon-mien-nam-voi-cay-nho/",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY NHO",
+    "image": null,
+    "date": "15-10-2021",
+    "desc": ""
+   }
+  ]
+ },
+ "news": [
+  {
+   "title": "Tin mới",
+   "items": [
+    {
+     "href": "/phan-bon-mien-nam-dong-hanh-cung-ca-phe-arabica-son-la-bang-giai-phap-dinh-duong-phu-hop/",
+     "title": "PHÂN BÓN MIỀN NAM – ĐỒNG HÀNH CÙNG CÀ PHÊ ARABICA SƠN LA BẰNG GIẢI PHÁP DINH DƯỠNG PHÙ HỢP",
+     "image": "/images/Banner-Final1.jpg",
+     "date": "",
+     "desc": ""
+    },
+    {
+     "href": "/phan-bon-mien-nam-lam-viec-voi-tap-doan-hoa-chat-viet-nam-ra-soat-ket-qua-nam-2026-xay-dung-ke-hoach-nam-2027/",
+     "title": "PHÂN BÓN MIỀN NAM LÀM VIỆC VỚI TẬP ĐOÀN HOÁ CHẤT VIỆT NAM: RÀ SOÁT KẾT QUẢ NĂM 2026, XÂY DỰNG KẾ HOẠCH NĂM 2027",
+     "image": "/images/1-scaled.jpg",
+     "date": "",
+     "desc": ""
+    },
+    {
+     "href": "/phan-bon-mien-nam-to-chuc-toa-dam-chao-mung-ngay-quoc-te-nam-gioi-19-11/",
+     "title": "PHÂN BÓN MIỀN NAM TỔ CHỨC TỌA ĐÀM CHÀO MỪNG NGÀY QUỐC TẾ NAM GIỚI 19/11",
+     "image": "/images/1795247039716_2967890383946384525_2967890383946384525_c1a22f329d4906486b92b1373de44d80.jpg",
+     "date": "",
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "title": "Tin khuyến mại",
+   "items": [
+    {
+     "href": "/chuong-trinh-khuyen-mai-ap-dung-cho-ba-con-nong-dan-3/",
+     "title": "CHƯƠNG TRÌNH KHUYẾN MẠI ÁP DỤNG CHO BÀ CON NÔNG DÂN",
+     "image": "/images/tangaochonongdan-V2-02.png",
+     "date": "",
+     "desc": ""
+    },
+    {
+     "href": "/chuong-trinh-khuyen-mai-ap-dung-cho-ba-con-nong-dan-2/",
+     "title": "CHƯƠNG TRÌNH KHUYẾN MẠI ÁP DỤNG CHO BÀ CON NÔNG DÂN",
+     "image": "/images/z7898601897470_c8a86fc3191d3c7afd342f4054c88da6.jpg",
+     "date": "",
+     "desc": ""
+    },
+    {
+     "href": "/chuong-trinh-khuyen-mai-ap-dung-cho-ba-con-nong-dan/",
+     "title": "CHƯƠNG TRÌNH KHUYẾN MẠI ÁP DỤNG CHO BÀ CON NÔNG DÂN",
+     "image": "/images/tangaochonongdan-V2.png",
+     "date": "",
+     "desc": ""
+    }
+   ]
+  }
+ ],
+ "shareholders": {
+  "bg": "/images/home-8-bg.jpg",
+  "title": "Quan hệ cổ đông",
+  "desc": "Với sự đổi mới và phát triển mạnh mẽ từ sau khi cổ phần hóa, ngày 01/12/2014, Cổ phiếu của Công ty Cổ phần Phân bón Miền Nam – mã chứng khoán SFG đã chính thức giao dịch trên Sàn giao dịch chứng khoán TP.HCM (HOSE). Hiện tại tổng khối lượng lượng cổ phiếu đang niêm yết trên Sàn giao dịch chứng khoán HOSE là 47.897.333 cổ phiếu",
+  "cards": [
+   {
+    "title": "Báo cáo tài chính",
+    "href": "/co-dong/#bao-cao-tai-chinh",
+    "image": "/images/image-zoom-out.png",
+    "color": "bg-primary-1"
+   },
+   {
+    "title": "Đại hội đồng cổ đông",
+    "href": "/co-dong/#dai-hoi-dong-co-dong",
+    "image": "/images/image-zoom-out-2.png",
+    "color": "bg-primary-2"
+   },
+   {
+    "title": "Báo cáo thường niên",
+    "href": "/co-dong/#bao-cao-thuong-nien",
+    "image": "/images/image-zoom-out-1.png",
+    "color": "bg-primary-3"
+   }
+  ],
+  "docs": [
+   {
+    "year": "Năm 2026",
+    "title": "SFG – Báo cáo tài chính Quý 3.2026 kèm giải trình (VN-EN)",
+    "href": "/co-dong/sfg-bctc-quy-3-2026-kem-giai-trinh-vn-en/",
+    "date": "21/10/2026"
+   },
+   {
+    "year": "Năm 2026",
+    "title": "SFG – Nghi quyet 46/NQ HĐQT – KH SXKD Quy IV.2026",
+    "href": "/co-dong/sfg-nghi-quyet-37-nq-hdqt-khsxkd-quy-iv-2026/",
+    "date": "16/10/2026"
+   },
+   {
+    "year": "Năm 2026",
+    "title": "SFG – Báo cáo tài chính soát xét bán niên 2026",
+    "href": "/co-dong/sfg-bctc-soat-xet-ban-nien-2026/",
+    "date": "07/08/2026"
+   }
+  ]
+ },
+ "sustain": {
+  "bg": "/images/image-1-scaled.jpg",
+  "title": "Phát triển bền vững",
+  "desc": "Phát triển kinh tế luôn gắn liền với trách nhiệm xã hội và hoạt động bảo vệ môi trường. Ba yếu tố then chốt này đóng vai trò nền tảng cho sự phát triển lâu dài, bền vững của Công ty.",
+  "items": [
+   "Báo cáo phát triển bền vững",
+   "Chất lượng làm nền giá trị",
+   "Sức khỏe - An toàn là tiên quyết",
+   "Tuân thủ pháp luật về Bảo vệ môi trường"
+  ]
+ },
+ "why": {
+  "title": "Vì sao chọn chúng tôi",
+  "desc": "Năng lực sản xuất lớn với hơn 800.000 tấn/năm phân bón các loại, đạt doanh thu hơn 2.000 tỷ đồng và hơn 500 cán bộ công nhân viên. Hiện nay, Phân Bón Miền Nam là một trong những Công ty sản xuất phân bón hàng đầu Việt Nam. Công ty có 04 đơn vị trực thuộc và 01 đơn vị liên doanh.",
+  "items": [
+   {
+    "title": "Sản phẩm đa dạng",
+    "desc": "Nhiều dòng sản phẩm, đa dạng các chủng loại, phù hợp với nhiều loại cây trồng, loại đất, khác nhau của Việt Nam.",
+    "image": "/images/image-5.jpg"
+   },
+   {
+    "title": "Công nghệ hiện đại",
+    "desc": "Được sản xuất trên dây chuyền thiết bị hiện đại, sản phẩm đạt chất lượng cao, đáp ứng mọi nhu cầu sử dụng phân bón cho cây trồng.",
+    "image": "/images/congnghe.png"
+   },
+   {
+    "title": "Mạng lưới đại lý rộng",
+    "desc": "Công ty có mạng lưới phân phối phân bón rộng khắp trên toàn quốc và các nước trong khu vực.",
+    "image": "/images/mangluoi-e1765082179406.png"
+   },
+   {
+    "title": "Chất lượng vượt trội",
+    "desc": "Với hơn 49 năm kinh nghiệm trong việc sản xuất, nghiên cứu và phát triển. Sản phẩm phân bón của Công ty luôn đứng đầu về chất lượng.",
+    "image": "/images/image-4.jpg"
+   }
+  ]
+ },
+ "factories": [
+  {
+   "image": "/images/hiephuoc.png",
+   "title": "Nhà máy Phân bón Hiệp Phước",
+   "mapHref": "https://maps.app.goo.gl/fDXjDBDNdEiiEii96",
+   "address": "Lô B2, Khu B, KCN Hiệp Phước, Xã Hiệp Phước, Tp. Hồ Chí Minh, Việt Nam",
+   "phones": [
+    {
+     "label": "(028) 3781 8964",
+     "fax": false
+    },
+    {
+     "label": "(028) 3781 8965",
+     "fax": false
+    }
+   ]
+  },
+  {
+   "image": "/images/longthanh.jpg",
+   "title": "Nhà máy Super Phốt Phát Long Thành",
+   "mapHref": "https://maps.app.goo.gl/GGUcVnPTgcNWwNq7A",
+   "address": "KCN Gò Dầu, Xã Phước Thái, Thành phố Đồng Nai, Việt Nam",
+   "phones": [
+    {
+     "label": "(0251) 3841 792",
+     "fax": false
+    },
+    {
+     "label": "(0251) 3551 188",
+     "fax": true
+    }
+   ]
+  },
+  {
+   "image": "/images/Cuulong.jpg",
+   "title": "Nhà máy Phân bón Cửu Long",
+   "mapHref": "https://maps.app.goo.gl/WQ15DC4Yxgev9PT58",
+   "address": "405 Khóm Tân Thuận, Phường Tân Ngãi, Tỉnh Vĩnh Long, Việt Nam",
+   "phones": [
+    {
+     "label": "(0270) 3822 421 – 3822 910",
+     "fax": false
+    },
+    {
+     "label": "(0270) 3827 945",
+     "fax": true
+    }
+   ]
+  },
+  {
+   "image": "/images/baobi.png",
+   "title": "Nhà máy Sản xuất Bao Bì",
+   "mapHref": "https://maps.app.goo.gl/1UiNMNhhew5Wn4L26",
+   "address": "1578 Lê Khả Phiêu, Ấp 44, Xã Tân Nhựt, Tp. Hồ Chí Minh, Việt Nam",
+   "phones": [
+    {
+     "label": "(028) 3875 0242",
+     "fax": false
+    }
+   ]
+  },
+  {
+   "image": "/images/vpchem-1.png",
+   "title": "Công ty TNHH Hóa chất Chất hóa dẻo VINA",
+   "mapHref": "https://maps.app.goo.gl/f32mgBGRdpnGSHrD9",
+   "address": "KCN Gò Dầu, Xã Phước Thái, Thành phố Đồng Nai",
+   "phones": [
+    {
+     "label": "(0251) 3384 1241",
+     "fax": false
+    },
+    {
+     "label": "(0251) 3384 1230",
+     "fax": true
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "badges": [
+   "/images/iso.jpg",
+   "/images/logo-iso-_638869616592604721.jpg",
+   "/images/vn-clgcao.jpg",
+   "/images/THQG-01-e1791536627606.png",
+   "/images/1-LOGO-Amban.png"
+  ],
+  "social": [
+   {
+    "href": "https://www.facebook.com/@phanbonmiennamSFG",
+    "image": "/images/Facebook-3.png"
+   },
+   {
+    "href": "https://www.youtube.com/@PhanBonMienNamSFG",
+    "image": "/images/Logo-youtube-2.png"
+   },
+   {
+    "href": "https://zalo.me/3442510790715232821",
+    "image": "/images/Icon_of_Zalo.svg.webp"
+   }
+  ],
+  "moit": "/images/bo-cong-thuong.png",
+  "gplay": "/images/google-play-2.png",
+  "appstore": "/images/app-store-2.png",
+  "links": [
+   {
+    "label": "Giới thiệu",
+    "href": "/gioi-thieu"
+   },
+   {
+    "label": "Sản phẩm-Dịch vụ",
+    "href": "/san-pham-dich-vu"
+   },
+   {
+    "label": "Truy xuất nguồn gốc sản phẩm",
+    "href": "#"
+   },
+   {
+    "label": "Phát triển bền vững",
+    "href": "/phat-trien-ben-vung"
+   },
+   {
+    "label": "Cổ đông",
+    "href": "/co-dong"
+   },
+   {
+    "label": "Đảng & Đoàn thể",
+    "href": "/tin-tuc/dang-doan-the"
+   },
+   {
+    "label": "Tin tức",
+    "href": "/tin-tuc"
+   },
+   {
+    "label": "Tuyển dụng",
+    "href": "/Tuyen-dung"
+   },
+   {
+    "label": "Thư viện",
+    "href": "/thu-vien/"
+   },
+   {
+    "label": "Liên hệ",
+    "href": "/lien-he/"
+   },
+   {
+    "label": "Hỏi đáp cùng AI",
+    "href": "/ho-tro"
+   },
+   {
+    "label": "Điều khoản sử dụng",
+    "href": "/dieu-khoan-su-dung"
+   },
+   {
+    "label": "Sitemap",
+    "href": "/sitemap/"
+   }
+  ]
+ },
+ "cta": {
+  "scan": "/images/cta-scan-product.svg"
+ }
+}

@@ -1,0 +1,927 @@
+{
+ "banner": "/images/xectaiongty.jpg",
+ "tabs": [
+  {
+   "id": "tab-26",
+   "label": "Kỹ thuật canh tác",
+   "big": {
+    "slug": "phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-mua",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ PHÊ TRONG MÙA MƯA",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CA-PHE-TRONG-MUA-MUA.png",
+    "date": "15-04-2022",
+    "desc": "1. Cây cà phê và nhu cầu sinh trưởng Khi cây cà phê đã đến tuổi trưởng thành thì sẽ..."
+   },
+   "items": [
+    {
+     "slug": "phan-bon-mien-nam-voi-cay-mia-duong",
+     "title": "PHÂN BÓN MIỀN NAM VỚI CÂY MÍA ĐƯỜNG",
+     "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-MIA-DUONGG.png",
+     "date": "31-03-2022",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-voi-cay-ho-tieu",
+     "title": "PHÂN BÓN MIỀN NAM VỚI CÂY HỒ TIÊU",
+     "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-HO-TIEU.png",
+     "date": "15-03-2022",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-voi-cay-dua-hau",
+     "title": "PHÂN BÓN MIỀN NAM VỚI CÂY DƯA HẤU",
+     "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-DUA-HAU.png",
+     "date": "28-02-2022",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-voi-cay-san-khoai-mi",
+     "title": "PHÂN BÓN MIỀN NAM VỚI CÂY SẮN (KHOAI MÌ)",
+     "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-SAN-KHOAI-MI.png",
+     "date": "15-02-2022",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-voi-cay-ca-chua",
+     "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ CHUA",
+     "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CA-CHUA.png",
+     "date": "15-01-2022",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-voi-cay-chanh-day-chanh-leo",
+     "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CHANH DÂY (CHANH LEO)",
+     "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CHANH-DAY.png",
+     "date": "31-12-2021",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-voi-cay-xoai",
+     "title": "PHÂN BÓN MIỀN NAM VỚI CÂY XOÀI",
+     "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-XOAI.png",
+     "date": "15-12-2021",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-kho",
+     "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ PHÊ TRONG MÙA KHÔ",
+     "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CA-PHE-TRONG-MUA-KHO.png",
+     "date": "30-11-2021",
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "tab-413",
+   "label": "Mô hình Phân Bón Miền Nam",
+   "big": {
+    "slug": "phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-mua",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ PHÊ TRONG MÙA MƯA",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CA-PHE-TRONG-MUA-MUA.png",
+    "date": "15-04-2022",
+    "desc": "1. Cây cà phê và nhu cầu sinh trưởng Khi cây cà phê đã đến tuổi trưởng thành thì sẽ..."
+   },
+   "items": [
+    {
+     "slug": "phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-mua",
+     "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ PHÊ TRONG MÙA MƯA",
+     "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CA-PHE-TRONG-MUA-MUA.png",
+     "date": "15-04-2022",
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "tab-364",
+   "label": "Chương trình đồng hành",
+   "big": {
+    "slug": "the-le-chuong-trinh-khuyen-mai-duoc-mua-vang-trung-qua-to-nam-2024",
+    "title": "Thể lệ Chương trình Khuyến mại ĐƯỢC MÙA VÀNG TRÚNG QUÀ TO năm 2024",
+    "image": "/images/Banner-web.png",
+    "date": "04-06-2024",
+    "desc": "1. Tên chương trình khuyến mại: “ĐƯỢC MÙA VÀNG – TRÚNG QUÀ TO” năm 2024 2. Hàng hóa, dịch vụ..."
+   },
+   "items": [
+    {
+     "slug": "phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-mua",
+     "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ PHÊ TRONG MÙA MƯA",
+     "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CA-PHE-TRONG-MUA-MUA.png",
+     "date": "15-04-2022",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-voi-cay-rau-ho-thap-tu-cai-bap-2",
+     "title": "Phân bón Miền Nam với cây rau họ thập tự (Cải bắp)",
+     "image": "/images/Cai-bap.png",
+     "date": "30-08-2021",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang-tiep-theo-va-het-2",
+     "title": "Phân bón Miền Nam và kỹ thuật canh tác cây khoai lang (Tiếp theo và hết)",
+     "image": "/images/Khoai-lang-cu-1.png",
+     "date": "09-08-2021",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang-2",
+     "title": "Phân bón Miền Nam và kỹ thuật canh tác cây khoai lang",
+     "image": "/images/Khoai-lang-cu.png",
+     "date": "29-07-2021",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long-tiep-theo-va-het-2",
+     "title": "Phân bón Miền Nam và kỹ thuật canh tác cây Thanh long (tiếp theo và hết)",
+     "image": "/images/Hinh-trai-thanh-long-tren-cay.jpg",
+     "date": "20-07-2021",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long-2",
+     "title": "Phân bón Miền Nam và kỹ thuật canh tác cây Thanh long",
+     "image": "/images/Hinh-trai-thanh-long-tren-cay.jpg",
+     "date": "09-07-2021",
+     "desc": ""
+    },
+    {
+     "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-sau-rieng-2",
+     "title": "Phân bón Miền Nam và kỹ thuật canh tác cây sầu riêng",
+     "image": "/images/Cay-trai-sau-rieng.jpg",
+     "date": "02-07-2021",
+     "desc": ""
+    },
+    {
+     "slug": "gia-phan-bon-co-ha-nhiet-trong-qui-ii-2021-2",
+     "title": "Giá phân bón có hạ nhiệt trong quí II/2021",
+     "image": "/images/Bieu-do-phan-bon-7.png",
+     "date": "25-05-2021",
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "tab-419",
+   "label": "Truy xuất nguồn gốc sản phẩm",
+   "big": {
+    "slug": "tai-sao-nen-mua-phan-bon-co-nguon-goc-ro-rang",
+    "title": "Tại sao nên mua phân bón có nguồn gốc rõ ràng",
+    "image": "/images/Image_782-1.jpg",
+    "date": "30-11-2025",
+    "desc": "Chất lượng đảm bảo : Phân bón có nguồn gốc rõ ràng thường được sản xuất theo quy trình kiểm soát..."
+   },
+   "items": [
+    {
+     "slug": "tai-sao-nen-mua-phan-bon-co-nguon-goc-ro-rang",
+     "title": "Tại sao nên mua phân bón có nguồn gốc rõ ràng",
+     "image": "/images/Image_782-1.jpg",
+     "date": "30-11-2025",
+     "desc": ""
+    }
+   ]
+  }
+ ],
+ "pages": [
+  [
+   {
+    "slug": "tai-sao-nen-mua-phan-bon-co-nguon-goc-ro-rang",
+    "title": "Tại sao nên mua phân bón có nguồn gốc rõ ràng",
+    "image": "/images/Image_782-1.jpg",
+    "date": "30-11-2025",
+    "desc": "Chất lượng đảm bảo : Phân bón có nguồn gốc rõ ràng thường được sản xuất theo quy trình kiểm soát chất lượng nghiêm ngặt, đảm bảo cung cấp đầy đủ..."
+   },
+   {
+    "slug": "the-le-chuong-trinh-khuyen-mai-duoc-mua-vang-trung-qua-to-nam-2024",
+    "title": "Thể lệ Chương trình Khuyến mại ĐƯỢC MÙA VÀNG TRÚNG QUÀ TO năm 2024",
+    "image": "/images/Banner-web.png",
+    "date": "04-06-2024",
+    "desc": "1. Tên chương trình khuyến mại: “ĐƯỢC MÙA VÀNG – TRÚNG QUÀ TO” năm 2024 2. Hàng hóa, dịch vụ khuyến mại: Các sản phẩm phân bón NPK có tổng..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-mua",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ PHÊ TRONG MÙA MƯA",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CA-PHE-TRONG-MUA-MUA.png",
+    "date": "15-04-2022",
+    "desc": "1. Cây cà phê và nhu cầu sinh trưởng Khi cây cà phê đã đến tuổi trưởng thành thì sẽ cho ra hoa trái, ở giai đoạn phát triển sinh..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-mia-duong",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY MÍA ĐƯỜNG",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-MIA-DUONGG.png",
+    "date": "31-03-2022",
+    "desc": "1. Giới thiệu chung 1.1. Nguồn gốc Cây mía có tên tiếng Anh là Sugarcane; tên khoa học là Saccharum ssp. thuộc Chi mía (Saccharum) và thuộc họ hòa thảo (Poaceae), lưu..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-ho-tieu",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY HỒ TIÊU",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-HO-TIEU.png",
+    "date": "15-03-2022",
+    "desc": "1. Giới thiệu chung – Nguồn gốc: Hồ tiêu (cây tiêu) tên hoa học là Piper nigrum; là một loài cây thân leo có hoa. Hồ tiêu thuộc họ Hồ tiêu (Piperaceae), trồng chủ yếu..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-dua-hau",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY DƯA HẤU",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-DUA-HAU.png",
+    "date": "28-02-2022",
+    "desc": "1. Giới thiệu chung – Nguồn gốc: Dưa hấu (tên khoa học là Citrullus lanatus) là một loài thực vật thuộc họ Cucurbitaceae, loài thực vật có hoa giống như cây nho có nguồn gốc từ..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-san-khoai-mi",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY SẮN (KHOAI MÌ)",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-SAN-KHOAI-MI.png",
+    "date": "15-02-2022",
+    "desc": "1. Giới thiệu chung 1.1. Nguồn gốc Sắn (hoai mì, củ mì) là cây hàng năm, nhưng cây cũng có thể sống lâu năm. Giống ngắn ngày cho thu hoạch..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-ca-chua",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ CHUA",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CA-CHUA.png",
+    "date": "15-01-2022",
+    "desc": "1. Giới thiệu chung 1.1. Nguồn gốc Cây cà chua tên tiếng Anh là Tomato; Tên khoa học: Lycopersicum esculentum Miller, thuộc họ cà (Solanacea). Cà chua là một loại rau..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-chanh-day-chanh-leo",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CHANH DÂY (CHANH LEO)",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CHANH-DAY.png",
+    "date": "31-12-2021",
+    "desc": "1. Giới thiệu chung 1.1. Nguồn gốc Chanh dây hay chanh leo còn được gọi với tên mắc mát, mát mát, lạc tiên hoa tía (Tên khoa học là Passiflora edulis), là một loài..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-xoai",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY XOÀI",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-XOAI.png",
+    "date": "15-12-2021",
+    "desc": "1. Giới thiệu chung về cây xoài 1.1. Nguồn gốc, đặc điểm đối tượng cây trồng Xoài có tên khoa học là Mangifera Indica L., thuộc họ Anacardiacae, xoài sống..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-kho",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ PHÊ TRONG MÙA KHÔ",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CA-PHE-TRONG-MUA-KHO.png",
+    "date": "30-11-2021",
+    "desc": "1. Giới thiệu chung Cây cà phê có tên khoa học: Coffea sp., thuộc Họ: Rubiaceae; Bộ: Gentianales. Về tỷ lệ diện tích trồng hiện nay phổ biến nhất là cà phê..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-chuoi",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CHUỐI",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CHUOI.png",
+    "date": "15-11-2021",
+    "desc": "1. Giới thiệu chung về cây chuối Chuối tên tiếng anh là Banana, loài cây thuộc chi Musa, họ chuối, cây chính là thân giả; có nguồn gốc từ vùng nhiệt đới ở Đông Nam..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-dieu",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY ĐIỀU",
+    "image": "/images/Phan-bon-Mien-Nam-voi-cay-dieu-dao-lon-hot.png",
+    "date": "31-10-2021",
+    "desc": "1. Giới thiệu chung về cây điều Cây điều hay còn gọi là Đào lộn hột, tên tiếng Anh là Cashew, tên khoa học là Anacardium occidentale L. Điều có nguồn gốc từ vùng..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-nho",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY NHO",
+    "image": "/images/Phan-bon-Mien-Nam-voi-cay-nho.png",
+    "date": "15-10-2021",
+    "desc": "1. Giới thiệu chung về cây nho Nho là một loại cây dạng dây leo thân gỗ, quả mọng nước, phổ biến là các loài cây thân leo thuộc chi Nho (Vitis),..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-ca-rot",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ RỐT",
+    "image": "/images/PHAN-BON-MIEN-NAM-VOI-CAY-CA-ROT.png",
+    "date": "30-09-2021",
+    "desc": "1. Giới thiệu chung về cây cà rốt 1.1. Nguồn gốc Cà rốt là loại cây rau lấy củ, bắt nguồn từ tiếng Pháp là carotte; danh pháp khoa học: Daucus carota subsp. Sativus. Củ cà..."
+   }
+  ],
+  [
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-rau-ho-thap-tu-cai-thao",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY RAU HỌ THẬP TỰ (CẢI THẢO)",
+    "image": "/images/Phan-bon-Mien-Nam-voi-cay-cai-thao.png",
+    "date": "18-09-2021",
+    "desc": "1. Giới thiệu Cải thảo có tên khoa học là Brassicaceae. Đây là phân loài thực vật thuộc họ Cải, có nguồn gốc từ Trung Quốc được người dân ở đây..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-rau-ho-thap-tu-cai-bap",
+    "title": "Phân bón Miền Nam với cây rau họ thập tự (Cải bắp)",
+    "image": "/images/Cai-bap.png",
+    "date": "30-08-2021",
+    "desc": "I. Nguồn gốc và đặc tính sinh lý Cây cải bắp có tên khoa học là Brassica oleracea var. capitata L. (họ Thập tự – Brassicaceae/Cruciferae), còn được gọi là..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-rau-ho-thap-tu-cai-bap-2",
+    "title": "Phân bón Miền Nam với cây rau họ thập tự (Cải bắp)",
+    "image": "/images/Cai-bap.png",
+    "date": "30-08-2021",
+    "desc": "I. Nguồn gốc và đặc tính sinh lý Cây cải bắp có tên khoa học là Brassica oleracea var. capitata L. (họ Thập tự – Brassicaceae/Cruciferae), còn được gọi là..."
+   },
+   {
+    "slug": "hoi-nghi-truc-tuyen-de-xuat-giai-phap-binh-on-thi-truong-phan-bon",
+    "title": "Hội nghị trực tuyến đề xuất giải pháp bình ổn thị trường phân bón",
+    "image": "/images/Hoi-nghi-binh-on-gia-phan-bon-thang-8-nam-2021.jpg",
+    "date": "16-08-2021",
+    "desc": "Ngày 11/8/2021 diễn ra Hội nghị trực tuyến, bàn về bình ổn thị trường phân bón, do Thứ trưởng Bộ Công Thương Trần Quốc Khánh và Thứ trưởng Bộ Nông nghiệp và..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang-tiep-theo-va-het",
+    "title": "Phân bón Miền Nam và kỹ thuật canh tác cây khoai lang (Tiếp theo và hết)",
+    "image": "/images/Khoai-lang-cu-1.png",
+    "date": "09-08-2021",
+    "desc": "3.2. Sâu hại khoai lang (tiếp theo)… 3.2.1. Sâu đục thân (dây, củ) – Sâu non nhỏ tuổi có màu đỏ nhạt sau đó dần chuyển sang màu kem với..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang-tiep-theo-va-het-2",
+    "title": "Phân bón Miền Nam và kỹ thuật canh tác cây khoai lang (Tiếp theo và hết)",
+    "image": "/images/Khoai-lang-cu-1.png",
+    "date": "09-08-2021",
+    "desc": "3.2. Sâu hại khoai lang (tiếp theo)… 3.2.1. Sâu đục thân (dây, củ) – Sâu non nhỏ tuổi có màu đỏ nhạt sau đó dần chuyển sang màu kem với..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang-2",
+    "title": "Phân bón Miền Nam và kỹ thuật canh tác cây khoai lang",
+    "image": "/images/Khoai-lang-cu.png",
+    "date": "29-07-2021",
+    "desc": "Nguồn gốc Khoai lang tên danh pháp là Ipomoea batatas được trồng như là cây trồng trong vườn nhà. Khoai lang thuộc chi Ipomoea, là loài cây thân thảo dạng..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang",
+    "title": "Phân bón Miền Nam và kỹ thuật canh tác cây khoai lang",
+    "image": "/images/Khoai-lang-cu.png",
+    "date": "29-07-2021",
+    "desc": "Nguồn gốc Khoai lang tên danh pháp là Ipomoea batatas được trồng như là cây trồng trong vườn nhà. Khoai lang thuộc chi Ipomoea, là loài cây thân thảo dạng..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long-tiep-theo-va-het-2",
+    "title": "Phân bón Miền Nam và kỹ thuật canh tác cây Thanh long (tiếp theo và hết)",
+    "image": "/images/Hinh-trai-thanh-long-tren-cay.jpg",
+    "date": "20-07-2021",
+    "desc": "B. Bón phân giai đoạn kinh doanh Cách bón xung quanh tán và trụ thanh long B.1 – Bón phân mùa thuận (chính vụ), chia làm 4 lần bón:..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long-tiep-theo-va-het",
+    "title": "Phân bón Miền Nam và kỹ thuật canh tác cây Thanh long (tiếp theo và hết)",
+    "image": "/images/Hinh-trai-thanh-long-tren-cay.jpg",
+    "date": "20-07-2021",
+    "desc": "B. Bón phân giai đoạn kinh doanh Cách bón xung quanh tán và trụ thanh long B.1 – Bón phân mùa thuận (chính vụ), chia làm 4 lần bón:..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-sau-rieng-tiep-theo-va-het",
+    "title": "Phân bón Miền Nam và kỹ thuật canh tác cây sầu riêng (tiếp theo và hết)",
+    "image": "/images/Cay-trai-sau-rieng.jpg",
+    "date": "12-07-2021",
+    "desc": "IV. Kỹ thuật bón phân cho sầu riêng Liều lượng và số lần bón phân theo tuổi cây Tuổi cây Liều lượng (kg/cây/năm) Số lần bón trong năm 1 0,3..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long",
+    "title": "Phân bón Miền Nam và kỹ thuật canh tác cây Thanh long",
+    "image": "/images/Hinh-trai-thanh-long-tren-cay.jpg",
+    "date": "09-07-2021",
+    "desc": "I- Tên gọi và nguồn gốc: Cây thanh long, tên tiếng anh là Dragon fruit – Loài cây được trồng chủ yếu để lấy quả và cũng là tên của..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long-2",
+    "title": "Phân bón Miền Nam và kỹ thuật canh tác cây Thanh long",
+    "image": "/images/Hinh-trai-thanh-long-tren-cay.jpg",
+    "date": "09-07-2021",
+    "desc": "I- Tên gọi và nguồn gốc: Cây thanh long, tên tiếng anh là Dragon fruit – Loài cây được trồng chủ yếu để lấy quả và cũng là tên của..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-sau-rieng-2",
+    "title": "Phân bón Miền Nam và kỹ thuật canh tác cây sầu riêng",
+    "image": "/images/Cay-trai-sau-rieng.jpg",
+    "date": "02-07-2021",
+    "desc": "I- Nguồn gốc Cây Sầu riêng có chi danh pháp khoa học: Durio (tiếng Anh: durian) là một chi thực vật thuộc họ Cẩm quỳ (Malvaceae), được biết đến rộng rãi tại Đông..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-sau-rieng",
+    "title": "Phân bón Miền Nam và kỹ thuật canh tác cây sầu riêng",
+    "image": "/images/Cay-trai-sau-rieng.jpg",
+    "date": "02-07-2021",
+    "desc": "I- Nguồn gốc Cây Sầu riêng có chi danh pháp khoa học: Durio (tiếng Anh: durian) là một chi thực vật thuộc họ Cẩm quỳ (Malvaceae), được biết đến rộng rãi tại Đông..."
+   }
+  ],
+  [
+   {
+    "slug": "gia-phan-bon-co-ha-nhiet-trong-qui-ii-2021-2",
+    "title": "Giá phân bón có hạ nhiệt trong quí II/2021",
+    "image": "/images/Bieu-do-phan-bon-7.png",
+    "date": "25-05-2021",
+    "desc": "Nguyên nhân giá phân bón tăng: Năm 2020, thị trường phân bón Việt Nam chứng kiến sự biến động mạnh trong giá các loại phân bón, đặc biệt là phân..."
+   },
+   {
+    "slug": "gia-phan-bon-co-ha-nhiet-trong-qui-ii-2021",
+    "title": "Giá phân bón có hạ nhiệt trong quí II/2021",
+    "image": "/images/Bieu-do-phan-bon-7.png",
+    "date": "25-05-2021",
+    "desc": "Nguyên nhân giá phân bón tăng: Năm 2020, thị trường phân bón Việt Nam chứng kiến sự biến động mạnh trong giá các loại phân bón, đặc biệt là phân..."
+   },
+   {
+    "slug": "ky-4-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo-va-het-2",
+    "title": "Kỳ 4: Vai trò phân hữu cơ Bio Gold G.A.P trong canh tác nông nghiệp (tiếp theo và hết)",
+    "image": "/images/Bio-Gold-New.png",
+    "date": "30-04-2021",
+    "desc": "7. Những đặc trưng tổng quát của 3 nhóm Humic chính. HUMIN AXIT HUMIC AXIT FULVIC Theo khối lượng phân tử giảm dần 10,000,000 100,000 10,000 Theo khả năng..."
+   },
+   {
+    "slug": "ky-4-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo-va-het",
+    "title": "Kỳ 4: Vai trò phân hữu cơ Bio Gold G.A.P trong canh tác nông nghiệp (tiếp theo và hết)",
+    "image": "/images/Bio-Gold-New.png",
+    "date": "30-04-2021",
+    "desc": "7. Những đặc trưng tổng quát của 3 nhóm Humic chính. HUMIN AXIT HUMIC AXIT FULVIC Theo khối lượng phân tử giảm dần 10,000,000 100,000 10,000 Theo khả năng..."
+   },
+   {
+    "slug": "cong-ty-co-phan-phan-bon-mien-nam-tu-hao-45-nam-nang-tam-nong-san-viet",
+    "title": "Công ty Cổ phần Phân bón Miền Nam: Tự hào 45 năm nâng tầm nông sản Việt",
+    "image": "/images/45.1-1.png",
+    "date": "20-04-2021",
+    "desc": "Công ty Cổ phần Phân bón Miền Nam tổ chức gặp mặt ngày thành lập Công ty. Là một trong những thương hiệu tiêu biểu trong ngành phân bón Việt..."
+   },
+   {
+    "slug": "ky-3-vai-tro-huu-co-bio-gold-g-a-p-voi-canh-tac-nong-nghiep-tiep-theo",
+    "title": "Kỳ 3: Vai trò hữu cơ Bio Gold G.A.P với canh tác nông nghiệp (Tiếp theo)",
+    "image": "/images/Bao-Bio-gold-GAP-1.png",
+    "date": "14-04-2021",
+    "desc": "Quan điểm về sự hình thành mùn * Ngày nay, người ta thống nhất rằng mùn được cấu tạo từ protit, lignin, tanin và những thành phần khác nhau của..."
+   },
+   {
+    "slug": "ky-3-vai-tro-huu-co-bio-gold-g-a-p-voi-canh-tac-nong-nghiep-tiep-theo-2",
+    "title": "Kỳ 3: Vai trò hữu cơ Bio Gold G.A.P với canh tác nông nghiệp (Tiếp theo)",
+    "image": "/images/Bao-Bio-gold-GAP-1.png",
+    "date": "14-04-2021",
+    "desc": "Quan điểm về sự hình thành mùn * Ngày nay, người ta thống nhất rằng mùn được cấu tạo từ protit, lignin, tanin và những thành phần khác nhau của..."
+   },
+   {
+    "slug": "giao-luu-ky-thuat-chu-de-phan-huu-co-bio-gold-g-a-p-2",
+    "title": "Giao Lưu Kỹ Thuật chủ đề: Phân hữu cơ Bio Gold G.A.P",
+    "image": "/images/Bio-O-F-1.png",
+    "date": "01-04-2021",
+    "desc": "“Tầm quan trọng của phân hữu cơ và phân NPK đối với cây trồng” Nhằm hưởng ứng thực hiện theo Quyết định số 885/QĐ-TTg của Thủ tướng Chính phủ ký..."
+   },
+   {
+    "slug": "giao-luu-ky-thuat-chu-de-phan-huu-co-bio-gold-g-a-p",
+    "title": "Giao Lưu Kỹ Thuật chủ đề: Phân hữu cơ Bio Gold G.A.P",
+    "image": "/images/Bio-O-F-1.png",
+    "date": "01-04-2021",
+    "desc": "“Tầm quan trọng của phân hữu cơ và phân NPK đối với cây trồng” Nhằm hưởng ứng thực hiện theo Quyết định số 885/QĐ-TTg của Thủ tướng Chính phủ ký..."
+   },
+   {
+    "slug": "ky-2-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo-2",
+    "title": "Kỳ 2: Vai trò phân hữu cơ Bio-gold G.A.P trong canh tác nông nghiệp (tiếp theo)",
+    "image": "/images/Bao-Bio-gold-GAP.png",
+    "date": "30-03-2021",
+    "desc": "Những nghiên cứu về Hữu cơ, a xít Humic, a xít Fulvic có trong phân bón Bio-gold G.A.P Khái niệm về chất hữu cơ trong đất: Dấu hiệu cơ bản..."
+   },
+   {
+    "slug": "ky-2-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo",
+    "title": "Kỳ 2: Vai trò phân hữu cơ Bio-gold G.A.P trong canh tác nông nghiệp (tiếp theo)",
+    "image": "/images/Bao-Bio-gold-GAP.png",
+    "date": "30-03-2021",
+    "desc": "Những nghiên cứu về Hữu cơ, a xít Humic, a xít Fulvic có trong phân bón Bio-gold G.A.P Khái niệm về chất hữu cơ trong đất: Dấu hiệu cơ bản..."
+   },
+   {
+    "slug": "ky-1-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-2",
+    "title": "Kỳ 1: Vai trò phân hữu cơ Bio-gold G.A.P trong canh tác nông nghiệp",
+    "image": "/images/Bao-Bio-gold-GAP.png",
+    "date": "16-03-2021",
+    "desc": "Hệ quả sử dụng phân bón, thuốc bảo vệ thực vật quá mức Trải qua một thời gian dài về đẩy nhanh tốc độ tăng trưởng kinh tế giữa những..."
+   },
+   {
+    "slug": "ky-1-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep",
+    "title": "Kỳ 1: Vai trò phân hữu cơ Bio-gold G.A.P trong canh tác nông nghiệp",
+    "image": "/images/Bao-Bio-gold-GAP.png",
+    "date": "16-03-2021",
+    "desc": "Hệ quả sử dụng phân bón, thuốc bảo vệ thực vật quá mức Trải qua một thời gian dài về đẩy nhanh tốc độ tăng trưởng kinh tế giữa những..."
+   },
+   {
+    "slug": "bai-5-bo-b-va-vai-tro-doi-voi-cay-trong-tiep-theo-2",
+    "title": "Bài 5: BO (B) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG (Tiếp theo)",
+    "image": "/images/THIEU-BO-1-mot-so-cay-trong.jpg",
+    "date": "11-01-2021",
+    "desc": "5. Mối tương hỗ giữa B và các nguyên tố dinh dưỡng khác: – Khi lạm dụng Bo bón với lượng cao, dẫn đến sự giảm hấp thu của Zn,..."
+   },
+   {
+    "slug": "bai-5-bo-b-va-vai-tro-doi-voi-cay-trong-tiep-theo",
+    "title": "Bài 5: BO (B) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG (Tiếp theo)",
+    "image": "/images/THIEU-BO-1-mot-so-cay-trong.jpg",
+    "date": "11-01-2021",
+    "desc": "5. Mối tương hỗ giữa B và các nguyên tố dinh dưỡng khác: – Khi lạm dụng Bo bón với lượng cao, dẫn đến sự giảm hấp thu của Zn,..."
+   }
+  ],
+  [
+   {
+    "slug": "gia-nong-san-ca-phe-dau-tuan-nam-2021-2",
+    "title": "GIÁ NÔNG SẢN – CÀ PHÊ ĐẦU TUẦN NĂM 2021",
+    "image": "/images/P-tin-thi-truong-images-2.png",
+    "date": "06-01-2021",
+    "desc": "Giá cà phê tuần đầu của tháng 01 năm 2021 1/ Tình hình thị trường cà phê thế giới: Do Vương quốc Anh và các nước lớn ở Châu Âu tuyên bố..."
+   },
+   {
+    "slug": "gia-nong-san-ca-phe-dau-tuan-nam-2021",
+    "title": "GIÁ NÔNG SẢN – CÀ PHÊ ĐẦU TUẦN NĂM 2021",
+    "image": "/images/P-tin-thi-truong-images-2.png",
+    "date": "06-01-2021",
+    "desc": "Giá cà phê tuần đầu của tháng 01 năm 2021 1/ Tình hình thị trường cà phê thế giới: Do Vương quốc Anh và các nước lớn ở Châu Âu tuyên bố..."
+   },
+   {
+    "slug": "bai-5-bo-b-va-vai-tro-doi-voi-cay-trong",
+    "title": "Bài 5: BO (B) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG",
+    "image": "/images/THIEU-BO-1-mot-so-cay-trong.jpg",
+    "date": "05-01-2021",
+    "desc": "Bo ở dạng kim loại 1. Khái quát về nguyên tố Bo Bo (bắt nguồn từ từ tiếng Pháp bore /bɔʁ/) là tên một nguyên tố hóa học trong bảng tuần hoàn nguyên tố có ký hiệu B và số..."
+   },
+   {
+    "slug": "bai-5-bo-b-va-vai-tro-doi-voi-cay-trong-2",
+    "title": "Bài 5: BO (B) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG",
+    "image": "/images/THIEU-BO-1-mot-so-cay-trong.jpg",
+    "date": "05-01-2021",
+    "desc": "Bo ở dạng kim loại 1. Khái quát về nguyên tố Bo Bo (bắt nguồn từ từ tiếng Pháp bore /bɔʁ/) là tên một nguyên tố hóa học trong bảng tuần hoàn nguyên tố có ký hiệu B và số..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-cao-su",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CAO SU",
+    "image": "/images/Trut-mu-cao-su.jpg",
+    "date": "30-12-2020",
+    "desc": "1. Nguồn gốc và đặc tính của cây cao su: Cao su (danh pháp khoa học: Hevea brasiliensis), là một loài cây thân gỗ thuộc về họ Đại kích (Euphorbiaceae)..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-cao-su-2",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY CAO SU",
+    "image": "/images/Trut-mu-cao-su.jpg",
+    "date": "30-12-2020",
+    "desc": "1. Nguồn gốc và đặc tính của cây cao su: Cao su (danh pháp khoa học: Hevea brasiliensis), là một loài cây thân gỗ thuộc về họ Đại kích (Euphorbiaceae)..."
+   },
+   {
+    "slug": "kem-zn-va-vai-tro-doi-voi-cay-trong-tiep-theo",
+    "title": "KẼM (Zn) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG (Tiếp theo)",
+    "image": "/images/cay-hien-tuong-vang-la-thieu-kem-Zn-1.jpg",
+    "date": "29-12-2020",
+    "desc": "Mối quan hệ kẽm và các yếu tố khác (Tiếp theo) Về vai trò trong dinh dưỡng cây trồng, kẽm ảnh hưởng đến sinh tổng hợp axit indol acetic; là..."
+   },
+   {
+    "slug": "kem-zn-va-vai-tro-doi-voi-cay-trong-tiep-theo-2",
+    "title": "KẼM (Zn) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG (Tiếp theo)",
+    "image": "/images/cay-hien-tuong-vang-la-thieu-kem-Zn-1.jpg",
+    "date": "29-12-2020",
+    "desc": "Mối quan hệ kẽm và các yếu tố khác (Tiếp theo) Về vai trò trong dinh dưỡng cây trồng, kẽm ảnh hưởng đến sinh tổng hợp axit indol acetic; là..."
+   },
+   {
+    "slug": "bai-5-kem-zn-va-vai-tro-doi-voi-cay-trong-2",
+    "title": "Bài 5: KẼM (Zn) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG",
+    "image": "/images/cay-hien-tuong-vang-la-thieu-kem-Zn.jpg",
+    "date": "24-12-2020",
+    "desc": "Vai trò của kẽm ( Zn ) đối với cây trồng Kẽm trong đất và nguyên nhân mất kẽm: Kẽm là một nguyên tố kim loại chuyển tiếp, ký hiệu là Zn, là nguyên..."
+   },
+   {
+    "slug": "bai-5-kem-zn-va-vai-tro-doi-voi-cay-trong",
+    "title": "Bài 5: KẼM (Zn) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG",
+    "image": "/images/cay-hien-tuong-vang-la-thieu-kem-Zn.jpg",
+    "date": "24-12-2020",
+    "desc": "Vai trò của kẽm ( Zn ) đối với cây trồng Kẽm trong đất và nguyên nhân mất kẽm: Kẽm là một nguyên tố kim loại chuyển tiếp, ký hiệu là Zn, là nguyên..."
+   },
+   {
+    "slug": "anh-huong-dich-covid-19-den-thi-truong-phan-bon-ra-sao",
+    "title": "Ảnh hưởng Dịch Covid-19 đến thị trường phân bón ra sao?",
+    "image": "/images/Nhap-khau-phan-bon-4.png",
+    "date": "22-12-2020",
+    "desc": "Đại dịch Covid-19 đã ảnh hưởng đến thị trường phân bón theo một cách riêng. Đó là giá mỗi loại phân bón và ở mỗi thị trường có diễn biến..."
+   },
+   {
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac-tiep-theo",
+    "title": "CÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC (Tiếp theo)",
+    "image": "/images/Ca-phe-trong-mua-kho.jpg",
+    "date": "21-12-2020",
+    "desc": "4– Triệu chứng thiếu hụt dinh dưỡng ở cây cà phê: – Thiếu đạm: Cây sinh trưởng, phát triển kém, thấp cây, ít cành, ít chồi mới, lá nhỏ, mép lá..."
+   },
+   {
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac-tiep-theo-2",
+    "title": "CÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC (Tiếp theo)",
+    "image": "/images/Ca-phe-trong-mua-kho.jpg",
+    "date": "21-12-2020",
+    "desc": "4– Triệu chứng thiếu hụt dinh dưỡng ở cây cà phê: – Thiếu đạm: Cây sinh trưởng, phát triển kém, thấp cây, ít cành, ít chồi mới, lá nhỏ, mép lá..."
+   },
+   {
+    "slug": "vai-tro-cua-dong-cu-voi-cay-trong-tiep-theo-2",
+    "title": "VAI TRÒ CỦA ĐỒNG (Cu) VỚI CÂY TRỒNG (Tiếp theo)",
+    "image": "/images/CuSO4-tinh-chat-cua-dong-03-1.jpg",
+    "date": "18-12-2020",
+    "desc": "* Biểu hiện của dư thừa Đồng (ngộ độc Đồng) Cây trồng sinh trưởng chậm và úa lá trong dung dịch Đồng 8 mM, 12 mM Đồng dư thừa là..."
+   },
+   {
+    "slug": "vai-tro-cua-dong-cu-voi-cay-trong-tiep-theo",
+    "title": "VAI TRÒ CỦA ĐỒNG (Cu) VỚI CÂY TRỒNG (Tiếp theo)",
+    "image": "/images/CuSO4-tinh-chat-cua-dong-03-1.jpg",
+    "date": "18-12-2020",
+    "desc": "* Biểu hiện của dư thừa Đồng (ngộ độc Đồng) Cây trồng sinh trưởng chậm và úa lá trong dung dịch Đồng 8 mM, 12 mM Đồng dư thừa là..."
+   }
+  ],
+  [
+   {
+    "slug": "hiep-dinh-evfta-co-hoi-cho-nganh-nong-nghiep-viet-nam",
+    "title": "Hiệp định EVFTA, cơ hội cho ngành nông nghiệp Việt Nam",
+    "image": "/images/HIEP-DINH-EVFTA-2.jpg",
+    "date": "16-12-2020",
+    "desc": "Tham gia hàng loạt Hiệp định Thương mại tự do, trong đó có Hiệp định Thương mại tự do Việt Nam – EU (EVFTA) đã mở ra nhiều cơ hội..."
+   },
+   {
+    "slug": "hiep-dinh-evfta-co-hoi-cho-nganh-nong-nghiep-viet-nam-2",
+    "title": "Hiệp định EVFTA, cơ hội cho ngành nông nghiệp Việt Nam",
+    "image": "/images/HIEP-DINH-EVFTA-2.jpg",
+    "date": "16-12-2020",
+    "desc": "Tham gia hàng loạt Hiệp định Thương mại tự do, trong đó có Hiệp định Thương mại tự do Việt Nam – EU (EVFTA) đã mở ra nhiều cơ hội..."
+   },
+   {
+    "slug": "bai-5-vai-tro-cua-dong-cu-voi-cay-trong-2",
+    "title": "Bài 5: VAI TRÒ CỦA ĐỒNG (Cu) VỚI CÂY TRỒNG",
+    "image": "/images/CuSO4-tinh-chat-cua-dong-03-1.jpg",
+    "date": "15-12-2020",
+    "desc": "ĐỒNG (Cu) VÀ VAI TRÒ DINH DƯỠNG VỚI CÂY TRỒNG Đồng là nguyên tố hóa học trong bảng tuần hoàn nguyên tố có ký hiệu là Cu và số nguyên tử bằng nguyên tử khối bằng 64...."
+   },
+   {
+    "slug": "bai-5-vai-tro-cua-dong-cu-voi-cay-trong",
+    "title": "Bài 5: VAI TRÒ CỦA ĐỒNG (Cu) VỚI CÂY TRỒNG",
+    "image": "/images/CuSO4-tinh-chat-cua-dong-03-1.jpg",
+    "date": "15-12-2020",
+    "desc": "ĐỒNG (Cu) VÀ VAI TRÒ DINH DƯỠNG VỚI CÂY TRỒNG Đồng là nguyên tố hóa học trong bảng tuần hoàn nguyên tố có ký hiệu là Cu và số nguyên tử bằng nguyên tử khối bằng 64...."
+   },
+   {
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac",
+    "title": "CÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC",
+    "image": "/images/Ca-phe-trong-mua-kho.jpg",
+    "date": "11-12-2020",
+    "desc": "Cây cà phê và nguồn gốc di thực: Cây cà phê lần dầu tiên đưa vào Việt Nam từ năm 1897 và được trồng thử từ năm 1888...."
+   },
+   {
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac-2",
+    "title": "CÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC",
+    "image": "/images/Ca-phe-trong-mua-kho.jpg",
+    "date": "11-12-2020",
+    "desc": "Cây cà phê và nguồn gốc di thực: Cây cà phê lần dầu tiên đưa vào Việt Nam từ năm 1897 và được trồng thử từ năm 1888...."
+   },
+   {
+    "slug": "bai-5-vi-luong-sat-fe-doi-voi-cay-trong",
+    "title": "Bài 5: VI LƯỢNG SẮT (Fe) ĐỐI VỚI CÂY TRỒNG",
+    "image": "/images/EDTA-Chelated-IRON-EDTA-Fe-13-.jpg",
+    "date": "09-12-2020",
+    "desc": "Bài 5: Vi lượng đối với cây trồng 5.1 Vi lượng sắt (Fe): Sắt trong cây trồng Rễ cây hấp thu sắt chủ yếu ở hai dạng Fe2+và Fe3+ + Dạng..."
+   },
+   {
+    "slug": "bai-5-vi-luong-sat-fe-doi-voi-cay-trong-2",
+    "title": "Bài 5: VI LƯỢNG SẮT (Fe) ĐỐI VỚI CÂY TRỒNG",
+    "image": "/images/EDTA-Chelated-IRON-EDTA-Fe-13-.jpg",
+    "date": "09-12-2020",
+    "desc": "Bài 5: Vi lượng đối với cây trồng 5.1 Vi lượng sắt (Fe): Sắt trong cây trồng Rễ cây hấp thu sắt chủ yếu ở hai dạng Fe2+và Fe3+ + Dạng..."
+   },
+   {
+    "slug": "silic-va-vai-tro-dinh-duong-voi-voi-cay-trong-tiep-theo-2",
+    "title": "SILIC VÀ VAI TRÒ DINH DƯỠNG VỚI VỚI CÂY TRỒNG (Tiếp theo)",
+    "image": "/images/Nhom-phan-bon-trung-luong.jpg",
+    "date": "07-12-2020",
+    "desc": "2.4. Vai trò của Si đối với đời sống của cây (tiếp theo) Cây trồng đáp ứng với Si quan trọng nhất là lúa, có mối tương quan chặt giữa hàm..."
+   },
+   {
+    "slug": "silic-va-vai-tro-dinh-duong-voi-voi-cay-trong-tiep-theo",
+    "title": "SILIC VÀ VAI TRÒ DINH DƯỠNG VỚI VỚI CÂY TRỒNG (Tiếp theo)",
+    "image": "/images/Nhom-phan-bon-trung-luong.jpg",
+    "date": "07-12-2020",
+    "desc": "2.4. Vai trò của Si đối với đời sống của cây (tiếp theo) Cây trồng đáp ứng với Si quan trọng nhất là lúa, có mối tương quan chặt giữa hàm..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-an-trai-2",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY ĂN TRÁI",
+    "image": "/images/giong-cay-an-qua.jpg",
+    "date": "04-12-2020",
+    "desc": "Sử dụng phân bón cho cây ăn trái như thế nào cho hợp lý? 1.1 Con đường hấp thu dinh dưỡng của cây trồng: Cây trồng nói chung và cây..."
+   },
+   {
+    "slug": "phan-bon-mien-nam-voi-cay-an-trai",
+    "title": "PHÂN BÓN MIỀN NAM VỚI CÂY ĂN TRÁI",
+    "image": "/images/giong-cay-an-qua.jpg",
+    "date": "04-12-2020",
+    "desc": "Sử dụng phân bón cho cây ăn trái như thế nào cho hợp lý? 1.1 Con đường hấp thu dinh dưỡng của cây trồng: Cây trồng nói chung và cây..."
+   },
+   {
+    "slug": "gia-phan-bon-ra-sao-khi-ap-thue-gia-tri-gia-tang-vao-nam-2021-2",
+    "title": "GIÁ PHÂN BÓN RA SAO KHI ÁP THUẾ GIÁ TRỊ GIA TĂNG VÀO NĂM 2021",
+    "image": "/images/Tieu-thu-PHAN-BON-4.png",
+    "date": "03-12-2020",
+    "desc": "Giá phân bón sẽ giảm khi áp thuế suất giá trị gia tăng 5% Theo Báo cáo đánh giá tác động của Bộ Tài chính, việc chuyển phân bón sang..."
+   },
+   {
+    "slug": "gia-phan-bon-ra-sao-khi-ap-thue-gia-tri-gia-tang-vao-nam-2021",
+    "title": "GIÁ PHÂN BÓN RA SAO KHI ÁP THUẾ GIÁ TRỊ GIA TĂNG VÀO NĂM 2021",
+    "image": "/images/Tieu-thu-PHAN-BON-4.png",
+    "date": "03-12-2020",
+    "desc": "Giá phân bón sẽ giảm khi áp thuế suất giá trị gia tăng 5% Theo Báo cáo đánh giá tác động của Bộ Tài chính, việc chuyển phân bón sang..."
+   },
+   {
+    "slug": "bai-4-silic-va-vai-tro-dinh-duong-voi-cay-trong-2",
+    "title": "Bài 4: SILIC VÀ VAI TRÒ DINH DƯỚNG VỚI CÂY TRỒNG",
+    "image": "/images/SILIC.jpg",
+    "date": "01-12-2020",
+    "desc": "VAI TRÒ CỦA SILIC ĐỐI VỚI CÂY TRỒNG 1. Si TRONG ĐẤT . Si tổng số Trong vỏ quá đất, Si là nguyên tố phổ biến thứ 2 sau oxy,..."
+   }
+  ],
+  [
+   {
+    "slug": "bai-4-silic-va-vai-tro-dinh-duong-voi-cay-trong",
+    "title": "Bài 4: SILIC VÀ VAI TRÒ DINH DƯỚNG VỚI CÂY TRỒNG",
+    "image": "/images/SILIC.jpg",
+    "date": "01-12-2020",
+    "desc": "VAI TRÒ CỦA SILIC ĐỐI VỚI CÂY TRỒNG 1. Si TRONG ĐẤT . Si tổng số Trong vỏ quá đất, Si là nguyên tố phổ biến thứ 2 sau oxy,..."
+   },
+   {
+    "slug": "bai-4-ma-gie-va-vai-tro-dinh-duong-trong-cay-trong-2",
+    "title": "Bài 4: MA GIÊ VÀ VAI TRÒ DINH DƯỠNG TRONG CÂY TRỒNG",
+    "image": "/images/Bot-Oxit-Magie.jpg",
+    "date": "27-11-2020",
+    "desc": "Magiê (hay ma-nhê) có ký hiệu hóa học là Mg. Từ lâu người ta đã xếp Mg vào nhóm chất dinh dưỡng trung lượng gồm Ma giê (Mg); can xi (Ca); lưu..."
+   },
+   {
+    "slug": "bai-4-ma-gie-va-vai-tro-dinh-duong-trong-cay-trong",
+    "title": "Bài 4: MA GIÊ VÀ VAI TRÒ DINH DƯỠNG TRONG CÂY TRỒNG",
+    "image": "/images/Bot-Oxit-Magie.jpg",
+    "date": "27-11-2020",
+    "desc": "Magiê (hay ma-nhê) có ký hiệu hóa học là Mg. Từ lâu người ta đã xếp Mg vào nhóm chất dinh dưỡng trung lượng gồm Ma giê (Mg); can xi (Ca); lưu..."
+   },
+   {
+    "slug": "suc-khoe-dat-van-de-can-doi-vo-co-huu-co-tranh-cuc-doan-2",
+    "title": "SỨC KHỎE ĐẤT, VẤN ĐỀ CÂN ĐỐI VÔ CƠ – HỮU CƠ, TRÁNH CỰC ĐOAN",
+    "image": "/images/Bao-npk-15-15-15-te.png",
+    "date": "25-11-2020",
+    "desc": "Đối với phân bón hữu cơ ở Việt Nam, chúng ta có từ 5 nguồn chính: – Phân hữu cơ sản xuất công nghiệp (hữu cơ sinh học, hữu cơ vi..."
+   },
+   {
+    "slug": "suc-khoe-dat-van-de-can-doi-vo-co-huu-co-tranh-cuc-doan",
+    "title": "SỨC KHỎE ĐẤT, VẤN ĐỀ CÂN ĐỐI VÔ CƠ – HỮU CƠ, TRÁNH CỰC ĐOAN",
+    "image": "/images/Bao-npk-15-15-15-te.png",
+    "date": "25-11-2020",
+    "desc": "Đối với phân bón hữu cơ ở Việt Nam, chúng ta có từ 5 nguồn chính: – Phân hữu cơ sản xuất công nghiệp (hữu cơ sinh học, hữu cơ vi..."
+   },
+   {
+    "slug": "mua-vu-gieo-cay-va-bon-phan-npk-cho-cay-lua",
+    "title": "MÙA VỤ GIEO CẤY VÀ BÓN PHÂN NPK CHO CÂY LÚA",
+    "image": "/images/may-gat-lua.jpg",
+    "date": "24-11-2020",
+    "desc": "Việt Nam thuộc khu vực Đông Nam Á, có nền văn minh lúa nước cách nay 10.000 năm trước Công Nguyên. Thập kỷ 70-80, khái niệm bón phân NPK hầu..."
+   },
+   {
+    "slug": "mua-vu-gieo-cay-va-bon-phan-npk-cho-cay-lua-2",
+    "title": "MÙA VỤ GIEO CẤY VÀ BÓN PHÂN NPK CHO CÂY LÚA",
+    "image": "/images/may-gat-lua.jpg",
+    "date": "24-11-2020",
+    "desc": "Việt Nam thuộc khu vực Đông Nam Á, có nền văn minh lúa nước cách nay 10.000 năm trước Công Nguyên. Thập kỷ 70-80, khái niệm bón phân NPK hầu..."
+   },
+   {
+    "slug": "bai-4-trung-luong-canxi-va-vai-tro-dinh-duong-doi-voi-cay-trong-2",
+    "title": "Bài 4: TRUNG LƯỢNG CANXI VÀ VAI TRÒ DINH DƯỠNG ĐỐI VỚI CÂY TRỒNG",
+    "image": "/images/Oxit-canxi.jpg",
+    "date": "16-11-2020",
+    "desc": "CALCIUM Ký hiệu: Ca Phương pháp phân tích: TCVN1078:1999 Canxi là kim loại màu xám bạc, mềm được điều chế bằng phương pháp điện phân từ fluorua canxi. Nó cháy..."
+   },
+   {
+    "slug": "bai-4-trung-luong-canxi-va-vai-tro-dinh-duong-doi-voi-cay-trong",
+    "title": "Bài 4: TRUNG LƯỢNG CANXI VÀ VAI TRÒ DINH DƯỠNG ĐỐI VỚI CÂY TRỒNG",
+    "image": "/images/Oxit-canxi.jpg",
+    "date": "16-11-2020",
+    "desc": "CALCIUM Ký hiệu: Ca Phương pháp phân tích: TCVN1078:1999 Canxi là kim loại màu xám bạc, mềm được điều chế bằng phương pháp điện phân từ fluorua canxi. Nó cháy..."
+   },
+   {
+    "slug": "giai-phap-bon-phan-trong-mua-kho",
+    "title": "GIẢI PHÁP BÓN PHÂN TRONG MÙA KHÔ",
+    "image": "/images/Ca-phe-trong-mua-kho.jpg",
+    "date": "12-11-2020",
+    "desc": "Về khái niệm khí hậu và mùa, chúng ta cần phân biệt vùng khí hậu ôn đới và nhiệt đới, vùng khí hậu ôn đới có 4 mùa, Xuân,..."
+   },
+   {
+    "slug": "vai-tro-dinh-duong-cua-luu-huynh-trong-cay-trong-tiep-theo",
+    "title": "VAI TRÒ DINH DƯỠNG CỦA LƯU HUỲNH TRONG CÂY TRỒNG (Tiếp theo)",
+    "image": "/images/luu-huynh-BOT.jpeg",
+    "date": "11-11-2020",
+    "desc": "TÁC DỤNG CỦA LƯU HUỲNH ĐỐI VỚI CÂY TRỒNG: * LƯU HUỲNH TRONG ĐẤT CANH TÁC: Lượng lưu huỳnh bị mất đi sau mỗi vụ trồng trọt dao động trong..."
+   },
+   {
+    "slug": "phat-trien-nong-nghiep-huu-co-2",
+    "title": "PHÁT TRIỂN NÔNG NGHIỆP HỮU CƠ",
+    "image": "/images/Lua-chin-7-scaled-1.jpg",
+    "date": "03-11-2020",
+    "desc": "Chiều 2/11, Bộ Nông nghiệp và Phát triển nông thôn tổ chức hội nghị “Triển khai Đề án Phát triển nông nghiệp hữu cơ giai đoạn 2020-2030”. Theo Thứ trưởng..."
+   },
+   {
+    "slug": "phat-trien-nong-nghiep-huu-co",
+    "title": "PHÁT TRIỂN NÔNG NGHIỆP HỮU CƠ",
+    "image": "/images/Lua-chin-7-scaled-1.jpg",
+    "date": "03-11-2020",
+    "desc": "Chiều 2/11, Bộ Nông nghiệp và Phát triển nông thôn tổ chức hội nghị “Triển khai Đề án Phát triển nông nghiệp hữu cơ giai đoạn 2020-2030”. Theo Thứ trưởng..."
+   },
+   {
+    "slug": "bai-3-kali-va-vai-tro-phan-kali-trong-canh-tac-nong-nghiep-tiep-theo",
+    "title": "Bài 3: KALI VÀ VAI TRÒ PHÂN KALI TRONG CANH TÁC NÔNG NGHIỆP (Tiếp theo)",
+    "image": "/images/Potassium-sulfate-chemical-K2SO4.png",
+    "date": "02-11-2020",
+    "desc": "Kali Sulphat (K2SO4) Kali sulphat thường được gọi là sulphate of potash (SOP) và được sản xuất từ một số phương pháp. Ví dụ như K+S Kali ở Đức sử..."
+   },
+   {
+    "slug": "san-pham-phan-bon-mien-nam-phan-bon-hon-hop-mot-hat-npk-20-20-15te",
+    "title": "SẢN PHẨM PHÂN BÓN MIỀN NAM, PHÂN BÓN HỖN HỢP MỘT HẠT NPK 20-20-15+TE",
+    "image": "/images/npk-20-20-15-te-1hat-Dang-luu-hanh.png",
+    "date": "27-10-2020",
+    "desc": "PHÂN BÓN HỖN HỢP MỘT HẠT NPK 20-20-15+TE Giữa thập kỷ 70-80, phân bón npk chưa được người dân sử dụng rộng rãi, chủ yếu npk là dạng cấp thấp..."
+   }
+  ],
+  [
+   {
+    "slug": "hoi-thao-bon-phan-mien-nam-khu-vuc-bao-loc-lam-dong",
+    "title": "HỘI THẢO BÓN PHÂN MIỀN NAM KHU VỰC BẢO LỘC LÂM ĐỒNG",
+    "image": "/images/z2138520123924_74a1fbfa17ad3772e82d36355bf2c8d6-scaled-1.jpg",
+    "date": "23-10-2020",
+    "desc": "HỘI THẢO BÓN PHÂN MIỀN NAM KHU VỰC BẢO LỘC LÂM ĐỒNG Thời điểm hiện tại đang vào cuối mùa mưa, khu vực cao nguyên Bảo Lộc tỉnh Lâm Đồng..."
+   },
+   {
+    "slug": "phan-huu-co-bio-gold-va-vai-tro-cai-tao-dat-trong-cay",
+    "title": "PHÂN HỮU CƠ BIO-GOLD VÀ VAI TRÒ CẢI TẠO ĐẤT TRỒNG CÂY",
+    "image": "/images/Bio-Gold-4.png",
+    "date": "22-10-2020",
+    "desc": "PHÂN HỮU CƠ BIO-GOLD VÀ VAI TRÒ CẢI TẠO ĐẤT TRỒNG CÂY Các bộ phận thân, lá, rễ, vỏ củ, quả của cây; độn chuồng, chất đốt, v.v....."
+   },
+   {
+    "slug": "bai-3-kali-va-vai-tro-phan-kali-trong-canh-tac-nong-nghiep-con-nua",
+    "title": "Bài 3: KALI VÀ VAI TRÒ PHÂN KALI TRONG CANH TÁC NÔNG NGHIỆP (còn nữa)",
+    "image": "/images/Potassium-sulfate-chemical-K2SO4.png",
+    "date": "21-10-2020",
+    "desc": "Kali là gì? Bồ tạt (Kali – Potassium) là thuật ngữ thường dùng để mô tả các sản phẩm phân bón kali. Tên này bắt nguồn từ tập quán chung của..."
+   },
+   {
+    "slug": "bai-2-phan-lan-va-su-phan-loai-lan-tiep-theo-va-het",
+    "title": "Bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN (Tiếp theo và hết)",
+    "image": "/images/Cong-thuc-goc-Lan.png",
+    "date": "14-10-2020",
+    "desc": "Các nhà nghiên cứu chú ý vận dụng vai trò của vi sinh vật phân giải lân vô cơ theo một hướng khác. Nhờ phát hiện được các giống có..."
+   },
+   {
+    "slug": "tuong-lai-cua-cong-nghe-canh-tac-4-0",
+    "title": "Tương lai của công nghệ canh tác 4.0",
+    "image": "/images/Thoi-dai-4.0.jpg",
+    "date": "05-10-2020",
+    "desc": "(TVVN). Nền nông nghiệp trong tương lai sẽ sử dụng các công nghệ phức tạp như robot, cảm biến nhiệt độ và độ ẩm, ảnh hàng không và công nghệ..."
+   },
+   {
+    "slug": "bai-2-phan-lan-va-su-phan-loai-lan-tiep-theo-3",
+    "title": "Bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN (Tiếp theo)",
+    "image": "/images/Cong-thuc-goc-Lan-1.png",
+    "date": "02-10-2020",
+    "desc": "2.3. Một số loại khác ít phổ biến. * Phân lân ở dạng nước. Đó là hỗn hợp các axit photphoric như axit octophotphoric H3PO4, axit pyrophotphoric H4P2O7, axit triphotphoric..."
+   },
+   {
+    "slug": "bai-2-phan-lan-va-su-phan-loai-lan-tiep-theo-2",
+    "title": "Bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN (Tiếp theo)",
+    "image": "/images/Cong-thuc-goc-Lan.png",
+    "date": "29-09-2020",
+    "desc": "2. Các loại phân lân sản xuất từ quy trình nhiệt. Phân lân nung chảy còn được gọi là phân lân cao nhiệt, phân lân thủy tinh, Tecmo photphat. Nguyên..."
+   },
+   {
+    "slug": "bai-2-phan-lan-va-su-phan-loai-lan-tiep-theo",
+    "title": "Bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN (tiếp theo)",
+    "image": "/images/Cong-thuc-goc-Lan-1.png",
+    "date": "22-09-2020",
+    "desc": "1.2. Phân monoamôn photphat (MAP) và phân diamon photphat (DAP). Phân DAP được sản xuất bằng cách cho phối hợp khí amoniac với axit photphoric tạo thành một hỗn hợp..."
+   },
+   {
+    "slug": "bai-2-phan-lan-va-su-phan-loai-lan",
+    "title": "Bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN",
+    "image": "/images/Cong-thuc-goc-Lan.png",
+    "date": "16-09-2020",
+    "desc": "PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN: Sự phân loại lân dựa theo độ hòa tan của chúng: 1/ Phân lân hòa tan trong nước: supe lân (SP), điamôn photphat..."
+   },
+   {
+    "slug": "muoi-nguyen-tac-hieu-ve-phan-bon",
+    "title": "Mười nguyên tắc hiểu về phân bón",
+    "image": "/images/yeu-to-ngoai-canh.png",
+    "date": "10-09-2020",
+    "desc": "Mười nguyên tắc hiểu biết về sử dụng phân bón hợp lý Trong bối cảnh nhu cầu về sản lượng, nhu cầu về chất lượng nông sản ngày một tăng cao,..."
+   },
+   {
+    "slug": "pha-che-hon-hop-bordeaux-va-burgundy-2",
+    "title": "PHA CHẾ HỖN HỢP BORDEAUX VÀ BURGUNDY",
+    "image": "/images/ket-qua-Boocdo.png",
+    "date": "03-09-2020",
+    "desc": "PHA CHẾ HỖN HỢP BORDEAUX VÀ BURGUNDY DÙNG TRONG NÔNG NGHIỆP Hoà tan đồng sulfat: Không được dùng những thau, chậu bằng sắt hoặc mạ kim loại để thực hiện..."
+   },
+   {
+    "slug": "pha-che-hon-hop-bordeaux-va-burgundy",
+    "title": "PHA CHẾ HỖN HỢP BORDEAUX VÀ BURGUNDY",
+    "image": "/images/ket-qua-Boocdo.png",
+    "date": "03-09-2020",
+    "desc": "PHA CHẾ HỖN HỢP BORDEAUX VÀ BURGUNDY DÙNG TRONG NÔNG NGHIỆP Hoà tan đồng sulfat: Không được dùng những thau, chậu bằng sắt hoặc mạ kim loại để thực hiện..."
+   },
+   {
+    "slug": "dam-phan-dam-duoc-dong-hoa-nhu-the-nao",
+    "title": "ĐẠM, PHÂN ĐẠM ĐƯỢC ĐỒNG HÓA NHƯ THẾ NÀO",
+    "image": "/images/urea-trong-my-pham.jpg",
+    "date": "12-08-2020",
+    "desc": "Bài 1: ĐẠM, PHÂN ĐẠM ĐƯỢC ĐỒNG HÓA NHƯ THẾ NÀO Đạm là tên gọi chung cho các loại hợp chất có chứa yếu tố ni tơ. Ni tơ (ký hiệu N) là..."
+   },
+   {
+    "slug": "dam-phan-dam-duoc-dong-hoa-nhu-the-nao-2",
+    "title": "ĐẠM, PHÂN ĐẠM ĐƯỢC ĐỒNG HÓA NHƯ THẾ NÀO",
+    "image": "/images/urea-trong-my-pham.jpg",
+    "date": "12-08-2020",
+    "desc": "Bài 1: ĐẠM, PHÂN ĐẠM ĐƯỢC ĐỒNG HÓA NHƯ THẾ NÀO Đạm là tên gọi chung cho các loại hợp chất có chứa yếu tố ni tơ. Ni tơ (ký hiệu N) là..."
+   }
+  ]
+ ]
+}

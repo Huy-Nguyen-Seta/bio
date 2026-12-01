@@ -1,0 +1,8 @@
+/* Tuỳ biến giao diện admin theo màu thương hiệu Phân Bón Miền Nam */
+:root {
+  --theme-success-500: #00a650;
+}
+.btn--style-primary {
+  --bg-color: #00a650;
+  --hover-bg: #007445;
+}

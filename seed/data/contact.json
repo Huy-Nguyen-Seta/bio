@@ -1,0 +1,52 @@
+{
+ "social": [
+  {
+   "href": "https://www.facebook.com/@phanbonmiennamSFG",
+   "logo": "/images/Facebook_Logo_2019.svg.png",
+   "text": "Phân Bón Miền Nam",
+   "qr": "/images/qr-fb.jpg"
+  },
+  {
+   "href": "https://www.youtube.com/@PhanBonMienNamSFG",
+   "logo": "/images/youtube.png",
+   "text": "Phân Bón Miền Nam",
+   "qr": "/images/qr-youtube.jpg"
+  },
+  {
+   "href": "https://zalo.me/3442510790715232821",
+   "logo": "/images/Icon_of_Zalo-1.png",
+   "text": "0387 769 169",
+   "qr": "/images/PBMN-ZALO-e1769758633734.png"
+  },
+  {
+   "href": "https://vinachemmart.com/products/cong-ty-co-phan-phan-bon-mien-nam/CT000013",
+   "logo": "/images/Logo-Vinachem_R-scaled.png",
+   "text": "Mua hàng trên sàn TMĐT Vinachemmart",
+   "qr": "/images/PBMN-VINACHEMMART-e1769758599151.png"
+  },
+  {
+   "href": "https://shopee.vn/phanbonmiennam_official_store",
+   "logo": "/images/2560px-Shopee-2.png",
+   "text": "Mua hàng trên sàn TMĐT Shopee",
+   "qr": "/images/PBMN-WEBSITE-e1769758548228.png"
+  },
+  {
+   "href": "https://www.lazada.vn/shop/cong-ty-co-phan-phan-bon-mien-nam",
+   "logo": "/images/logo-lazada-5-2.png",
+   "text": "Mua hàng trên sàn TMĐT Lazada",
+   "qr": "/images/PBMN-WEBSITE-e1769758548228.png"
+  },
+  {
+   "href": "https://apps.apple.com/vn/app/phân-bón-miền-nam/id6756565648?l=vi",
+   "logo": "/images/App_Store_logo-e1769757510871.png",
+   "text": "Ứng dụng Phân Bón Miền Nam trên App Store",
+   "qr": "/images/Appstore-Website-01-scaled-e1769758516597.jpg"
+  },
+  {
+   "href": "https://play.google.com/store/apps/details?id=com.phanbonmiennam.app",
+   "logo": "/images/google-play-2.png",
+   "text": "Ứng dụng Phân Bón Miền Nam trên Google Play",
+   "qr": "/images/AppPBMN-on-Googleplay-1.png"
+  }
+ ]
+}
