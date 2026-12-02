@@ -1,0 +1,150 @@
+[
+  {
+    "width": 1440,
+    "carousel": {
+      "slides": 5,
+      "next": true,
+      "previous": true,
+      "pagination": true,
+      "loop": true,
+      "autoplay": true,
+      "hoverPause": true
+    },
+    "zalo": true,
+    "seo": {
+      "title": "Biomax | Phân bón BL90 & Vua Diệt Rầy Rệp",
+      "description": "Biomax giới thiệu phân bón BL90 bổ sung Bacillus spp. và Vua Diệt Rầy Rệp. Xem thành phần, hướng dẫn sử dụng và tư vấn miễn phí: 0365 164 301.",
+      "canonical": "https://biomax.vn/",
+      "ogUrl": "https://biomax.vn",
+      "twitter": "summary_large_image",
+      "h1": [
+        "BIOMAX – PHÂN BÓN BL90 VÀ VUA DIỆT RẦY RỆP"
+      ],
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://biomax.vn/#organization",
+              "name": "Biomax",
+              "legalName": "Công ty TNHH Phân bón Biomax",
+              "url": "https://biomax.vn/",
+              "taxID": "0111716127",
+              "logo": "https://biomax.vn/api/media/file/biomax-logo-official.png",
+              "telephone": "+84365164301",
+              "email": "biomaxvn1@gmail.com",
+              "sameAs": [
+                "https://www.facebook.com/biomax14"
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://biomax.vn/#website",
+              "name": "Biomax",
+              "alternateName": "Công ty TNHH Phân bón Biomax",
+              "url": "https://biomax.vn/",
+              "inLanguage": "vi-VN",
+              "publisher": {
+                "@id": "https://biomax.vn/#organization"
+              }
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://biomax.vn/#webpage",
+              "url": "https://biomax.vn/",
+              "name": "Biomax | Phân bón BL90 & Vua Diệt Rầy Rệp",
+              "description": "Biomax giới thiệu phân bón BL90 bổ sung Bacillus spp. và Vua Diệt Rầy Rệp. Xem thành phần, hướng dẫn sử dụng và tư vấn miễn phí: 0365 164 301.",
+              "inLanguage": "vi-VN",
+              "isPartOf": {
+                "@id": "https://biomax.vn/#website"
+              },
+              "about": {
+                "@id": "https://biomax.vn/#organization"
+              }
+            }
+          ]
+        }
+      ],
+      "emptyAlts": 0,
+      "width": 1440,
+      "scroll": 1440,
+      "enLinks": 0
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "carousel": {
+      "slides": 5,
+      "next": true,
+      "previous": true,
+      "pagination": true,
+      "loop": true,
+      "autoplay": true,
+      "hoverPause": true
+    },
+    "zalo": true,
+    "seo": {
+      "title": "Biomax | Phân bón BL90 & Vua Diệt Rầy Rệp",
+      "description": "Biomax giới thiệu phân bón BL90 bổ sung Bacillus spp. và Vua Diệt Rầy Rệp. Xem thành phần, hướng dẫn sử dụng và tư vấn miễn phí: 0365 164 301.",
+      "canonical": "https://biomax.vn/",
+      "ogUrl": "https://biomax.vn",
+      "twitter": "summary_large_image",
+      "h1": [
+        "BIOMAX – PHÂN BÓN BL90 VÀ VUA DIỆT RẦY RỆP"
+      ],
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://biomax.vn/#organization",
+              "name": "Biomax",
+              "legalName": "Công ty TNHH Phân bón Biomax",
+              "url": "https://biomax.vn/",
+              "taxID": "0111716127",
+              "logo": "https://biomax.vn/api/media/file/biomax-logo-official.png",
+              "telephone": "+84365164301",
+              "email": "biomaxvn1@gmail.com",
+              "sameAs": [
+                "https://www.facebook.com/biomax14"
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://biomax.vn/#website",
+              "name": "Biomax",
+              "alternateName": "Công ty TNHH Phân bón Biomax",
+              "url": "https://biomax.vn/",
+              "inLanguage": "vi-VN",
+              "publisher": {
+                "@id": "https://biomax.vn/#organization"
+              }
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://biomax.vn/#webpage",
+              "url": "https://biomax.vn/",
+              "name": "Biomax | Phân bón BL90 & Vua Diệt Rầy Rệp",
+              "description": "Biomax giới thiệu phân bón BL90 bổ sung Bacillus spp. và Vua Diệt Rầy Rệp. Xem thành phần, hướng dẫn sử dụng và tư vấn miễn phí: 0365 164 301.",
+              "inLanguage": "vi-VN",
+              "isPartOf": {
+                "@id": "https://biomax.vn/#website"
+              },
+              "about": {
+                "@id": "https://biomax.vn/#organization"
+              }
+            }
+          ]
+        }
+      ],
+      "emptyAlts": 0,
+      "width": 390,
+      "scroll": 390,
+      "enLinks": 0
+    },
+    "errors": []
+  }
+]

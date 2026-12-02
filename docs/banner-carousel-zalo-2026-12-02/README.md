@@ -7,3 +7,5 @@ Giao diện: Swiper tự chuyển sau 6 giây, lặp vòng, tạm dừng khi rê
 Không đổi ảnh khối giới thiệu, số 02, nội dung bài hoặc sản phẩm. Không thêm schema/migration hoặc chạy seed.
 
 before.json/after.json lưu danh sách banner và liên kết Zalo trước/sau. Hoàn tác CMS bằng cách khôi phục home-page.banner và site-settings.ctaZalo riêng, không thay các trường khác. Muốn hoàn tác giao diện cần chuyển lại service về bản ứng dụng trước triển khai; hướng dẫn và thư mục production ghi trong README gốc.
+
+Triển khai gộp cùng SEO: mã nguồn b5d2b10 chạy tại /opt/phanbon-web-release-5cf47b5. Bản trước /opt/phanbon-web-release-dec90df vẫn giữ để quay lui. Cấu hình service đã sao lưu với hậu tố .before-b5d2b10.

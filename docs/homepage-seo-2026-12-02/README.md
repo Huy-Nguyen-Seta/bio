@@ -30,3 +30,22 @@ Chưa có kết nối Search Console để xem index, truy vấn, CTR hoặc d�
 ## Hoàn tác
 
 cms-before/cms-after lưu riêng các trường SEO và about. Khôi phục title/description/ogImage của site-settings và title của about nếu cần; không ghi đè cả about nếu ảnh/nội dung đã thay sau đó. Hoàn tác code bằng bản service trước triển khai theo README gốc, không chạy seed hoặc restore database toàn phần.
+
+## Triển khai thực tế
+
+Ngày 02/12/2026: mã b5d2b10 chạy tại /opt/phanbon-web-release-5cf47b5, service phanbon-web. Clean build và build hoàn thiện đạt; bản trước là /opt/phanbon-web-release-dec90df. robots/sitemap và hai sản phẩm, CMS đạt HTTP 200; sitemap có 116 URL. Redirect www trả 308, giữ query/path; admin có X-Robots-Tag noindex. Chi tiết ở http-checks.json.
+
+## Đối chiếu sau triển khai
+
+| Hạng mục | Trước | Sau |
+|---|---|---|
+| Canonical trang chủ | Chưa có | https://biomax.vn/ |
+| www | HTTP 200 riêng | 308 sang domain chính, giữ path/query |
+| robots.txt / sitemap.xml | 404 | 200; sitemap 116 URL |
+| Dữ liệu có cấu trúc | Không có trong DOM | Organization, WebSite, WebPage; JSON phân tích được và khớp thông tin công bố |
+| Alt 5 ảnh giới thiệu | Rỗng | Có mô tả từ CMS |
+| Liên kết EN | /en/ trả 404 | Đã bỏ, giữ Tiếng Việt |
+| Banner | 1 ảnh | 5 ảnh tự chạy, trước/sau, chấm chọn; kiểm tra desktop/mobile đạt |
+| Zalo | Chưa có | Hotline 0365164301 trên thanh phải và thanh điện thoại |
+
+Kiểm tra browser 1440/390 px: chuyển ảnh thủ công, chọn ảnh 5, vòng lặp và tự chuyển đều đạt; Zalo hiển thị đúng liên kết; title/canonical/OG/Twitter/H1/schema/alt đúng; không tràn ngang hoặc lỗi JavaScript. Kết quả trong browser-checks.json. Đây không phải điểm Lighthouse hay dữ liệu người dùng thực tế trong Search Console.

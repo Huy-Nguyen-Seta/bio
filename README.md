@@ -6,7 +6,19 @@ Nhánh chỉnh sửa: `codex/biomax-homepage-flow`. PR: https://github.com/Huy-N
 
 Bản thiết kế tại commit `6ac4b55` đã được triển khai lên https://biomax.vn và https://www.biomax.vn ngày 02/12/2026. Mã nguồn vẫn nằm trên nhánh PR, chưa merge vào main. Sau đó đã cập nhật bản sửa chữ `e2cbb99`. Thông tin triển khai và cách quay lui thực tế được ghi bên dưới.
 
-## Cập nhật CMS mới nhất — ba ảnh trang chủ, giữ 02, 02/12/2026
+## Bản hiện tại — SEO trang chủ, banner và Zalo, 02/12/2026
+
+- Mã nguồn production: commit `b5d2b10` (gồm banner/Zalo `562b686`, SEO `5cf47b5` và sửa liên kết EN). Thư mục chạy `/opt/phanbon-web-release-5cf47b5`; tên thư mục giữ từ bước build SEO, file DEPLOYED_COMMIT bên trong ghi đúng b5d2b10.
+- Trang chủ có 5 banner: ảnh gốc → BL90 → Rầy Rệp → nhóm cây → tư vấn miễn phí. Tự chuyển 6 giây, lặp vòng, có trước/sau và chấm bấm trên desktop/mobile; dừng khi rê chuột.
+- Zalo hotline `https://zalo.me/0365164301` có ở thanh dọc phải và thanh liên hệ điện thoại. Giữ gọi điện và Facebook.
+- SEO: title/description/H1 rõ Biomax và hai sản phẩm; canonical HTTPS non-www; OG/Twitter card; JSON-LD Organization/WebSite/WebPage; alt cho 5 ảnh About; bỏ link EN 404. Giữ số 02 và ba ảnh đã thay.
+- robots.txt và sitemap.xml hiện trả 200. Sitemap có 116 URL công khai từ CMS; giữ ảnh media được crawl; trang quản trị có noindex. www chuyển 308 về biomax.vn và giữ path/query.
+- Báo cáo trước/sau, trường CMS và kiểm tra: [docs/homepage-seo-2026-12-02](docs/homepage-seo-2026-12-02/README.md), [docs/banner-carousel-zalo-2026-12-02](docs/banner-carousel-zalo-2026-12-02/README.md).
+- Rollback code: sửa `/etc/systemd/system/phanbon-web.service.d/biomax-release.conf` về `WorkingDirectory=/opt/phanbon-web-release-dec90df`, rồi daemon-reload/restart service phanbon-web. Drop-in trước đổi được lưu với hậu tố `.before-b5d2b10`. Giữ `/opt/phanbon-web/.env.production` vì service tiếp tục đọc môi trường ở đó.
+- Hoàn tác code không hoàn tác CMS: khôi phục riêng banner/ctaZalo và các trường SEO/title About theo bản before trong hai thư mục tài liệu, xem xét cập nhật phát sinh sau thời điểm sao lưu. Không seed hoặc restore toàn bộ database.
+- Chưa có quyền Search Console để xác nhận index, truy vấn, CTR và dữ liệu CWV thực tế; sitemap cần được gửi/kiểm tra trong property của chủ website.
+
+## Cập nhật trước — ba ảnh trang chủ, giữ 02, 02/12/2026
 
 - Theo lựa chọn của người dùng, giữ ảnh trồng cây bên trái (media 249), ảnh hai tay nâng đất bên phải (251), số `02`, phần chữ và bố cục hiện có.
 - Chỉ thay about.imgGreenhouse=607 (đọt non), about.imgSpray=608 (minh họa rầy trên lúa), about.imgCard=609 (minh họa trao đổi tại vườn, tiếp tục phủ số 02 và mô tả bằng giao diện).

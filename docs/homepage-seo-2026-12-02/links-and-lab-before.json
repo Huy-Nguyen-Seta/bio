@@ -1,0 +1,70 @@
+{
+  "empty": [],
+  "invalidAnchors": [],
+  "internal": [
+    "https://biomax.vn/",
+    "https://biomax.vn/en/",
+    "https://biomax.vn/san-pham-dich-vu/",
+    "https://biomax.vn/danh-muc-nha-nong/mo-hinh-phan-bon-mien-nam",
+    "https://biomax.vn/lien-he",
+    "https://biomax.vn/san-pham/phan-bon-bl90-biomax/",
+    "https://biomax.vn/san-pham/vua-diet-ray-rep-biomax/",
+    "https://biomax.vn/san-pham-dich-vu"
+  ],
+  "images": [
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fabout-new-shoot.png&w=256&q=75",
+      "bytes": 7628
+    },
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2F01-bl90-final.png&w=1920&q=75",
+      "bytes": 248932
+    },
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fabout-orchard-consultation.png&w=256&q=75",
+      "bytes": 12756
+    },
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fabout-rice-planthopper.png&w=256&q=75",
+      "bytes": 5706
+    },
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fcham-dat-trong-cay.png&w=828&q=75",
+      "bytes": 52044
+    },
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fhieu-dat-canh-tac.png&w=256&q=75",
+      "bytes": 16644
+    },
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fhieu-dat-canh-tac.png&w=384&q=75",
+      "bytes": 30842
+    },
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fquan-sat-bo-la.png&w=384&q=75",
+      "bytes": 20270
+    },
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbl90-official.png&w=640&q=75",
+      "bytes": 79772
+    },
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2F02-ray-rep-final.png&w=1920&q=75",
+      "bytes": 149614
+    },
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2F04-tu-van-final-v2.png&w=1920&q=75",
+      "bytes": 204080
+    },
+    {
+      "url": "https://biomax.vn/_next/image?url=%2Fapi%2Fmedia%2Ffile%2F03-cay-trong-final.png&w=1920&q=75",
+      "bytes": 231518
+    }
+  ],
+  "navigation": [
+    {
+      "ttfb": 85.10000002384186,
+      "domLoaded": 737.6000000238419
+    }
+  ]
+}
