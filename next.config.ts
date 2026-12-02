@@ -2,6 +2,12 @@ import type { NextConfig } from "next";
 import { withPayload } from "@payloadcms/next/withPayload";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [{ source: "/:path*", has: [{ type: "host", value: "www.biomax.vn" }], destination: "https://biomax.vn/:path*", permanent: true }];
+  },
+  async headers() {
+    return [{ source: "/admin/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }];
+  },
   turbopack: {
     rules: {
       "*.css": {

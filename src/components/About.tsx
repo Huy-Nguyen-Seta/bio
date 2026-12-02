@@ -6,7 +6,7 @@ import CountUp from "./CountUp";
 type About = Awaited<ReturnType<typeof getHome>>["about"];
 
 export default function About({ a }: { a: About }) {
-  const cell = (src: string | null, extra = "", i = 0) => (
+  const cell = (src: string | null, extra = "", i = 0, alt = "") => (
     <div
       className={`home-1-item item-hover ${extra}`}
       data-reveal
@@ -16,7 +16,7 @@ export default function About({ a }: { a: About }) {
         {src && (
           <Image
             src={src}
-            alt=""
+            alt={alt}
             fill
             sizes={
               extra.includes("wide")
@@ -55,11 +55,11 @@ export default function About({ a }: { a: About }) {
               <span>{a.buttonLabel}</span>
             </a>
           </div>
-          {cell(a.imgGreenhouse, "", 1)}
-          {cell(a.imgSpray, "", 2)}
-          {cell(a.imgMain, "wide", 0)}
-          {cell(a.imgCard, "has-caption", 3)}
-          {cell(a.imgSoil, "", 4)}
+          {cell(a.imgGreenhouse, "", 1, a.imageAlts.imgGreenhouse)}
+          {cell(a.imgSpray, "", 2, a.imageAlts.imgSpray)}
+          {cell(a.imgMain, "wide", 0, a.imageAlts.imgMain)}
+          {cell(a.imgCard, "has-caption", 3, a.imageAlts.imgCard)}
+          {cell(a.imgSoil, "", 4, a.imageAlts.imgSoil)}
         </div>
       </div>
     </section>

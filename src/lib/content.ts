@@ -143,6 +143,13 @@ export const getHome = cache(async () => {
       imgMain: url(a.imgMain),
       imgCard: url(a.imgCard),
       imgSoil: url(a.imgSoil),
+      imageAlts: {
+        imgGreenhouse: (rel(a.imgGreenhouse)?.alt as string) || "Minh họa đọt non cây trồng",
+        imgSpray: (rel(a.imgSpray)?.alt as string) || "Minh họa nhận diện dịch hại trên cây trồng",
+        imgMain: (rel(a.imgMain)?.alt as string) || "Minh họa chăm đất và trồng cây",
+        imgCard: (rel(a.imgCard)?.alt as string) || "Minh họa trao đổi và tư vấn tại vườn",
+        imgSoil: (rel(a.imgSoil)?.alt as string) || "Minh họa đất canh tác",
+      },
       yearsNumber: (a.yearsNumber as string) || "50",
       yearsLabel: a.yearsLabel as string,
     },

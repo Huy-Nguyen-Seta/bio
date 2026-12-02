@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
+import { SITE_URL } from "@/lib/seo";
 import { getSite } from "@/lib/content";
 import "./globals.css";
 
@@ -12,7 +13,7 @@ const jakarta = Plus_Jakarta_Sans({
 export async function generateMetadata(): Promise<Metadata> {
   const { seo } = await getSite();
   return {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SERVER_URL || "http://localhost:3000"),
+    metadataBase: new URL(SITE_URL),
     title: seo.title,
     description: seo.description,
     icons: seo.favicon ? { icon: seo.favicon } : undefined,
