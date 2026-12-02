@@ -6,7 +6,17 @@ Nhánh chỉnh sửa: `codex/biomax-homepage-flow`. PR: https://github.com/Huy-N
 
 Bản thiết kế tại commit `6ac4b55` đã được triển khai lên https://biomax.vn và https://www.biomax.vn ngày 02/12/2026. Mã nguồn vẫn nằm trên nhánh PR, chưa merge vào main. Sau đó đã cập nhật bản sửa chữ `e2cbb99`. Thông tin triển khai và cách quay lui thực tế được ghi bên dưới.
 
-## Cập nhật CMS mới nhất — blog và ảnh, 02/12/2026
+## Cập nhật CMS mới nhất — BL90 hỗ trợ từng cây, 02/12/2026
+
+- Viết lại đúng 72 bài của đợt sửa thông tin thương hiệu: 38 bài theo cây/giai đoạn, 34 bài theo chủ đề, dùng 22 hồ sơ cây và 12 hồ sơ chủ đề.
+- Đưa công dụng BL90 lên đầu: nhu cầu cụ thể → vai trò humic, Bacillus spp., NPK và trung vi lượng → giai đoạn → cách dùng theo nhóm → theo dõi → tư vấn. Bỏ đoạn giới thiệu chung lặp của bản trước; giữ kiến thức tham khảo phù hợp ở sau.
+- Bài Bo/Fe phân biệt rõ thành phần BL90 chưa công bố định lượng hai nguyên tố này; không nhận là sản phẩm xử lý thiếu Bo/Fe. Mía và cao su không tự đặt liều riêng khi nhãn không tách hướng dẫn cụ thể.
+- Cập nhật tiêu đề, mô tả, body và ngày 02/12/2026; giữ ID, slug, nhóm, ảnh đại diện và liên kết sản phẩm. Bổ sung ảnh cây đã kiểm tra trong thân bài và ảnh BL90; ảnh minh họa không phải chứng cứ thử nghiệm.
+- Bản trước/sau, đối chiếu từng bài và hồ sơ nội dung: [docs/bl90-crop-articles-2026-12-02](docs/bl90-crop-articles-2026-12-02/README.md).
+- Backup trước sửa: `/var/backups/biomax/bl90-crop-articles-20261202-150421/payload-before.db`. Khôi phục title/excerpt/body/date theo từng ID từ before.json nếu cần, không restore toàn bộ database hoặc chạy seed.
+- Đây là cập nhật CMS; ứng dụng production vẫn ở phiên bản `dec90df`. Đã đối chiếu nội dung 72 tài liệu sau lưu và kiểm tra 72 URL trả HTTP 200.
+
+## Cập nhật trước — blog và ảnh, 02/12/2026
 
 - Đã sửa liên kết Rầy Rệp/BL90 trong chuyên mục nhà nông để dẫn đến hai trang chi tiết sản phẩm.
 - Rà 114 bài; cập nhật 81 tài liệu: sửa nội dung thương hiệu trong 72 bài, xử lý ảnh trong 7 bài khác và đổi link 2 thẻ sản phẩm. Thay 56 ảnh đại diện, gỡ ảnh thương hiệu/bao bì/sự kiện nguồn trong bài, bổ sung hình Biomax phù hợp; cập nhật alt 4 ảnh cây và banner chuyên mục.
