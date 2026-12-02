@@ -123,7 +123,7 @@ export default function Header({ data }: { data: HeaderData }) {
                   {search ? <Close /> : <Search />}
                 </button>
                 <div className="lang-switch">
-                  <button aria-label="Ngôn ngữ">
+                  <span aria-label="Ngôn ngữ: Tiếng Việt" style={{ display: "flex", alignItems: "center", gap: ".4rem" }}>
                     <span
                       className="flag"
                       style={{
@@ -145,13 +145,8 @@ export default function Header({ data }: { data: HeaderData }) {
                         ★
                       </span>
                     </span>
-                    VI <ChevronDown width={12} height={12} />
-                  </button>
-                  <div className="menu">
-                    <a href={link("/en/")} className="u-link">
-                      EN
-                    </a>
-                  </div>
+                    VI
+                  </span>
                 </div>
               </div>
             </div>

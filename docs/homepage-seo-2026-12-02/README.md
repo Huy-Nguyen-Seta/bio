@@ -13,6 +13,7 @@ Trang chủ có một H1 và các phần sản phẩm/liên hệ; title và desc
 - robots.txt cho phép trang công khai/ảnh /api/media/file/, chặn /admin và phần API khác; thêm X-Robots-Tag noindex/nofollow ở trang quản trị.
 - Sitemap từ dữ liệu CMS, có trang chủ, danh mục chính, liên hệ, hai sản phẩm đang hiển thị và các bài nội dung không chuyển tới URL ngoài. lastModified dựa updatedAt thật; cache 1 giờ và hook CMS hiện có làm mới layout.
 - Redirect vĩnh viễn www → https://biomax.vn giữ nguyên path; canonical trang chủ chỉ đặt trên trang chủ, không ép các trang con về URL gốc.
+- Bỏ liên kết EN trỏ tới /en/ đang 404, giữ hiển thị ngôn ngữ Tiếng Việt.
 - Không thêm SearchAction hoặc FAQ để hứa hiển thị tính năng Google đã ngừng. Không dùng Product Offer khi chưa có giá cụ thể.
 
 ## Nguồn tham khảo kỹ thuật
