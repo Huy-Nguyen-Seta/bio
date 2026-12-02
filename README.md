@@ -6,7 +6,17 @@ Nhánh chỉnh sửa: `codex/biomax-homepage-flow`. PR: https://github.com/Huy-N
 
 Bản thiết kế tại commit `6ac4b55` đã được triển khai lên https://biomax.vn và https://www.biomax.vn ngày 02/12/2026. Mã nguồn vẫn nằm trên nhánh PR, chưa merge vào main. Sau đó đã cập nhật bản sửa chữ `e2cbb99`. Thông tin triển khai và cách quay lui thực tế được ghi bên dưới.
 
-## Bản hiện tại — nội dung hai sản phẩm, 02/12/2026
+## Cập nhật CMS mới nhất — blog và ảnh, 02/12/2026
+
+- Đã sửa liên kết Rầy Rệp/BL90 trong chuyên mục nhà nông để dẫn đến hai trang chi tiết sản phẩm.
+- Rà 114 bài; cập nhật 81 tài liệu: sửa nội dung thương hiệu trong 72 bài, xử lý ảnh trong 7 bài khác và đổi link 2 thẻ sản phẩm. Thay 56 ảnh đại diện, gỡ ảnh thương hiệu/bao bì/sự kiện nguồn trong bài, bổ sung hình Biomax phù hợp; cập nhật alt 4 ảnh cây và banner chuyên mục.
+- Giữ kiến thức chung và ảnh khoa học/cây trồng phù hợp. Viết lại bài sự kiện/khuyến mại của bên cũ thành nội dung giới thiệu/tư vấn có cơ sở; không gán nhà máy, lịch sử hay thành tích của họ cho Biomax.
+- Đây là cập nhật CMS, không đổi phiên bản ứng dụng đang chạy (`dec90df`) hoặc cấu hình server.
+- Bản trước/sau, danh sách ảnh và từng ID: [docs/blog-content-2026-12-02](docs/blog-content-2026-12-02/README.md).
+- Backup trước sửa: `/var/backups/biomax/blog-content-20261202-144153/payload-before.db`. Hoàn tác theo từng trường bài viết/media/global trong tài liệu, không checkout Git hoặc restore toàn bộ database để đổi riêng nội dung.
+- Kiểm tra 114 tài liệu không còn tên thương hiệu/ảnh nguồn đã đánh dấu trong trường nội dung hiển thị; 79 trang bài sửa trả HTTP 200. URL cũ giữ nguyên để không đứt liên kết.
+
+## Phiên bản ứng dụng đang chạy — nội dung hai sản phẩm, 02/12/2026
 
 - Commit giao diện: `dec90df`, thư mục production `/opt/phanbon-web-release-dec90df`.
 - Cập nhật CMS sản phẩm 120 (Rầy Rệp), 121 (BL90): câu chuyện, điểm khác biệt, công dụng, thành phần, đối tượng, hướng dẫn, bảo quản, giá “Liên hệ tư vấn” và kênh liên hệ.

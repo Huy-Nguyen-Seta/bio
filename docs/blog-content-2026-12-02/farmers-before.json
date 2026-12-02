@@ -1,0 +1,52 @@
+{
+  "id": 1,
+  "banner": 244,
+  "breadcrumb": "Đồng hành cùng nhà nông",
+  "heading": "Biomax đồng hành cùng nhà nông",
+  "perPage": 15,
+  "tabs": [
+    {
+      "id": "6b0d46bfad0fdf6e7b17bb40",
+      "label": "Giới thiệu Biomax",
+      "anchor": "tab-26",
+      "big": 111,
+      "items": [
+        112,
+        113
+      ]
+    },
+    {
+      "id": "6b0d46bfad0fdf6e7b17bb41",
+      "label": "Biomax cùng nhà nông",
+      "anchor": "tab-413",
+      "big": 111,
+      "items": [
+        112,
+        113
+      ]
+    },
+    {
+      "id": "6b0d46bfad0fdf6e7b17bb42",
+      "label": "Tư vấn sản phẩm",
+      "anchor": "tab-364",
+      "big": 112,
+      "items": [
+        113,
+        111
+      ]
+    },
+    {
+      "id": "6b0d46bfad0fdf6e7b17bb43",
+      "label": "Thông tin sản phẩm",
+      "anchor": "tab-419",
+      "big": 113,
+      "items": [
+        112,
+        111
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-01T06:46:12.030Z",
+  "createdAt": "2026-11-30T09:49:51.135Z",
+  "globalType": "farmers-page"
+}
