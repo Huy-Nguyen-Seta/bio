@@ -8,9 +8,9 @@ Bản thiết kế tại commit `6ac4b55` đã được triển khai lên https:
 
 ## Bản đang chạy trên server — sửa cỡ chữ 02/12/2026
 
-- Commit hiện tại: `e2cbb99` (kèm sửa bố cục `770a576`). Thư mục: `/opt/phanbon-web-release-e2cbb99`.
+- Commit hiện tại: `e2cbb99` (kèm sửa bố cục `770a576`). Thư mục: `/opt/phanbon-web-release-e2cbb99-fresh`.
 - Chữ và kích thước khối mới dùng cùng tỷ lệ `rem`/viewport với giao diện gốc trên desktop; chữ mô tả có ngưỡng tối thiểu để vẫn dễ đọc trên laptop. Tăng cỡ chữ tiêu đề, mô tả, điểm nổi bật và nút; đồng bộ kích thước ảnh chai và thẻ nhu cầu khi trình duyệt thu nhỏ trang.
-- Build trên server đạt; cấu hình service chỉ chuyển `WorkingDirectory`, giữ nguyên database/media/env production.
+- Build sạch trên server (không sao chép `.next` cũ) đạt; cấu hình service chỉ chuyển `WorkingDirectory`, giữ nguyên database/media/env production.
 - Muốn quay về giao diện ngay trước lần sửa chữ: đặt `WorkingDirectory=/opt/phanbon-web-staging-6ac4b55` trong `/etc/systemd/system/phanbon-web.service.d/biomax-release.conf`, sau đó `systemctl daemon-reload` và `systemctl restart phanbon-web`.
 - Bản cấu hình trước sửa chữ được lưu tại `/etc/systemd/system/phanbon-web.service.d/biomax-release.conf.before-e2cbb99`.
 
