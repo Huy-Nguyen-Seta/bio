@@ -10,7 +10,7 @@ type Props = PageProps<"/[...slug]">;
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { slug } = await props.params;
   const a = slug.length === 1 ? await getArticle(slug[0]) : null;
-  return a ? { title: `${a.title} | Phân Bón Miền Nam`, description: a.excerpt || undefined } : {};
+  return a ? { title: `${a.title} | Biomax`, description: a.excerpt || undefined } : {};
 }
 
 export default async function CatchAll(props: Props) {

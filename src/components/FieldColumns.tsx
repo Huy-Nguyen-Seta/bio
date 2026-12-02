@@ -14,7 +14,7 @@ export default function FieldColumns({ big, items }: { big: FieldItem | null; it
       {big && (
         <article className="news-item item-hover is-big col-big">
           <a href={link(big.href)} className="image">
-            {big.image && <Image src={big.image} alt={big.title} fill sizes="(min-width:1200px) 30vw, 100vw" />}
+            {big.image && <Image src={big.image} alt={big.title} fill sizes={right.length ? "(min-width:1200px) 46vw, 100vw" : "(min-width:1200px) 58vw, 100vw"} />}
           </a>
           <div className="caption">
             <h3 className="title">

@@ -8,7 +8,7 @@ const TABS = ["ky-thuat-canh-tac", "mo-hinh-phan-bon-mien-nam", "chuong-trinh-do
 
 export async function generateMetadata(): Promise<Metadata> {
   const c = await getFarmersPage();
-  return { title: `${c.heading} | Phân Bón Miền Nam` };
+  return { title: `${c.heading} | Biomax` };
 }
 
 export function generateStaticParams() {

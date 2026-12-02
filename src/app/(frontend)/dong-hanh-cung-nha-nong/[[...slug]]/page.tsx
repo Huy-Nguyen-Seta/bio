@@ -6,7 +6,7 @@ import { getFarmersGrid, getFarmersPage } from "@/lib/content";
 
 export async function generateMetadata(): Promise<Metadata> {
   const c = await getFarmersPage();
-  return { title: `${c.heading} | Phân Bón Miền Nam` };
+  return { title: `${c.heading} | Biomax` };
 }
 
 export async function generateStaticParams() {

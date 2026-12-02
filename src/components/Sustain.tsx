@@ -7,7 +7,11 @@ type Home = Awaited<ReturnType<typeof getHome>>;
 export default function Sustain({ home }: { home: Home }) {
   const s = home.sustain;
   return (
-    <section className="home-9-section rel" style={s.bg ? { backgroundImage: `url(${s.bg})` } : undefined}>
+    <section
+      id="ve-biomax"
+      className="home-9-section rel"
+      style={s.bg ? { backgroundImage: `url(${s.bg})` } : undefined}
+    >
       <div className="container lg">
         <div className="home-9-row">
           <div data-reveal="left" style={{ maxWidth: "29.6rem" }}>
@@ -23,7 +27,14 @@ export default function Sustain({ home }: { home: Home }) {
           </div>
           <div className="home-9-list">
             {s.items.map((it, i) => (
-              <a key={it.title} className="home-9-item" href={link(it.href)} title={it.title} data-reveal="zoom" style={{ ["--d" as string]: `${i * 120}ms` }}>
+              <a
+                key={it.title}
+                className="home-9-item"
+                href={link(it.href)}
+                title={it.title}
+                data-reveal="zoom"
+                style={{ ["--d" as string]: `${i * 120}ms` }}
+              >
                 <h3 className="title">{it.title}</h3>
                 <span className="home-9-icon">
                   <ArrowUpRight />

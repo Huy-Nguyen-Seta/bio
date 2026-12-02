@@ -1,0 +1,722 @@
+[
+  {
+    "id": 110,
+    "slug": "chuong-trinh-khuyen-mai-ap-dung-cho-ba-con-nong-dan",
+    "profile": "difference",
+    "cropSpecific": false,
+    "oldTitle": "Tìm hiểu và đặt mua Vua Diệt Rầy Rệp qua Biomax",
+    "newTitle": "BL90 hỗ trợ sinh trưởng ra sao? Phân biệt với Vua Diệt Rầy Rệp",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 327
+  },
+  {
+    "id": 109,
+    "slug": "chuong-trinh-khuyen-mai-ap-dung-cho-ba-con-nong-dan-2",
+    "profile": "brand",
+    "cropSpecific": false,
+    "oldTitle": "Tìm hiểu và đặt mua BL90 qua kênh Biomax",
+    "newTitle": "BL90 Biomax: kết hợp dinh dưỡng cho cây với chăm đất và rễ",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 342
+  },
+  {
+    "id": 108,
+    "slug": "chuong-trinh-khuyen-mai-ap-dung-cho-ba-con-nong-dan-3",
+    "profile": "planning",
+    "cropSpecific": false,
+    "oldTitle": "Nhận báo giá sản phẩm Biomax như thế nào?",
+    "newTitle": "BL90 giúp cây gì? Cách lên kế hoạch sử dụng và liên hệ báo giá",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 343
+  },
+  {
+    "id": 107,
+    "slug": "phan-bon-mien-nam-to-chuc-toa-dam-chao-mung-ngay-quoc-te-nam-gioi-19-11",
+    "profile": "source",
+    "cropSpecific": false,
+    "oldTitle": "Kết nối với Biomax: thông tin rõ, trao đổi trực tiếp",
+    "newTitle": "Đọc nhãn BL90 Biomax để biết sản phẩm hỗ trợ cây như thế nào",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 339
+  },
+  {
+    "id": 106,
+    "slug": "phan-bon-mien-nam-lam-viec-voi-tap-doan-hoa-chat-viet-nam-ra-soat-ket-qua-nam-2026-xay-dung-ke-hoach-nam-2027",
+    "profile": "brand",
+    "cropSpecific": false,
+    "oldTitle": "Biomax: thông tin doanh nghiệp và hai sản phẩm hiện có",
+    "newTitle": "BL90 Biomax: kết hợp dinh dưỡng cho cây với chăm đất và rễ",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 342
+  },
+  {
+    "id": 105,
+    "slug": "phan-bon-mien-nam-dong-hanh-cung-ca-phe-arabica-son-la-bang-giai-phap-dinh-duong-phu-hop",
+    "profile": "coffee",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng người trồng cà phê: chọn sản phẩm theo giai đoạn",
+    "newTitle": "BL90 Biomax hỗ trợ cây cà phê như thế nào?",
+    "keptKnowledgeBlocks": 6,
+    "approxWords": 572
+  },
+  {
+    "id": 92,
+    "slug": "phan-huu-co-bio-gold-va-vai-tro-cai-tao-dat-trong-cay",
+    "profile": "humic",
+    "cropSpecific": false,
+    "oldTitle": "BL90 Biomax và định hướng chăm đất, hỗ trợ bộ rễ",
+    "newTitle": "Humic 3% trong BL90 Biomax hỗ trợ rễ và chăm đất ra sao?",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 354
+  },
+  {
+    "id": 91,
+    "slug": "hoi-thao-bon-phan-mien-nam-khu-vuc-bao-loc-lam-dong",
+    "profile": "planning",
+    "cropSpecific": false,
+    "oldTitle": "Gửi tình trạng vườn để trao đổi cùng Biomax",
+    "newTitle": "BL90 giúp cây gì? Cách lên kế hoạch sử dụng và liên hệ báo giá",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 343
+  },
+  {
+    "id": 90,
+    "slug": "san-pham-phan-bon-mien-nam-phan-bon-hon-hop-mot-hat-npk-20-20-15te",
+    "profile": "brand",
+    "cropSpecific": false,
+    "oldTitle": "BL90 Biomax: tìm hiểu NPK 9–9–9, humic và Bacillus spp.",
+    "newTitle": "BL90 Biomax: kết hợp dinh dưỡng cho cây với chăm đất và rễ",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 342
+  },
+  {
+    "id": 39,
+    "slug": "giao-luu-ky-thuat-chu-de-phan-huu-co-bio-gold-g-a-p",
+    "profile": "organic",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: hiểu dinh dưỡng và chăm đất",
+    "newTitle": "BL90 Biomax trong kế hoạch chăm đất và bổ sung dinh dưỡng cho cây",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 344
+  },
+  {
+    "id": 38,
+    "slug": "giao-luu-ky-thuat-chu-de-phan-huu-co-bio-gold-g-a-p-2",
+    "profile": "organic",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: hiểu dinh dưỡng và chăm đất",
+    "newTitle": "BL90 Biomax trong kế hoạch chăm đất và bổ sung dinh dưỡng cho cây",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 344
+  },
+  {
+    "id": 35,
+    "slug": "cong-ty-co-phan-phan-bon-mien-nam-tu-hao-45-nam-nang-tam-nong-san-viet",
+    "profile": "brand",
+    "cropSpecific": false,
+    "oldTitle": "Biomax: đồng hành từ lựa chọn sản phẩm đến cách sử dụng",
+    "newTitle": "BL90 Biomax: kết hợp dinh dưỡng cho cây với chăm đất và rễ",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 342
+  },
+  {
+    "id": 2,
+    "slug": "the-le-chuong-trinh-khuyen-mai-duoc-mua-vang-trung-qua-to-nam-2024",
+    "profile": "planning",
+    "cropSpecific": false,
+    "oldTitle": "Tư vấn và báo giá Biomax: bắt đầu từ nhu cầu của bà con",
+    "newTitle": "BL90 giúp cây gì? Cách lên kế hoạch sử dụng và liên hệ báo giá",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 343
+  },
+  {
+    "id": 1,
+    "slug": "tai-sao-nen-mua-phan-bon-co-nguon-goc-ro-rang",
+    "profile": "source",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: tại sao nên mua phân bón có nguồn gốc rõ ràng",
+    "newTitle": "Đọc nhãn BL90 Biomax để biết sản phẩm hỗ trợ cây như thế nào",
+    "keptKnowledgeBlocks": 1,
+    "approxWords": 511
+  },
+  {
+    "id": 3,
+    "slug": "phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-mua",
+    "profile": "coffee-rain",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây cà phê trong mùa mưa",
+    "newTitle": "BL90 Biomax hỗ trợ cây cà phê trong mùa mưa như thế nào?",
+    "keptKnowledgeBlocks": 2,
+    "approxWords": 600
+  },
+  {
+    "id": 4,
+    "slug": "phan-bon-mien-nam-voi-cay-mia-duong",
+    "profile": "sugarcane",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây mía đường",
+    "newTitle": "BL90 Biomax hỗ trợ cây mía đường như thế nào?",
+    "keptKnowledgeBlocks": 8,
+    "approxWords": 566
+  },
+  {
+    "id": 5,
+    "slug": "phan-bon-mien-nam-voi-cay-ho-tieu",
+    "profile": "pepper",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây hồ tiêu",
+    "newTitle": "BL90 Biomax hỗ trợ cây hồ tiêu như thế nào?",
+    "keptKnowledgeBlocks": 12,
+    "approxWords": 670
+  },
+  {
+    "id": 6,
+    "slug": "phan-bon-mien-nam-voi-cay-dua-hau",
+    "profile": "watermelon",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây dưa hấu",
+    "newTitle": "BL90 Biomax hỗ trợ cây dưa hấu như thế nào?",
+    "keptKnowledgeBlocks": 5,
+    "approxWords": 542
+  },
+  {
+    "id": 7,
+    "slug": "phan-bon-mien-nam-voi-cay-san-khoai-mi",
+    "profile": "cassava",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây sắn (khoai mì)",
+    "newTitle": "BL90 Biomax hỗ trợ cây sắn (khoai mì) như thế nào?",
+    "keptKnowledgeBlocks": 13,
+    "approxWords": 811
+  },
+  {
+    "id": 8,
+    "slug": "phan-bon-mien-nam-voi-cay-ca-chua",
+    "profile": "tomato",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây cà chua",
+    "newTitle": "BL90 Biomax hỗ trợ cây cà chua như thế nào?",
+    "keptKnowledgeBlocks": 9,
+    "approxWords": 642
+  },
+  {
+    "id": 9,
+    "slug": "phan-bon-mien-nam-voi-cay-chanh-day-chanh-leo",
+    "profile": "passion",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây chanh dây (chanh leo)",
+    "newTitle": "BL90 Biomax hỗ trợ cây chanh dây như thế nào?",
+    "keptKnowledgeBlocks": 10,
+    "approxWords": 632
+  },
+  {
+    "id": 10,
+    "slug": "phan-bon-mien-nam-voi-cay-xoai",
+    "profile": "mango",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây xoài",
+    "newTitle": "BL90 Biomax hỗ trợ cây xoài như thế nào?",
+    "keptKnowledgeBlocks": 12,
+    "approxWords": 648
+  },
+  {
+    "id": 11,
+    "slug": "phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-kho",
+    "profile": "coffee-dry",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây cà phê trong mùa khô",
+    "newTitle": "BL90 Biomax hỗ trợ cây cà phê trong mùa khô như thế nào?",
+    "keptKnowledgeBlocks": 6,
+    "approxWords": 583
+  },
+  {
+    "id": 12,
+    "slug": "phan-bon-mien-nam-voi-cay-chuoi",
+    "profile": "banana",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây chuối",
+    "newTitle": "BL90 Biomax hỗ trợ cây chuối như thế nào?",
+    "keptKnowledgeBlocks": 6,
+    "approxWords": 622
+  },
+  {
+    "id": 13,
+    "slug": "phan-bon-mien-nam-voi-cay-dieu",
+    "profile": "cashew",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây điều",
+    "newTitle": "BL90 Biomax hỗ trợ cây điều như thế nào?",
+    "keptKnowledgeBlocks": 7,
+    "approxWords": 682
+  },
+  {
+    "id": 14,
+    "slug": "phan-bon-mien-nam-voi-cay-nho",
+    "profile": "grape",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây nho",
+    "newTitle": "BL90 Biomax hỗ trợ cây nho như thế nào?",
+    "keptKnowledgeBlocks": 7,
+    "approxWords": 673
+  },
+  {
+    "id": 15,
+    "slug": "phan-bon-mien-nam-voi-cay-ca-rot",
+    "profile": "carrot",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây cà rốt",
+    "newTitle": "BL90 Biomax hỗ trợ cây cà rốt như thế nào?",
+    "keptKnowledgeBlocks": 13,
+    "approxWords": 684
+  },
+  {
+    "id": 16,
+    "slug": "phan-bon-mien-nam-voi-cay-rau-ho-thap-tu-cai-thao",
+    "profile": "chinese-cabbage",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây cải thảo",
+    "newTitle": "BL90 Biomax hỗ trợ cây cải thảo như thế nào?",
+    "keptKnowledgeBlocks": 6,
+    "approxWords": 572
+  },
+  {
+    "id": 18,
+    "slug": "phan-bon-mien-nam-voi-cay-rau-ho-thap-tu-cai-bap-2",
+    "profile": "cabbage",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây cải bắp",
+    "newTitle": "BL90 Biomax hỗ trợ cây cải bắp như thế nào?",
+    "keptKnowledgeBlocks": 9,
+    "approxWords": 705
+  },
+  {
+    "id": 17,
+    "slug": "phan-bon-mien-nam-voi-cay-rau-ho-thap-tu-cai-bap",
+    "profile": "cabbage",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: tìm hiểu cây cải bắp",
+    "newTitle": "BL90 Biomax hỗ trợ cây cải bắp như thế nào?",
+    "keptKnowledgeBlocks": 9,
+    "approxWords": 705
+  },
+  {
+    "id": 21,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang-tiep-theo-va-het-2",
+    "profile": "sweetpotato",
+    "cropSpecific": true,
+    "oldTitle": "Biomax và kỹ thuật canh tác cây khoai lang (Tiếp theo và hết)",
+    "newTitle": "BL90 Biomax hỗ trợ cây khoai lang như thế nào?",
+    "keptKnowledgeBlocks": 60,
+    "approxWords": 2111
+  },
+  {
+    "id": 20,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang-tiep-theo-va-het",
+    "profile": "sweetpotato",
+    "cropSpecific": true,
+    "oldTitle": "Biomax và kỹ thuật canh tác cây khoai lang (Tiếp theo và hết)",
+    "newTitle": "BL90 Biomax hỗ trợ cây khoai lang như thế nào?",
+    "keptKnowledgeBlocks": 60,
+    "approxWords": 2111
+  },
+  {
+    "id": 23,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang",
+    "profile": "sweetpotato",
+    "cropSpecific": true,
+    "oldTitle": "Biomax và kỹ thuật canh tác cây khoai lang",
+    "newTitle": "BL90 Biomax hỗ trợ cây khoai lang như thế nào?",
+    "keptKnowledgeBlocks": 47,
+    "approxWords": 1695
+  },
+  {
+    "id": 22,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang-2",
+    "profile": "sweetpotato",
+    "cropSpecific": true,
+    "oldTitle": "Biomax và kỹ thuật canh tác cây khoai lang",
+    "newTitle": "BL90 Biomax hỗ trợ cây khoai lang như thế nào?",
+    "keptKnowledgeBlocks": 47,
+    "approxWords": 1695
+  },
+  {
+    "id": 25,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long-tiep-theo-va-het",
+    "profile": "dragon",
+    "cropSpecific": true,
+    "oldTitle": "Biomax và kỹ thuật canh tác cây Thanh long (tiếp theo và hết)",
+    "newTitle": "BL90 Biomax hỗ trợ cây thanh long như thế nào?",
+    "keptKnowledgeBlocks": 15,
+    "approxWords": 751
+  },
+  {
+    "id": 24,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long-tiep-theo-va-het-2",
+    "profile": "dragon",
+    "cropSpecific": true,
+    "oldTitle": "Biomax và kỹ thuật canh tác cây Thanh long (tiếp theo và hết)",
+    "newTitle": "BL90 Biomax hỗ trợ cây thanh long như thế nào?",
+    "keptKnowledgeBlocks": 15,
+    "approxWords": 751
+  },
+  {
+    "id": 26,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-sau-rieng-tiep-theo-va-het",
+    "profile": "durian",
+    "cropSpecific": true,
+    "oldTitle": "Biomax và kỹ thuật canh tác cây sầu riêng (tiếp theo và hết)",
+    "newTitle": "BL90 Biomax hỗ trợ cây sầu riêng như thế nào?",
+    "keptKnowledgeBlocks": 57,
+    "approxWords": 1599
+  },
+  {
+    "id": 28,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long-2",
+    "profile": "dragon",
+    "cropSpecific": true,
+    "oldTitle": "Biomax và kỹ thuật canh tác cây Thanh long",
+    "newTitle": "BL90 Biomax hỗ trợ cây thanh long như thế nào?",
+    "keptKnowledgeBlocks": 24,
+    "approxWords": 1591
+  },
+  {
+    "id": 27,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long",
+    "profile": "dragon",
+    "cropSpecific": true,
+    "oldTitle": "Biomax và kỹ thuật canh tác cây Thanh long",
+    "newTitle": "BL90 Biomax hỗ trợ cây thanh long như thế nào?",
+    "keptKnowledgeBlocks": 24,
+    "approxWords": 1591
+  },
+  {
+    "id": 30,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-sau-rieng",
+    "profile": "durian",
+    "cropSpecific": true,
+    "oldTitle": "Biomax và kỹ thuật canh tác cây sầu riêng",
+    "newTitle": "BL90 Biomax hỗ trợ cây sầu riêng như thế nào?",
+    "keptKnowledgeBlocks": 46,
+    "approxWords": 1976
+  },
+  {
+    "id": 29,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-sau-rieng-2",
+    "profile": "durian",
+    "cropSpecific": true,
+    "oldTitle": "Biomax và kỹ thuật canh tác cây sầu riêng",
+    "newTitle": "BL90 Biomax hỗ trợ cây sầu riêng như thế nào?",
+    "keptKnowledgeBlocks": 46,
+    "approxWords": 1976
+  },
+  {
+    "id": 32,
+    "slug": "gia-phan-bon-co-ha-nhiet-trong-qui-ii-2021",
+    "profile": "planning",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: giá phân bón có hạ nhiệt trong quí II/2021",
+    "newTitle": "BL90 giúp cây gì? Cách lên kế hoạch sử dụng và liên hệ báo giá",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 343
+  },
+  {
+    "id": 31,
+    "slug": "gia-phan-bon-co-ha-nhiet-trong-qui-ii-2021-2",
+    "profile": "planning",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: giá phân bón có hạ nhiệt trong quí II/2021",
+    "newTitle": "BL90 giúp cây gì? Cách lên kế hoạch sử dụng và liên hệ báo giá",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 343
+  },
+  {
+    "id": 34,
+    "slug": "ky-4-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo-va-het",
+    "profile": "humic",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: Chất hữu cơ và humic trong đất — phần 4",
+    "newTitle": "Humic 3% trong BL90 Biomax hỗ trợ rễ và chăm đất ra sao?",
+    "keptKnowledgeBlocks": 47,
+    "approxWords": 2284
+  },
+  {
+    "id": 33,
+    "slug": "ky-4-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo-va-het-2",
+    "profile": "humic",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: Chất hữu cơ và humic trong đất — phần 4",
+    "newTitle": "Humic 3% trong BL90 Biomax hỗ trợ rễ và chăm đất ra sao?",
+    "keptKnowledgeBlocks": 47,
+    "approxWords": 2284
+  },
+  {
+    "id": 37,
+    "slug": "ky-3-vai-tro-huu-co-bio-gold-g-a-p-voi-canh-tac-nong-nghiep-tiep-theo-2",
+    "profile": "microbes",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: Sự hình thành mùn và vai trò vi sinh vật — phần 3",
+    "newTitle": "Bacillus spp. trong BL90 Biomax hỗ trợ đất và vùng rễ như thế nào?",
+    "keptKnowledgeBlocks": 28,
+    "approxWords": 1933
+  },
+  {
+    "id": 36,
+    "slug": "ky-3-vai-tro-huu-co-bio-gold-g-a-p-voi-canh-tac-nong-nghiep-tiep-theo",
+    "profile": "microbes",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: Sự hình thành mùn và vai trò vi sinh vật — phần 3",
+    "newTitle": "Bacillus spp. trong BL90 Biomax hỗ trợ đất và vùng rễ như thế nào?",
+    "keptKnowledgeBlocks": 28,
+    "approxWords": 1933
+  },
+  {
+    "id": 41,
+    "slug": "ky-2-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo",
+    "profile": "organic",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: Vai trò chất hữu cơ trong đất — phần 2",
+    "newTitle": "BL90 Biomax trong kế hoạch chăm đất và bổ sung dinh dưỡng cho cây",
+    "keptKnowledgeBlocks": 35,
+    "approxWords": 2535
+  },
+  {
+    "id": 40,
+    "slug": "ky-2-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo-2",
+    "profile": "organic",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: Vai trò chất hữu cơ trong đất — phần 2",
+    "newTitle": "BL90 Biomax trong kế hoạch chăm đất và bổ sung dinh dưỡng cho cây",
+    "keptKnowledgeBlocks": 35,
+    "approxWords": 2535
+  },
+  {
+    "id": 43,
+    "slug": "ky-1-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep",
+    "profile": "organic",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: Tìm hiểu chất hữu cơ trong canh tác — phần 1",
+    "newTitle": "BL90 Biomax trong kế hoạch chăm đất và bổ sung dinh dưỡng cho cây",
+    "keptKnowledgeBlocks": 13,
+    "approxWords": 1198
+  },
+  {
+    "id": 42,
+    "slug": "ky-1-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-2",
+    "profile": "organic",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: Tìm hiểu chất hữu cơ trong canh tác — phần 1",
+    "newTitle": "BL90 Biomax trong kế hoạch chăm đất và bổ sung dinh dưỡng cho cây",
+    "keptKnowledgeBlocks": 13,
+    "approxWords": 1198
+  },
+  {
+    "id": 45,
+    "slug": "bai-5-bo-b-va-vai-tro-doi-voi-cay-trong-tiep-theo",
+    "profile": "boron",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: bài 5: BO (B) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG (Tiếp theo)",
+    "newTitle": "Dinh dưỡng Bo cho cây: BL90 hỗ trợ nền rễ và sinh trưởng ra sao?",
+    "keptKnowledgeBlocks": 60,
+    "approxWords": 1372
+  },
+  {
+    "id": 44,
+    "slug": "bai-5-bo-b-va-vai-tro-doi-voi-cay-trong-tiep-theo-2",
+    "profile": "boron",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: bài 5: BO (B) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG (Tiếp theo)",
+    "newTitle": "Dinh dưỡng Bo cho cây: BL90 hỗ trợ nền rễ và sinh trưởng ra sao?",
+    "keptKnowledgeBlocks": 60,
+    "approxWords": 1372
+  },
+  {
+    "id": 51,
+    "slug": "phan-bon-mien-nam-voi-cay-cao-su-2",
+    "profile": "rubber",
+    "cropSpecific": true,
+    "oldTitle": "Biomax VỚI CÂY CAO SU",
+    "newTitle": "BL90 Biomax hỗ trợ cây cao su như thế nào?",
+    "keptKnowledgeBlocks": 33,
+    "approxWords": 1833
+  },
+  {
+    "id": 50,
+    "slug": "phan-bon-mien-nam-voi-cay-cao-su",
+    "profile": "rubber",
+    "cropSpecific": true,
+    "oldTitle": "Biomax VỚI CÂY CAO SU",
+    "newTitle": "BL90 Biomax hỗ trợ cây cao su như thế nào?",
+    "keptKnowledgeBlocks": 33,
+    "approxWords": 1833
+  },
+  {
+    "id": 56,
+    "slug": "anh-huong-dich-covid-19-den-thi-truong-phan-bon-ra-sao",
+    "profile": "planning",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: ảnh hưởng Dịch Covid-19 đến thị trường phân bón ra sao?",
+    "newTitle": "BL90 giúp cây gì? Cách lên kế hoạch sử dụng và liên hệ báo giá",
+    "keptKnowledgeBlocks": 0,
+    "approxWords": 343
+  },
+  {
+    "id": 58,
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac-tiep-theo-2",
+    "profile": "coffee",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: cÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC (Tiếp theo)",
+    "newTitle": "BL90 Biomax hỗ trợ cây cà phê như thế nào?",
+    "keptKnowledgeBlocks": 28,
+    "approxWords": 1527
+  },
+  {
+    "id": 57,
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac-tiep-theo",
+    "profile": "coffee",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: cÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC (Tiếp theo)",
+    "newTitle": "BL90 Biomax hỗ trợ cây cà phê như thế nào?",
+    "keptKnowledgeBlocks": 28,
+    "approxWords": 1527
+  },
+  {
+    "id": 66,
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac-2",
+    "profile": "coffee",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: cÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC",
+    "newTitle": "BL90 Biomax hỗ trợ cây cà phê như thế nào?",
+    "keptKnowledgeBlocks": 22,
+    "approxWords": 1512
+  },
+  {
+    "id": 65,
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac",
+    "profile": "coffee",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: cÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC",
+    "newTitle": "BL90 Biomax hỗ trợ cây cà phê như thế nào?",
+    "keptKnowledgeBlocks": 22,
+    "approxWords": 1512
+  },
+  {
+    "id": 68,
+    "slug": "bai-5-vi-luong-sat-fe-doi-voi-cay-trong-2",
+    "profile": "iron",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: bài 5: VI LƯỢNG SẮT (Fe) ĐỐI VỚI CÂY TRỒNG",
+    "newTitle": "Dinh dưỡng sắt cho cây: hiểu đúng vai trò hỗ trợ của BL90 Biomax",
+    "keptKnowledgeBlocks": 36,
+    "approxWords": 1077
+  },
+  {
+    "id": 67,
+    "slug": "bai-5-vi-luong-sat-fe-doi-voi-cay-trong",
+    "profile": "iron",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: bài 5: VI LƯỢNG SẮT (Fe) ĐỐI VỚI CÂY TRỒNG",
+    "newTitle": "Dinh dưỡng sắt cho cây: hiểu đúng vai trò hỗ trợ của BL90 Biomax",
+    "keptKnowledgeBlocks": 36,
+    "approxWords": 1077
+  },
+  {
+    "id": 72,
+    "slug": "phan-bon-mien-nam-voi-cay-an-trai",
+    "profile": "fruit",
+    "cropSpecific": true,
+    "oldTitle": "Biomax VỚI CÂY ĂN TRÁI",
+    "newTitle": "BL90 Biomax hỗ trợ rễ, đọt và tán lá cho cây ăn quả",
+    "keptKnowledgeBlocks": 43,
+    "approxWords": 2206
+  },
+  {
+    "id": 71,
+    "slug": "phan-bon-mien-nam-voi-cay-an-trai-2",
+    "profile": "fruit",
+    "cropSpecific": true,
+    "oldTitle": "Biomax VỚI CÂY ĂN TRÁI",
+    "newTitle": "BL90 Biomax hỗ trợ rễ, đọt và tán lá cho cây ăn quả",
+    "keptKnowledgeBlocks": 43,
+    "approxWords": 2206
+  },
+  {
+    "id": 78,
+    "slug": "bai-4-ma-gie-va-vai-tro-dinh-duong-trong-cay-trong",
+    "profile": "magnesium",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: bài 4: MA GIÊ VÀ VAI TRÒ DINH DƯỠNG TRONG CÂY TRỒNG",
+    "newTitle": "Magie 0,2% trong BL90 Biomax và vai trò hỗ trợ bộ lá",
+    "keptKnowledgeBlocks": 30,
+    "approxWords": 1337
+  },
+  {
+    "id": 77,
+    "slug": "bai-4-ma-gie-va-vai-tro-dinh-duong-trong-cay-trong-2",
+    "profile": "magnesium",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: bài 4: MA GIÊ VÀ VAI TRÒ DINH DƯỠNG TRONG CÂY TRỒNG",
+    "newTitle": "Magie 0,2% trong BL90 Biomax và vai trò hỗ trợ bộ lá",
+    "keptKnowledgeBlocks": 30,
+    "approxWords": 1337
+  },
+  {
+    "id": 82,
+    "slug": "mua-vu-gieo-cay-va-bon-phan-npk-cho-cay-lua-2",
+    "profile": "rice",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: mÙA VỤ GIEO CẤY VÀ BÓN PHÂN NPK CHO CÂY LÚA",
+    "newTitle": "BL90 Biomax hỗ trợ cây lúa như thế nào?",
+    "keptKnowledgeBlocks": 31,
+    "approxWords": 1374
+  },
+  {
+    "id": 81,
+    "slug": "mua-vu-gieo-cay-va-bon-phan-npk-cho-cay-lua",
+    "profile": "rice",
+    "cropSpecific": true,
+    "oldTitle": "Biomax cùng nhà nông: mÙA VỤ GIEO CẤY VÀ BÓN PHÂN NPK CHO CÂY LÚA",
+    "newTitle": "BL90 Biomax hỗ trợ cây lúa như thế nào?",
+    "keptKnowledgeBlocks": 31,
+    "approxWords": 1374
+  },
+  {
+    "id": 85,
+    "slug": "giai-phap-bon-phan-trong-mua-kho",
+    "profile": "season",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: gIẢI PHÁP BÓN PHÂN TRONG MÙA KHÔ",
+    "newTitle": "BL90 Biomax hỗ trợ rễ và dinh dưỡng cây trong kế hoạch chăm mùa khô",
+    "keptKnowledgeBlocks": 10,
+    "approxWords": 951
+  },
+  {
+    "id": 96,
+    "slug": "bai-2-phan-lan-va-su-phan-loai-lan-tiep-theo-3",
+    "profile": "phosphorus",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN (Tiếp theo)",
+    "newTitle": "Lân 9% trong BL90 Biomax: kết hợp dinh dưỡng với hỗ trợ bộ rễ",
+    "keptKnowledgeBlocks": 34,
+    "approxWords": 1808
+  },
+  {
+    "id": 98,
+    "slug": "bai-2-phan-lan-va-su-phan-loai-lan-tiep-theo",
+    "profile": "phosphorus",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN (tiếp theo)",
+    "newTitle": "Lân 9% trong BL90 Biomax: kết hợp dinh dưỡng với hỗ trợ bộ rễ",
+    "keptKnowledgeBlocks": 41,
+    "approxWords": 2122
+  },
+  {
+    "id": 99,
+    "slug": "bai-2-phan-lan-va-su-phan-loai-lan",
+    "profile": "phosphorus",
+    "cropSpecific": false,
+    "oldTitle": "Biomax cùng nhà nông: bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN",
+    "newTitle": "Lân 9% trong BL90 Biomax: kết hợp dinh dưỡng với hỗ trợ bộ rễ",
+    "keptKnowledgeBlocks": 36,
+    "approxWords": 1929
+  }
+]

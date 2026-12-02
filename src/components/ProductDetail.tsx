@@ -4,11 +4,11 @@ import Image from "next/image";
 import { useState } from "react";
 import type { getProduct } from "@/lib/content";
 import { link } from "@/lib/data";
-import { ChevronLeft, ChevronRight, Close, Phone, Pin } from "./Icons";
+import { ChevronLeft, ChevronRight, Close, Phone } from "./Icons";
 import ProductCard from "./ProductCard";
 
 type Product = NonNullable<Awaited<ReturnType<typeof getProduct>>>;
-type Contact = { phone: string; address: string; addressHref: string; factory: string; factoryAddress: string; factoryHref: string; factoryPhones: string[]; hotline: string };
+type Contact = { hotline: string };
 
 export default function ProductDetail({ p, contact }: { p: Product; contact: Contact }) {
   const imgs = p.gallery.length ? p.gallery : p.image ? [p.image] : [];
@@ -146,7 +146,7 @@ export default function ProductDetail({ p, contact }: { p: Product; contact: Con
 
               <div className="pdt-actions">
                 <button className="btn-solid" onClick={() => setModal(true)}>
-                  Liên hệ đặt hàng
+                  Tư vấn & báo giá
                 </button>
                 <a className="btn-solid is-yellow" href={`tel:${contact.hotline.replace(/\s/g, "")}`}>
                   <Phone width={16} height={16} /> {contact.hotline}
@@ -194,24 +194,24 @@ export default function ProductDetail({ p, contact }: { p: Product; contact: Con
         <div className="container">
           <div className="pdt-cards">
             <div className="pdt-card green" data-reveal>
-              <p>Sản phẩm của</p>
-              <h3>CÔNG TY CỔ PHẦN PHÂN BÓN MIỀN NAM</h3>
+              <p>Biomax đưa sản phẩm đến nhà nông</p>
+              <h3>CÔNG TY TNHH PHÂN BÓN BIOMAX</h3>
               <ul>
-                <li><Pin width={16} height={16} /> {contact.address}</li>
-                <li><Phone width={16} height={16} /> {contact.phone}</li>
+                <li>Mã số thuế: 0111716127</li>
+                <li><a href="tel:0365164301"><Phone width={16} height={16} /> 0365 164 301</a></li>
+                <li><a href="mailto:biomaxvn1@gmail.com">biomaxvn1@gmail.com</a></li>
               </ul>
-              <a href={contact.addressHref} target="_blank" rel="noreferrer" className="map-link">XEM BẢN ĐỒ</a>
+              <a href="https://www.facebook.com/biomax14" target="_blank" rel="noreferrer" className="map-link">NHẮN FACEBOOK BIOMAX →</a>
             </div>
             <div className="pdt-card orange" data-reveal style={{ ["--d" as string]: "120ms" }}>
-              <p>Sản xuất tại</p>
-              <h3>{contact.factory}</h3>
+              <p>Giá bán sản phẩm</p>
+              <h3>LIÊN HỆ TƯ VẤN</h3>
               <ul>
-                <li><Pin width={16} height={16} /> {contact.factoryAddress}</li>
-                {contact.factoryPhones.map((t) => (
-                  <li key={t}><Phone width={16} height={16} /> {t}</li>
-                ))}
+                <li>Gửi tên sản phẩm, số lượng và nơi nhận hàng để được báo giá.</li>
+                <li>Tư vấn miễn phí về thành phần, công dụng và cách dùng theo nhãn.</li>
+                <li>Chuẩn bị loại cây, giai đoạn sinh trưởng và ảnh tình trạng vườn khi trao đổi.</li>
               </ul>
-              <a href={contact.factoryHref} target="_blank" rel="noreferrer" className="map-link">XEM BẢN ĐỒ</a>
+              <a href="tel:0365164301" className="map-link">GỌI BIOMAX: 0365 164 301 →</a>
             </div>
           </div>
 
@@ -235,7 +235,7 @@ export default function ProductDetail({ p, contact }: { p: Product; contact: Con
           <button className="close" onClick={() => setModal(false)} aria-label="Đóng">
             <Close width={22} height={22} />
           </button>
-          <h3>Liên hệ đặt hàng</h3>
+          <h3>Tư vấn & báo giá</h3>
           <p className="ordering">{p.title}</p>
           <form className="contact-form" onSubmit={submit} noValidate>
             {(

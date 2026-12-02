@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "url": "https://www.biomax.vn/",
+      "status": 308,
+      "location": "https://biomax.vn"
+    },
+    {
+      "url": "https://www.biomax.vn/san-pham/phan-bon-bl90-biomax?utm_source=check",
+      "status": 308,
+      "location": "https://biomax.vn/san-pham/phan-bon-bl90-biomax?utm_source=check"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200
+    },
+    {
+      "path": "/admin",
+      "status": 200
+    },
+    {
+      "path": "/san-pham/phan-bon-bl90-biomax",
+      "status": 200
+    },
+    {
+      "path": "/san-pham/vua-diet-ray-rep-biomax",
+      "status": 200
+    }
+  ],
+  "sitemapEntries": 116
+}

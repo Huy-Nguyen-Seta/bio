@@ -12,7 +12,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const a = await getArticle((await props.params).slug);
-  return a ? { title: `${a.title} | Phân Bón Miền Nam`, description: a.excerpt || undefined, openGraph: a.image ? { images: [a.image] } : undefined } : {};
+  return a ? { title: `${a.title} | Biomax`, description: a.excerpt || undefined, openGraph: a.image ? { images: [a.image] } : undefined } : {};
 }
 
 export default async function Page(props: Props) {

@@ -7,7 +7,7 @@ import { BRANDS, getCatalog, getCategories, getProductsPage } from "@/lib/conten
 
 export async function generateMetadata(): Promise<Metadata> {
   const p = await getProductsPage();
-  return { title: `${p.heading} | Phân Bón Miền Nam` };
+  return { title: `${p.heading} | Biomax` };
 }
 
 export async function generateStaticParams() {

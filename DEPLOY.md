@@ -1,3 +1,5 @@
+> Cập nhật 02/12/2026: bản production hiện chạy tại `/opt/phanbon-web-release-5cf47b5` (mã nguồn b5d2b10, xem DEPLOYED_COMMIT) qua systemd drop-in. `/opt/phanbon-web` được giữ làm bản cũ và chứa file môi trường service. Xem mục “Bản đang chạy trên server” trong [README.md](README.md) trước khi cập nhật; các lệnh triển khai bên dưới là quy trình ban đầu.
+
 # Deploy lên server (Ubuntu 24.04)
 
 Server: `221.132.21.45` — site: **https://biomax.vn** · CMS: **https://biomax.vn/admin**

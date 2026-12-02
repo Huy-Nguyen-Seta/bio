@@ -5,7 +5,7 @@ import { getContactPage } from "@/lib/content";
 
 export async function generateMetadata(): Promise<Metadata> {
   const c = await getContactPage();
-  return { title: `${c.heading} | Phân Bón Miền Nam` };
+  return { title: `${c.heading} | Biomax` };
 }
 
 export default async function Page() {

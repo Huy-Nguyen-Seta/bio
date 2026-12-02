@@ -1,0 +1,1106 @@
+[
+  {
+    "id": 113,
+    "slug": "bl90-biomax-thanh-phan-va-cach-su-dung",
+    "titleBefore": "BL90 — Dinh dưỡng kết hợp chăm đất",
+    "titleAfter": "BL90 — Dinh dưỡng kết hợp chăm đất",
+    "fields": [
+      "externalHref"
+    ],
+    "imageBefore": 272,
+    "imageAfter": 272
+  },
+  {
+    "id": 112,
+    "slug": "ray-rep-biomax-thong-tin-san-pham",
+    "titleBefore": "Rầy Rệp — Tìm hiểu đặc tính và đối tượng sử dụng",
+    "titleAfter": "Rầy Rệp — Tìm hiểu đặc tính và đối tượng sử dụng",
+    "fields": [
+      "externalHref"
+    ],
+    "imageBefore": 273,
+    "imageAfter": 273
+  },
+  {
+    "id": 1,
+    "slug": "tai-sao-nen-mua-phan-bon-co-nguon-goc-ro-rang",
+    "titleBefore": "Tại sao nên mua phân bón có nguồn gốc rõ ràng",
+    "titleAfter": "Biomax cùng nhà nông: tại sao nên mua phân bón có nguồn gốc rõ ràng",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 107,
+    "imageAfter": 261
+  },
+  {
+    "id": 2,
+    "slug": "the-le-chuong-trinh-khuyen-mai-duoc-mua-vang-trung-qua-to-nam-2024",
+    "titleBefore": "Thể lệ Chương trình Khuyến mại ĐƯỢC MÙA VÀNG TRÚNG QUÀ TO năm 2024",
+    "titleAfter": "Tư vấn và báo giá Biomax: bắt đầu từ nhu cầu của bà con",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 108,
+    "imageAfter": 276
+  },
+  {
+    "id": 3,
+    "slug": "phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-mua",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ PHÊ TRONG MÙA MƯA",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây cà phê trong mùa mưa",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 109,
+    "imageAfter": 318
+  },
+  {
+    "id": 4,
+    "slug": "phan-bon-mien-nam-voi-cay-mia-duong",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY MÍA ĐƯỜNG",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây mía đường",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 110,
+    "imageAfter": 295
+  },
+  {
+    "id": 5,
+    "slug": "phan-bon-mien-nam-voi-cay-ho-tieu",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY HỒ TIÊU",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây hồ tiêu",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 111,
+    "imageAfter": 291
+  },
+  {
+    "id": 6,
+    "slug": "phan-bon-mien-nam-voi-cay-dua-hau",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY DƯA HẤU",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây dưa hấu",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 112,
+    "imageAfter": 297
+  },
+  {
+    "id": 7,
+    "slug": "phan-bon-mien-nam-voi-cay-san-khoai-mi",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY SẮN (KHOAI MÌ)",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây sắn (khoai mì)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 113,
+    "imageAfter": 299
+  },
+  {
+    "id": 8,
+    "slug": "phan-bon-mien-nam-voi-cay-ca-chua",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ CHUA",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây cà chua",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 114,
+    "imageAfter": 307
+  },
+  {
+    "id": 9,
+    "slug": "phan-bon-mien-nam-voi-cay-chanh-day-chanh-leo",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY CHANH DÂY (CHANH LEO)",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây chanh dây (chanh leo)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 115,
+    "imageAfter": 313
+  },
+  {
+    "id": 10,
+    "slug": "phan-bon-mien-nam-voi-cay-xoai",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY XOÀI",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây xoài",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 116,
+    "imageAfter": 302
+  },
+  {
+    "id": 11,
+    "slug": "phan-bon-mien-nam-voi-cay-ca-phe-trong-mua-kho",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ PHÊ TRONG MÙA KHÔ",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây cà phê trong mùa khô",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 117,
+    "imageAfter": 319
+  },
+  {
+    "id": 12,
+    "slug": "phan-bon-mien-nam-voi-cay-chuoi",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY CHUỐI",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây chuối",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 118,
+    "imageAfter": 329
+  },
+  {
+    "id": 13,
+    "slug": "phan-bon-mien-nam-voi-cay-dieu",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY ĐIỀU",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây điều",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 119,
+    "imageAfter": 334
+  },
+  {
+    "id": 14,
+    "slug": "phan-bon-mien-nam-voi-cay-nho",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY NHO",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây nho",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 120,
+    "imageAfter": 338
+  },
+  {
+    "id": 15,
+    "slug": "phan-bon-mien-nam-voi-cay-ca-rot",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY CÀ RỐT",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây cà rốt",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 121,
+    "imageAfter": 347
+  },
+  {
+    "id": 16,
+    "slug": "phan-bon-mien-nam-voi-cay-rau-ho-thap-tu-cai-thao",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY RAU HỌ THẬP TỰ (CẢI THẢO)",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây cải thảo",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 122,
+    "imageAfter": 355
+  },
+  {
+    "id": 18,
+    "slug": "phan-bon-mien-nam-voi-cay-rau-ho-thap-tu-cai-bap-2",
+    "titleBefore": "Phân bón Miền Nam với cây rau họ thập tự (Cải bắp)",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây cải bắp",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 123,
+    "imageAfter": 123
+  },
+  {
+    "id": 17,
+    "slug": "phan-bon-mien-nam-voi-cay-rau-ho-thap-tu-cai-bap",
+    "titleBefore": "Phân bón Miền Nam với cây rau họ thập tự (Cải bắp)",
+    "titleAfter": "Biomax cùng nhà nông: tìm hiểu cây cải bắp",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 123,
+    "imageAfter": 123
+  },
+  {
+    "id": 21,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang-tiep-theo-va-het-2",
+    "titleBefore": "Phân bón Miền Nam và kỹ thuật canh tác cây khoai lang (Tiếp theo và hết)",
+    "titleAfter": "Biomax và kỹ thuật canh tác cây khoai lang (Tiếp theo và hết)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 125,
+    "imageAfter": 126
+  },
+  {
+    "id": 20,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang-tiep-theo-va-het",
+    "titleBefore": "Phân bón Miền Nam và kỹ thuật canh tác cây khoai lang (Tiếp theo và hết)",
+    "titleAfter": "Biomax và kỹ thuật canh tác cây khoai lang (Tiếp theo và hết)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 125,
+    "imageAfter": 126
+  },
+  {
+    "id": 23,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang",
+    "titleBefore": "Phân bón Miền Nam và kỹ thuật canh tác cây khoai lang",
+    "titleAfter": "Biomax và kỹ thuật canh tác cây khoai lang",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 126,
+    "imageAfter": 126
+  },
+  {
+    "id": 22,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-khoai-lang-2",
+    "titleBefore": "Phân bón Miền Nam và kỹ thuật canh tác cây khoai lang",
+    "titleAfter": "Biomax và kỹ thuật canh tác cây khoai lang",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 126,
+    "imageAfter": 126
+  },
+  {
+    "id": 25,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long-tiep-theo-va-het",
+    "titleBefore": "Phân bón Miền Nam và kỹ thuật canh tác cây Thanh long (tiếp theo và hết)",
+    "titleAfter": "Biomax và kỹ thuật canh tác cây Thanh long (tiếp theo và hết)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 127,
+    "imageAfter": 418
+  },
+  {
+    "id": 24,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long-tiep-theo-va-het-2",
+    "titleBefore": "Phân bón Miền Nam và kỹ thuật canh tác cây Thanh long (tiếp theo và hết)",
+    "titleAfter": "Biomax và kỹ thuật canh tác cây Thanh long (tiếp theo và hết)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 127,
+    "imageAfter": 418
+  },
+  {
+    "id": 26,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-sau-rieng-tiep-theo-va-het",
+    "titleBefore": "Phân bón Miền Nam và kỹ thuật canh tác cây sầu riêng (tiếp theo và hết)",
+    "titleAfter": "Biomax và kỹ thuật canh tác cây sầu riêng (tiếp theo và hết)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 128,
+    "imageAfter": 425
+  },
+  {
+    "id": 28,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long-2",
+    "titleBefore": "Phân bón Miền Nam và kỹ thuật canh tác cây Thanh long",
+    "titleAfter": "Biomax và kỹ thuật canh tác cây Thanh long",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 127,
+    "imageAfter": 418
+  },
+  {
+    "id": 27,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-thanh-long",
+    "titleBefore": "Phân bón Miền Nam và kỹ thuật canh tác cây Thanh long",
+    "titleAfter": "Biomax và kỹ thuật canh tác cây Thanh long",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 127,
+    "imageAfter": 418
+  },
+  {
+    "id": 30,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-sau-rieng",
+    "titleBefore": "Phân bón Miền Nam và kỹ thuật canh tác cây sầu riêng",
+    "titleAfter": "Biomax và kỹ thuật canh tác cây sầu riêng",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 128,
+    "imageAfter": 424
+  },
+  {
+    "id": 29,
+    "slug": "phan-bon-mien-nam-va-ky-thuat-canh-tac-cay-sau-rieng-2",
+    "titleBefore": "Phân bón Miền Nam và kỹ thuật canh tác cây sầu riêng",
+    "titleAfter": "Biomax và kỹ thuật canh tác cây sầu riêng",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 128,
+    "imageAfter": 424
+  },
+  {
+    "id": 32,
+    "slug": "gia-phan-bon-co-ha-nhiet-trong-qui-ii-2021",
+    "titleBefore": "Giá phân bón có hạ nhiệt trong quí II/2021",
+    "titleAfter": "Biomax cùng nhà nông: giá phân bón có hạ nhiệt trong quí II/2021",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 129,
+    "imageAfter": 129
+  },
+  {
+    "id": 31,
+    "slug": "gia-phan-bon-co-ha-nhiet-trong-qui-ii-2021-2",
+    "titleBefore": "Giá phân bón có hạ nhiệt trong quí II/2021",
+    "titleAfter": "Biomax cùng nhà nông: giá phân bón có hạ nhiệt trong quí II/2021",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 129,
+    "imageAfter": 129
+  },
+  {
+    "id": 34,
+    "slug": "ky-4-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo-va-het",
+    "titleBefore": "Kỳ 4: Vai trò phân hữu cơ Bio Gold G.A.P trong canh tác nông nghiệp (tiếp theo và hết)",
+    "titleAfter": "Biomax cùng nhà nông: Chất hữu cơ và humic trong đất — phần 4",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 130,
+    "imageAfter": 251
+  },
+  {
+    "id": 33,
+    "slug": "ky-4-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo-va-het-2",
+    "titleBefore": "Kỳ 4: Vai trò phân hữu cơ Bio Gold G.A.P trong canh tác nông nghiệp (tiếp theo và hết)",
+    "titleAfter": "Biomax cùng nhà nông: Chất hữu cơ và humic trong đất — phần 4",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 130,
+    "imageAfter": 251
+  },
+  {
+    "id": 35,
+    "slug": "cong-ty-co-phan-phan-bon-mien-nam-tu-hao-45-nam-nang-tam-nong-san-viet",
+    "titleBefore": "Công ty Cổ phần Phân bón Miền Nam: Tự hào 45 năm nâng tầm nông sản Việt",
+    "titleAfter": "Biomax: đồng hành từ lựa chọn sản phẩm đến cách sử dụng",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 131,
+    "imageAfter": 271
+  },
+  {
+    "id": 37,
+    "slug": "ky-3-vai-tro-huu-co-bio-gold-g-a-p-voi-canh-tac-nong-nghiep-tiep-theo-2",
+    "titleBefore": "Kỳ 3: Vai trò hữu cơ Bio Gold G.A.P với canh tác nông nghiệp (Tiếp theo)",
+    "titleAfter": "Biomax cùng nhà nông: Sự hình thành mùn và vai trò vi sinh vật — phần 3",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 132,
+    "imageAfter": 249
+  },
+  {
+    "id": 36,
+    "slug": "ky-3-vai-tro-huu-co-bio-gold-g-a-p-voi-canh-tac-nong-nghiep-tiep-theo",
+    "titleBefore": "Kỳ 3: Vai trò hữu cơ Bio Gold G.A.P với canh tác nông nghiệp (Tiếp theo)",
+    "titleAfter": "Biomax cùng nhà nông: Sự hình thành mùn và vai trò vi sinh vật — phần 3",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 132,
+    "imageAfter": 249
+  },
+  {
+    "id": 39,
+    "slug": "giao-luu-ky-thuat-chu-de-phan-huu-co-bio-gold-g-a-p",
+    "titleBefore": "Giao Lưu Kỹ Thuật chủ đề: Phân hữu cơ Bio Gold G.A.P",
+    "titleAfter": "Biomax cùng nhà nông: hiểu dinh dưỡng và chăm đất",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 133,
+    "imageAfter": 251
+  },
+  {
+    "id": 38,
+    "slug": "giao-luu-ky-thuat-chu-de-phan-huu-co-bio-gold-g-a-p-2",
+    "titleBefore": "Giao Lưu Kỹ Thuật chủ đề: Phân hữu cơ Bio Gold G.A.P",
+    "titleAfter": "Biomax cùng nhà nông: hiểu dinh dưỡng và chăm đất",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 133,
+    "imageAfter": 251
+  },
+  {
+    "id": 41,
+    "slug": "ky-2-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo",
+    "titleBefore": "Kỳ 2: Vai trò phân hữu cơ Bio-gold G.A.P trong canh tác nông nghiệp (tiếp theo)",
+    "titleAfter": "Biomax cùng nhà nông: Vai trò chất hữu cơ trong đất — phần 2",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 134,
+    "imageAfter": 429
+  },
+  {
+    "id": 40,
+    "slug": "ky-2-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-tiep-theo-2",
+    "titleBefore": "Kỳ 2: Vai trò phân hữu cơ Bio-gold G.A.P trong canh tác nông nghiệp (tiếp theo)",
+    "titleAfter": "Biomax cùng nhà nông: Vai trò chất hữu cơ trong đất — phần 2",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 134,
+    "imageAfter": 429
+  },
+  {
+    "id": 43,
+    "slug": "ky-1-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep",
+    "titleBefore": "Kỳ 1: Vai trò phân hữu cơ Bio-gold G.A.P trong canh tác nông nghiệp",
+    "titleAfter": "Biomax cùng nhà nông: Tìm hiểu chất hữu cơ trong canh tác — phần 1",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 134,
+    "imageAfter": 452
+  },
+  {
+    "id": 42,
+    "slug": "ky-1-vai-tro-phan-huu-co-bio-gold-g-a-p-trong-canh-tac-nong-nghiep-2",
+    "titleBefore": "Kỳ 1: Vai trò phân hữu cơ Bio-gold G.A.P trong canh tác nông nghiệp",
+    "titleAfter": "Biomax cùng nhà nông: Tìm hiểu chất hữu cơ trong canh tác — phần 1",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 134,
+    "imageAfter": 452
+  },
+  {
+    "id": 45,
+    "slug": "bai-5-bo-b-va-vai-tro-doi-voi-cay-trong-tiep-theo",
+    "titleBefore": "Bài 5: BO (B) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG (Tiếp theo)",
+    "titleAfter": "Biomax cùng nhà nông: bài 5: BO (B) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG (Tiếp theo)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 135,
+    "imageAfter": 135
+  },
+  {
+    "id": 44,
+    "slug": "bai-5-bo-b-va-vai-tro-doi-voi-cay-trong-tiep-theo-2",
+    "titleBefore": "Bài 5: BO (B) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG (Tiếp theo)",
+    "titleAfter": "Biomax cùng nhà nông: bài 5: BO (B) VÀ VAI TRÒ ĐỐI VỚI CÂY TRỒNG (Tiếp theo)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 135,
+    "imageAfter": 135
+  },
+  {
+    "id": 51,
+    "slug": "phan-bon-mien-nam-voi-cay-cao-su-2",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY CAO SU",
+    "titleAfter": "Biomax VỚI CÂY CAO SU",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 137,
+    "imageAfter": 137
+  },
+  {
+    "id": 50,
+    "slug": "phan-bon-mien-nam-voi-cay-cao-su",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY CAO SU",
+    "titleAfter": "Biomax VỚI CÂY CAO SU",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 137,
+    "imageAfter": 137
+  },
+  {
+    "id": 56,
+    "slug": "anh-huong-dich-covid-19-den-thi-truong-phan-bon-ra-sao",
+    "titleBefore": "Ảnh hưởng Dịch Covid-19 đến thị trường phân bón ra sao?",
+    "titleAfter": "Biomax cùng nhà nông: ảnh hưởng Dịch Covid-19 đến thị trường phân bón ra sao?",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 140,
+    "imageAfter": 140
+  },
+  {
+    "id": 58,
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac-tiep-theo-2",
+    "titleBefore": "CÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC (Tiếp theo)",
+    "titleAfter": "Biomax cùng nhà nông: cÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC (Tiếp theo)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 141,
+    "imageAfter": 141
+  },
+  {
+    "id": 57,
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac-tiep-theo",
+    "titleBefore": "CÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC (Tiếp theo)",
+    "titleAfter": "Biomax cùng nhà nông: cÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC (Tiếp theo)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 141,
+    "imageAfter": 141
+  },
+  {
+    "id": 66,
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac-2",
+    "titleBefore": "CÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC",
+    "titleAfter": "Biomax cùng nhà nông: cÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 141,
+    "imageAfter": 141
+  },
+  {
+    "id": 65,
+    "slug": "cay-ca-phe-va-ky-thuat-canh-tac",
+    "titleBefore": "CÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC",
+    "titleAfter": "Biomax cùng nhà nông: cÂY CÀ PHÊ VÀ KỸ THUẬT CANH TÁC",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 141,
+    "imageAfter": 141
+  },
+  {
+    "id": 68,
+    "slug": "bai-5-vi-luong-sat-fe-doi-voi-cay-trong-2",
+    "titleBefore": "Bài 5: VI LƯỢNG SẮT (Fe) ĐỐI VỚI CÂY TRỒNG",
+    "titleAfter": "Biomax cùng nhà nông: bài 5: VI LƯỢNG SẮT (Fe) ĐỐI VỚI CÂY TRỒNG",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 144,
+    "imageAfter": 144
+  },
+  {
+    "id": 67,
+    "slug": "bai-5-vi-luong-sat-fe-doi-voi-cay-trong",
+    "titleBefore": "Bài 5: VI LƯỢNG SẮT (Fe) ĐỐI VỚI CÂY TRỒNG",
+    "titleAfter": "Biomax cùng nhà nông: bài 5: VI LƯỢNG SẮT (Fe) ĐỐI VỚI CÂY TRỒNG",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 144,
+    "imageAfter": 144
+  },
+  {
+    "id": 70,
+    "slug": "silic-va-vai-tro-dinh-duong-voi-voi-cay-trong-tiep-theo",
+    "titleBefore": "SILIC VÀ VAI TRÒ DINH DƯỠNG VỚI VỚI CÂY TRỒNG (Tiếp theo)",
+    "titleAfter": "SILIC VÀ VAI TRÒ DINH DƯỠNG VỚI VỚI CÂY TRỒNG (Tiếp theo)",
+    "fields": [
+      "body"
+    ],
+    "imageBefore": 145,
+    "imageAfter": 145
+  },
+  {
+    "id": 69,
+    "slug": "silic-va-vai-tro-dinh-duong-voi-voi-cay-trong-tiep-theo-2",
+    "titleBefore": "SILIC VÀ VAI TRÒ DINH DƯỠNG VỚI VỚI CÂY TRỒNG (Tiếp theo)",
+    "titleAfter": "SILIC VÀ VAI TRÒ DINH DƯỠNG VỚI VỚI CÂY TRỒNG (Tiếp theo)",
+    "fields": [
+      "body"
+    ],
+    "imageBefore": 145,
+    "imageAfter": 145
+  },
+  {
+    "id": 72,
+    "slug": "phan-bon-mien-nam-voi-cay-an-trai",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY ĂN TRÁI",
+    "titleAfter": "Biomax VỚI CÂY ĂN TRÁI",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 146,
+    "imageAfter": 146
+  },
+  {
+    "id": 71,
+    "slug": "phan-bon-mien-nam-voi-cay-an-trai-2",
+    "titleBefore": "PHÂN BÓN MIỀN NAM VỚI CÂY ĂN TRÁI",
+    "titleAfter": "Biomax VỚI CÂY ĂN TRÁI",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 146,
+    "imageAfter": 146
+  },
+  {
+    "id": 78,
+    "slug": "bai-4-ma-gie-va-vai-tro-dinh-duong-trong-cay-trong",
+    "titleBefore": "Bài 4: MA GIÊ VÀ VAI TRÒ DINH DƯỠNG TRONG CÂY TRỒNG",
+    "titleAfter": "Biomax cùng nhà nông: bài 4: MA GIÊ VÀ VAI TRÒ DINH DƯỠNG TRONG CÂY TRỒNG",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 149,
+    "imageAfter": 149
+  },
+  {
+    "id": 77,
+    "slug": "bai-4-ma-gie-va-vai-tro-dinh-duong-trong-cay-trong-2",
+    "titleBefore": "Bài 4: MA GIÊ VÀ VAI TRÒ DINH DƯỠNG TRONG CÂY TRỒNG",
+    "titleAfter": "Biomax cùng nhà nông: bài 4: MA GIÊ VÀ VAI TRÒ DINH DƯỠNG TRONG CÂY TRỒNG",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 149,
+    "imageAfter": 149
+  },
+  {
+    "id": 80,
+    "slug": "suc-khoe-dat-van-de-can-doi-vo-co-huu-co-tranh-cuc-doan",
+    "titleBefore": "SỨC KHỎE ĐẤT, VẤN ĐỀ CÂN ĐỐI VÔ CƠ – HỮU CƠ, TRÁNH CỰC ĐOAN",
+    "titleAfter": "SỨC KHỎE ĐẤT, VẤN ĐỀ CÂN ĐỐI VÔ CƠ – HỮU CƠ, TRÁNH CỰC ĐOAN",
+    "fields": [
+      "body",
+      "image"
+    ],
+    "imageBefore": 150,
+    "imageAfter": 251
+  },
+  {
+    "id": 79,
+    "slug": "suc-khoe-dat-van-de-can-doi-vo-co-huu-co-tranh-cuc-doan-2",
+    "titleBefore": "SỨC KHỎE ĐẤT, VẤN ĐỀ CÂN ĐỐI VÔ CƠ – HỮU CƠ, TRÁNH CỰC ĐOAN",
+    "titleAfter": "SỨC KHỎE ĐẤT, VẤN ĐỀ CÂN ĐỐI VÔ CƠ – HỮU CƠ, TRÁNH CỰC ĐOAN",
+    "fields": [
+      "body",
+      "image"
+    ],
+    "imageBefore": 150,
+    "imageAfter": 251
+  },
+  {
+    "id": 82,
+    "slug": "mua-vu-gieo-cay-va-bon-phan-npk-cho-cay-lua-2",
+    "titleBefore": "MÙA VỤ GIEO CẤY VÀ BÓN PHÂN NPK CHO CÂY LÚA",
+    "titleAfter": "Biomax cùng nhà nông: mÙA VỤ GIEO CẤY VÀ BÓN PHÂN NPK CHO CÂY LÚA",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 151,
+    "imageAfter": 151
+  },
+  {
+    "id": 81,
+    "slug": "mua-vu-gieo-cay-va-bon-phan-npk-cho-cay-lua",
+    "titleBefore": "MÙA VỤ GIEO CẤY VÀ BÓN PHÂN NPK CHO CÂY LÚA",
+    "titleAfter": "Biomax cùng nhà nông: mÙA VỤ GIEO CẤY VÀ BÓN PHÂN NPK CHO CÂY LÚA",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 151,
+    "imageAfter": 151
+  },
+  {
+    "id": 85,
+    "slug": "giai-phap-bon-phan-trong-mua-kho",
+    "titleBefore": "GIẢI PHÁP BÓN PHÂN TRONG MÙA KHÔ",
+    "titleAfter": "Biomax cùng nhà nông: gIẢI PHÁP BÓN PHÂN TRONG MÙA KHÔ",
+    "fields": [
+      "title",
+      "excerpt",
+      "body",
+      "image"
+    ],
+    "imageBefore": 141,
+    "imageAfter": 251
+  },
+  {
+    "id": 86,
+    "slug": "vai-tro-dinh-duong-cua-luu-huynh-trong-cay-trong-tiep-theo",
+    "titleBefore": "VAI TRÒ DINH DƯỠNG CỦA LƯU HUỲNH TRONG CÂY TRỒNG (Tiếp theo)",
+    "titleAfter": "VAI TRÒ DINH DƯỠNG CỦA LƯU HUỲNH TRONG CÂY TRỒNG (Tiếp theo)",
+    "fields": [
+      "body"
+    ],
+    "imageBefore": 153,
+    "imageAfter": 153
+  },
+  {
+    "id": 88,
+    "slug": "phat-trien-nong-nghiep-huu-co",
+    "titleBefore": "PHÁT TRIỂN NÔNG NGHIỆP HỮU CƠ",
+    "titleAfter": "PHÁT TRIỂN NÔNG NGHIỆP HỮU CƠ",
+    "fields": [
+      "body"
+    ],
+    "imageBefore": 154,
+    "imageAfter": 154
+  },
+  {
+    "id": 87,
+    "slug": "phat-trien-nong-nghiep-huu-co-2",
+    "titleBefore": "PHÁT TRIỂN NÔNG NGHIỆP HỮU CƠ",
+    "titleAfter": "PHÁT TRIỂN NÔNG NGHIỆP HỮU CƠ",
+    "fields": [
+      "body"
+    ],
+    "imageBefore": 154,
+    "imageAfter": 154
+  },
+  {
+    "id": 90,
+    "slug": "san-pham-phan-bon-mien-nam-phan-bon-hon-hop-mot-hat-npk-20-20-15te",
+    "titleBefore": "SẢN PHẨM PHÂN BÓN MIỀN NAM, PHÂN BÓN HỖN HỢP MỘT HẠT NPK 20-20-15+TE",
+    "titleAfter": "BL90 Biomax: tìm hiểu NPK 9–9–9, humic và Bacillus spp.",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 156,
+    "imageAfter": 272
+  },
+  {
+    "id": 91,
+    "slug": "hoi-thao-bon-phan-mien-nam-khu-vuc-bao-loc-lam-dong",
+    "titleBefore": "HỘI THẢO BÓN PHÂN MIỀN NAM KHU VỰC BẢO LỘC LÂM ĐỒNG",
+    "titleAfter": "Gửi tình trạng vườn để trao đổi cùng Biomax",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 157,
+    "imageAfter": 257
+  },
+  {
+    "id": 92,
+    "slug": "phan-huu-co-bio-gold-va-vai-tro-cai-tao-dat-trong-cay",
+    "titleBefore": "PHÂN HỮU CƠ BIO-GOLD VÀ VAI TRÒ CẢI TẠO ĐẤT TRỒNG CÂY",
+    "titleAfter": "BL90 Biomax và định hướng chăm đất, hỗ trợ bộ rễ",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 158,
+    "imageAfter": 272
+  },
+  {
+    "id": 96,
+    "slug": "bai-2-phan-lan-va-su-phan-loai-lan-tiep-theo-3",
+    "titleBefore": "Bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN (Tiếp theo)",
+    "titleAfter": "Biomax cùng nhà nông: bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN (Tiếp theo)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 161,
+    "imageAfter": 161
+  },
+  {
+    "id": 98,
+    "slug": "bai-2-phan-lan-va-su-phan-loai-lan-tiep-theo",
+    "titleBefore": "Bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN (tiếp theo)",
+    "titleAfter": "Biomax cùng nhà nông: bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN (tiếp theo)",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 161,
+    "imageAfter": 161
+  },
+  {
+    "id": 99,
+    "slug": "bai-2-phan-lan-va-su-phan-loai-lan",
+    "titleBefore": "Bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN",
+    "titleAfter": "Biomax cùng nhà nông: bài 2: PHÂN LÂN VÀ SỰ PHÂN LOẠI LÂN",
+    "fields": [
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 159,
+    "imageAfter": 159
+  },
+  {
+    "id": 110,
+    "slug": "chuong-trinh-khuyen-mai-ap-dung-cho-ba-con-nong-dan",
+    "titleBefore": "CHƯƠNG TRÌNH KHUYẾN MẠI ÁP DỤNG CHO BÀ CON NÔNG DÂN",
+    "titleAfter": "Tìm hiểu và đặt mua Vua Diệt Rầy Rệp qua Biomax",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 170,
+    "imageAfter": 273
+  },
+  {
+    "id": 109,
+    "slug": "chuong-trinh-khuyen-mai-ap-dung-cho-ba-con-nong-dan-2",
+    "titleBefore": "CHƯƠNG TRÌNH KHUYẾN MẠI ÁP DỤNG CHO BÀ CON NÔNG DÂN",
+    "titleAfter": "Tìm hiểu và đặt mua BL90 qua kênh Biomax",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 169,
+    "imageAfter": 272
+  },
+  {
+    "id": 108,
+    "slug": "chuong-trinh-khuyen-mai-ap-dung-cho-ba-con-nong-dan-3",
+    "titleBefore": "CHƯƠNG TRÌNH KHUYẾN MẠI ÁP DỤNG CHO BÀ CON NÔNG DÂN",
+    "titleAfter": "Nhận báo giá sản phẩm Biomax như thế nào?",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 168,
+    "imageAfter": 276
+  },
+  {
+    "id": 107,
+    "slug": "phan-bon-mien-nam-to-chuc-toa-dam-chao-mung-ngay-quoc-te-nam-gioi-19-11",
+    "titleBefore": "PHÂN BÓN MIỀN NAM TỔ CHỨC TỌA ĐÀM CHÀO MỪNG NGÀY QUỐC TẾ NAM GIỚI 19/11",
+    "titleAfter": "Kết nối với Biomax: thông tin rõ, trao đổi trực tiếp",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 167,
+    "imageAfter": 261
+  },
+  {
+    "id": 106,
+    "slug": "phan-bon-mien-nam-lam-viec-voi-tap-doan-hoa-chat-viet-nam-ra-soat-ket-qua-nam-2026-xay-dung-ke-hoach-nam-2027",
+    "titleBefore": "PHÂN BÓN MIỀN NAM LÀM VIỆC VỚI TẬP ĐOÀN HOÁ CHẤT VIỆT NAM: RÀ SOÁT KẾT QUẢ NĂM 2026, XÂY DỰNG KẾ HOẠCH NĂM 2027",
+    "titleAfter": "Biomax: thông tin doanh nghiệp và hai sản phẩm hiện có",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 166,
+    "imageAfter": 271
+  },
+  {
+    "id": 105,
+    "slug": "phan-bon-mien-nam-dong-hanh-cung-ca-phe-arabica-son-la-bang-giai-phap-dinh-duong-phu-hop",
+    "titleBefore": "PHÂN BÓN MIỀN NAM – ĐỒNG HÀNH CÙNG CÀ PHÊ ARABICA SƠN LA BẰNG GIẢI PHÁP DINH DƯỠNG PHÙ HỢP",
+    "titleAfter": "Biomax cùng người trồng cà phê: chọn sản phẩm theo giai đoạn",
+    "fields": [
+      "image",
+      "date",
+      "title",
+      "excerpt",
+      "body"
+    ],
+    "imageBefore": 165,
+    "imageAfter": 252
+  }
+]

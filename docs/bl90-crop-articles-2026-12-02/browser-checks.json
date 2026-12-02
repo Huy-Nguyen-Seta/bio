@@ -1,0 +1,106 @@
+[
+  {
+    "id": 3,
+    "width": 1440,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 26,
+    "width": 1440,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 77,
+    "width": 1440,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 3,
+    "width": 390,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 26,
+    "width": 390,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 50,
+    "width": 390,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 51,
+    "width": 390,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 65,
+    "width": 390,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 66,
+    "width": 390,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 44,
+    "width": 390,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 67,
+    "width": 390,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 77,
+    "width": 390,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "id": 81,
+    "width": 390,
+    "images": true,
+    "benefits": true,
+    "overflow": false,
+    "errors": []
+  }
+]

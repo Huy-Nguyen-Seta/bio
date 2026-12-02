@@ -119,12 +119,12 @@ export const HomePage: GlobalConfig = {
           ],
         },
         {
-          label: "Quan hệ cổ đông",
+          label: "Nhãn và tài liệu",
           fields: [
             {
               name: "shareholders",
               type: "group",
-              label: "Khối cổ đông",
+              label: "Thông tin để đối chiếu",
               fields: [
                 text("title", "Tiêu đề", "Quan hệ cổ đông"),
                 { name: "desc", type: "textarea", label: "Mô tả" },
@@ -134,7 +134,7 @@ export const HomePage: GlobalConfig = {
                 {
                   name: "cards",
                   type: "array",
-                  label: "3 thẻ (Báo cáo tài chính, Đại hội…)",
+                  label: "Ảnh nhãn và bảng sản phẩm",
                   labels: { singular: "Thẻ", plural: "Thẻ" },
                   fields: [
                     { name: "title", type: "text", required: true, label: "Tiêu đề" },
@@ -170,7 +170,7 @@ export const HomePage: GlobalConfig = {
           ],
         },
         {
-          label: "Phát triển bền vững",
+          label: "Biomax đồng hành",
           fields: [
             {
               name: "sustain",
@@ -194,7 +194,7 @@ export const HomePage: GlobalConfig = {
           ],
         },
         {
-          label: "Vì sao chọn & Nhà máy",
+          label: "Giải đáp & Tư vấn",
           fields: [
             {
               name: "why",

@@ -145,7 +145,7 @@ export default function ProductList({ products, tree, brands, texts, initialCat 
             <div className="widget">
               <div className="widget-title">{texts.brandsTitle}</div>
               <div className="widget-content facet">
-                {brands.map((b) => {
+                {brands.filter((b) => (brandCount[b.id] ?? 0) > 0).map((b) => {
                   const on = brandSel.includes(b.id);
                   return (
                     <button key={b.id} type="button" className={`facet-check${on ? " checked" : ""}`} onClick={() => setBrandSel((s) => (on ? s.filter((x) => x !== b.id) : [...s, b.id]))}>
