@@ -4,7 +4,39 @@ Cập nhật ngày 02/12/2026. Repository: https://github.com/Huy-Nguyen-Seta/bi
 
 Nhánh chỉnh sửa: `codex/biomax-homepage-flow`. PR: https://github.com/Huy-Nguyen-Seta/bio/pull/1
 
-Các thay đổi dưới đây đã được đẩy lên nhánh GitHub; chưa merge hoặc triển khai lên website chính thức tại thời điểm ghi tài liệu này.
+Bản thiết kế tại commit `6ac4b55` đã được triển khai lên https://biomax.vn và https://www.biomax.vn ngày 02/12/2026. Mã nguồn vẫn nằm trên nhánh PR, chưa merge vào main. Thông tin triển khai và cách quay lui thực tế được ghi bên dưới.
+
+## Bản đang chạy trên server — 02/12/2026
+
+- Commit triển khai: `6ac4b55` (giao diện `812a25f` cùng README hướng dẫn).
+- Service: `phanbon-web`, cổng nội bộ `127.0.0.1:3010`.
+- Thư mục bản mới: `/opt/phanbon-web-staging-6ac4b55`. Đây hiện là thư mục production dù tên có chữ staging.
+- Bản ứng dụng trước khi triển khai vẫn nằm ở `/opt/phanbon-web`.
+- Cấu hình chuyển phiên bản: `/etc/systemd/system/phanbon-web.service.d/biomax-release.conf`, chỉ ghi đè `WorkingDirectory`.
+- Cấu hình môi trường service vẫn dùng `/opt/phanbon-web/.env.production`; database và media tiếp tục dùng đường dẫn production hiện có. Không xóa thư mục ứng dụng cũ vì service còn dùng file môi trường ở đó.
+- Backup trước triển khai: `/var/backups/biomax/20261202-113029/`, gồm `payload.db`, `media.tar.gz` và thư mục `app`. Database được sao lưu bằng SQLite backup API.
+- File SSH `.env` chỉ lưu trên máy làm việc và đã được loại khỏi Git; không đưa mật khẩu vào repository.
+
+### Quay nhanh website về bản chạy trước khi triển khai
+
+Trên server, với quyền quản trị, sửa file drop-in ở trên thành nội dung sau:
+
+```ini
+[Service]
+WorkingDirectory=/opt/phanbon-web
+```
+
+Sau đó chạy:
+
+```bash
+systemctl daemon-reload
+systemctl restart phanbon-web
+systemctl is-active phanbon-web
+```
+
+Kiểm tra trang chủ, sản phẩm và `/admin` qua HTTPS sau khi chuyển. Cách này dùng lại mã nguồn/build trước triển khai và giữ dữ liệu CMS hiện tại; không tự khôi phục dữ liệu CMS về thời điểm backup. Muốn dùng lại bản mới, đổi `WorkingDirectory` về `/opt/phanbon-web-staging-6ac4b55` rồi reload/restart tương tự. Bản cũ phải được giữ nguyên để cách quay nhanh này còn hoạt động.
+
+Không chạy seed hoặc khôi phục database chỉ để đổi giao diện. Backup database/media chỉ dùng khi thực sự cần khôi phục dữ liệu và đã xem xét những cập nhật CMS phát sinh sau thời điểm sao lưu.
 
 ## Các mốc phiên bản
 
