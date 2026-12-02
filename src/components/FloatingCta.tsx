@@ -64,8 +64,9 @@ export default function FloatingCta({ data }: { data: Cta }) {
               href={data.zalo}
               target="_blank"
               rel="noreferrer"
-              style={{ ["--bg-color" as string]: "#00a650" }}
-              aria-label="Zalo"
+              style={{ ["--bg-color" as string]: "#0068ff" }}
+              aria-label="Zalo Biomax"
+              title={`Zalo Biomax: ${data.phone}`}
             >
               <Zalo />
             </a>
@@ -94,17 +95,22 @@ export default function FloatingCta({ data }: { data: Cta }) {
         </button>
       </div>
 
-      <div className="biomax-mobile-contact" aria-label="Liên hệ nhanh Biomax">
+      <div className={`biomax-mobile-contact${data.zalo ? " has-zalo" : ""}`} aria-label="Liên hệ nhanh Biomax">
         <a href={`tel:${data.phone}`}>
           <Phone width={18} height={18} />
           Gọi Biomax
         </a>
+        {data.zalo && (
+          <a href={data.zalo} target="_blank" rel="noreferrer" aria-label="Zalo Biomax">
+            <Zalo width={20} height={20} /> Zalo
+          </a>
+        )}
         <a
           href="https://www.facebook.com/biomax14"
           target="_blank"
           rel="noreferrer"
         >
-          Nhắn Facebook ↗
+          {data.zalo ? "Facebook ↗" : "Nhắn Facebook ↗"}
         </a>
       </div>
     </>

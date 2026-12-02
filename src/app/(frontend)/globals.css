@@ -4205,3 +4205,27 @@ a.qr-item:hover {
  .acc-body>ul, .pdt-facts dt, .pdt-facts dd { font-size:17px; }
  .usage-table { font-size:16px; }
 }
+
+/* Banner controls remain visible and usable on phones and desktops. */
+.home-banner .banner-nav { display:block; }
+.home-banner .banner-nav .nav-btn {
+ width:clamp(36px,2.5rem,60px); height:clamp(36px,2.5rem,60px);
+ margin-top:0; transform:translateY(-50%); background:rgba(0,91,43,.78);
+ color:#fff; border:1px solid rgba(255,255,255,.85); border-radius:50%;
+ display:grid; place-items:center; cursor:pointer;
+}
+.home-banner .banner-nav .nav-btn:hover { background:#007d3d; }
+.home-banner .banner-nav .prev { left:clamp(8px,.8rem,24px); }
+.home-banner .banner-nav .next { right:clamp(8px,.8rem,24px); }
+.home-banner .banner-nav svg { width:22px; height:22px; }
+.home-banner .banner-pagination { gap:10px; bottom:14px; left:22px; }
+.home-banner .banner-pagination button { width:12px; height:12px; margin:0; border:1px solid #006d36; cursor:pointer; }
+.home-banner .banner-pagination .swiper-pagination-bullet-active { background:#ffcb04; }
+.home-banner .banner-nav button:focus-visible, .home-banner .banner-pagination button:focus-visible { outline:3px solid #ffcb04; outline-offset:3px; }
+@media(max-width:767px) {
+ .home-banner .banner-pagination { gap:9px; bottom:8px; left:16px; }
+ .home-banner .banner-pagination button { width:10px; height:10px; }
+ .home-banner .next-section { display:none; }
+}
+
+@media(max-width:767px) { .biomax-mobile-contact.has-zalo { grid-template-columns:repeat(3,minmax(0,1fr)); } }
