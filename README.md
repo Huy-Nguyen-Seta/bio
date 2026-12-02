@@ -1,3 +1,100 @@
+# Biomax — lịch sử thay đổi và cách quay lại phiên bản trước
+
+Cập nhật ngày 02/12/2026. Repository: https://github.com/Huy-Nguyen-Seta/bio
+
+Nhánh chỉnh sửa: `codex/biomax-homepage-flow`. PR: https://github.com/Huy-Nguyen-Seta/bio/pull/1
+
+Các thay đổi dưới đây đã được đẩy lên nhánh GitHub; chưa merge hoặc triển khai lên website chính thức tại thời điểm ghi tài liệu này.
+
+## Các mốc phiên bản
+
+| Commit | Phiên bản | Khi nào chọn |
+|---|---|---|
+| `0b608fe5d52ba642a5aabbd0fbbffc37f705b3e5` | Mã nguồn ban đầu trước đợt chỉnh trang chủ | Muốn quay về mã nguồn gốc của đợt làm việc này |
+| `96d3e3f086a33207061eea9059da4ffd662e7ca4` | Sắp xếp lại flow trang chủ, sửa nhận diện và thông tin liên hệ | Muốn xem bản chỉnh đầu tiên |
+| `531d3c08e43b0d59fe37578c6115e9156e775166` | Bản thiết kế thử theo hướng tối giản | Phiên bản ngay trước lần khôi phục phong cách gốc; không phải giao diện gốc |
+| `812a25fdde9cfacf29883f873cca1121686c100c` | Giữ phong cách gốc, bổ sung flow và thông tin hai sản phẩm | Bản giao diện hiện tại được bàn giao |
+
+## Những gì đã thay đổi
+
+### Trang chủ và phong cách giao diện
+
+- Flow: banner → giới thiệu ảnh ghép → chọn nhu cầu → BL90 → Rầy Rệp → nhãn/bảng cây trồng → Biomax đồng hành → giải đáp → tư vấn miễn phí.
+- Dùng lại phong cách gốc: menu trải ngang, màu xanh–vàng, ảnh ghép, nền ảnh toàn chiều ngang, bốn ô kính và thẻ ảnh tương tác.
+- Bổ sung hai khối sản phẩm với ảnh chai, mô tả, điểm nổi bật, bảng thành phần có thể mở xem, nút tới trang chi tiết và tư vấn.
+- Bỏ dấu “+” sau số lượng sản phẩm; ẩn khối dữ liệu trống và nút điều khiển slider chỉ có một ảnh.
+- Tăng khả năng đọc của mô tả và thông tin liên hệ; chỉnh khoảng cách, ảnh và bố cục trên điện thoại, tránh tràn ngang.
+- Loại bỏ các component/CSS của bản thiết kế tối giản trong lần sửa cuối.
+
+### Nhận diện, điều hướng và liên hệ
+
+- Đồng bộ tên Biomax trong SEO, tiêu đề CMS, mô tả logo và nhận diện nhãn hiệu sản phẩm.
+- Chuẩn hóa liên kết nội bộ; ẩn bộ lọc nhãn hiệu không có sản phẩm.
+- Giữ cụm liên hệ nổi theo giao diện gốc, bổ sung Facebook; tránh liên kết Zalo và mã QR rỗng.
+- Có thanh gọi điện/Facebook trên điện thoại; menu di động hỗ trợ Escape, giữ và trả focus bàn phím.
+- Chỉnh cấu hình xử lý CSS để không áp dụng Tailwind loader cho CSS Module.
+
+### Nội dung sản phẩm và dữ liệu
+
+- Chỉ tập trung BL90 và Rầy Rệp; bảng thành phần, quy cách và ảnh lấy từ dữ liệu CMS.
+- Nội dung BL90 đề cập NPK 9–9–9, axit humic 3%, Bacillus spp. và công dụng theo nhãn. Không thêm khẳng định ổn định pH đất hoặc so sánh vượt trội khi chưa có căn cứ.
+- Không tạo thêm bảng/cột cơ sở dữ liệu trong đợt sửa này, không seed hoặc ghi dữ liệu production.
+- Trang chi tiết sản phẩm/bài viết và migration tương ứng đã có trong mã nguồn ban đầu.
+
+Các file chính: `src/app/(frontend)/page.tsx`, `src/app/(frontend)/globals.css`, `src/components/ClassicProductStories.tsx`, `Header.tsx`, `FloatingCta.tsx`, `About.tsx`, `Services.tsx`, `Sustain.tsx`, `Why.tsx`, `Factories.tsx`, `HeroBanner.tsx`. Chi tiết ánh xạ CMS: [docs/biomax-homepage.md](docs/biomax-homepage.md).
+
+## Cách xem lại một phiên bản mà không thay đổi nhánh đang dùng
+
+Chạy trong thư mục repository. Cách dưới đây tạo một thư mục mã nguồn riêng, giữ nguyên nhánh hiện tại:
+
+```powershell
+git fetch origin
+git worktree add --detach ../biomax-original-preview 0b608fe5d52ba642a5aabbd0fbbffc37f705b3e5
+```
+
+Đổi hash thành một mốc trong bảng nếu muốn xem phiên bản khác. Thư mục mới không tự có `.env.local`, database hoặc media; phải cấu hình bản sao dữ liệu để chạy thử. Không trỏ bản thử vào database production.
+
+## Cách hoàn tác trên nhánh hiện tại và lưu lại lịch sử
+
+Trước khi làm: kiểm tra `git status`, lưu hoặc commit công việc còn dang dở, sao lưu database/media và xác định đúng nhánh. Những lệnh này dành cho người cần hoàn tác sau này, chưa được chạy trong lần bàn giao này.
+
+Chỉ bỏ lần sửa cuối, quay giao diện về bản `531d3c0`:
+
+```powershell
+git revert 812a25fdde9cfacf29883f873cca1121686c100c
+```
+
+Bỏ cả ba lần sửa giao diện trong đợt này, quay phần mã thay đổi về mốc ban đầu `0b608fe` (README này vẫn được giữ lại):
+
+```powershell
+git revert 812a25fdde9cfacf29883f873cca1121686c100c
+git revert 531d3c08e43b0d59fe37578c6115e9156e775166
+git revert 96d3e3f086a33207061eea9059da4ffd662e7ca4
+```
+
+Hai lựa chọn trên là phương án thay thế nhau, không chạy liên tiếp cả hai. Nếu có xung đột, giải quyết và chạy `git revert --continue`; để hủy lượt revert đang dở, dùng `git revert --abort`. Các commit mới phát sinh sau ngày bàn giao có thể cần được xem xét riêng.
+
+Sau khi hoàn tác: chạy kiểm tra/build, xem lại giao diện và CMS rồi mới push, review và triển khai theo quy trình hosting. Git revert không tự cập nhật website đang chạy. Không dùng force push hoặc reset nhánh chia sẻ để thực hiện hướng dẫn này.
+
+## Phần Git không khôi phục được
+
+Git lưu mã nguồn, không lưu trạng thái database CMS, ảnh upload, tài khoản quản trị hoặc biến môi trường. Vì vậy quay lại commit cũ không tự khôi phục banner, bài viết, sản phẩm hay ngày xuất bản từng sửa trong CMS. Muốn quay về toàn bộ website tại một thời điểm phải có backup database và media tương ứng, cùng cấu hình môi trường phù hợp.
+
+Giữ nguyên database/media production khi chỉ triển khai lại giao diện. Không chạy `npm run seed` hoặc `SEED_FORCE` để quay lui vì có thể thay dữ liệu CMS bằng dữ liệu mẫu của website nguồn. Không tự rollback migration nếu chưa kiểm tra tương thích và backup.
+
+## Kiểm tra bản giao diện 812a25f
+
+- ESLint, TypeScript và production build đạt.
+- Kiểm tra trình duyệt ở 1440, 768, 390, 360 px: không tràn ngang, ảnh tải đầy đủ, không lỗi JavaScript.
+- Kiểm tra mở bảng thành phần, điều hướng nội trang, menu di động và thao tác bàn phím.
+- Hai trang chi tiết sản phẩm trả về HTTP 200 với bản sao dữ liệu công khai dùng chạy thử.
+
+---
+
+## Tài liệu kỹ thuật ban đầu
+
+Phần bên dưới được giữ để tham khảo mã nguồn ban đầu. Các tên thương hiệu, số lượng sản phẩm và hướng dẫn seed trong phần cũ không mô tả trạng thái Biomax hiện tại; không dùng seed để khôi phục website.
+
 # Phân Bón Miền Nam – Next.js + Payload CMS
 
 Bản dựng lại https://phanbonmiennam.com.vn bằng **Next.js 16 (App Router) + Tailwind v4 + Swiper**, quản lý nội dung bằng **Payload CMS 3** (nhúng sẵn trong Next, SQLite) — cùng mô hình với repo `webdearpulse`.
