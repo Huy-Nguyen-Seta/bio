@@ -4172,3 +4172,16 @@ a.qr-item:hover {
 .home-6-wrap .is-big .desc { font-size:clamp(18px,1.041667rem,1.041667rem); }
 .shareholder-item .title { font-size:clamp(18px,1.041667rem,1.041667rem); }
 }
+
+/* FAQ answers must follow the original desktop scale as well. */
+.biomax-classic-home .home-10-item .desc { font-size:18px; line-height:1.6; }
+@media(min-width:768px) {
+ .biomax-classic-home .home-10-item .image { aspect-ratio:400/620; }
+}
+@media(min-width:1200px) {
+ .biomax-classic-home .home-10-item .desc { font-size:clamp(18px,1.041667rem,1.041667rem); line-height:1.6; }
+ .biomax-classic-home .home-10-item .caption { padding:1.25rem; }
+}
+@media(max-width:767px) {
+ .biomax-classic-home .home-10-item .desc { font-size:17px; }
+}
