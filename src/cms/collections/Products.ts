@@ -11,7 +11,10 @@ export const Products: CollectionConfig = {
   hooks: {
     beforeValidate: [
       ({ data }) => {
-        if (data) data.name = [data.line1, data.line2].filter(Boolean).join(" ");
+        if (data) {
+          data.name = [data.line1, data.line2].filter(Boolean).join(" ");
+          if (/biomax/i.test(`${data.line1 ?? ""} ${data.slug ?? ""}`)) data.brand = "biomax";
+        }
         return data;
       },
     ],
@@ -32,6 +35,7 @@ export const Products: CollectionConfig = {
       label: "Nhãn hiệu",
       defaultValue: "phan-bon-mien-nam",
       options: [
+        { label: "Biomax", value: "biomax" },
         { label: "Phân Bón Miền Nam", value: "phan-bon-mien-nam" },
         { label: "Phân Bón Con Én Đỏ", value: "phan-bon-con-en-do" },
         { label: "Supe Lân Long Thành", value: "supe-lan-long-thanh" },

@@ -29,7 +29,7 @@ export default buildConfig({
   admin: {
     user: Users.slug,
     importMap: { baseDir: path.resolve(dirname) },
-    meta: { titleSuffix: " — Phân Bón Miền Nam CMS" },
+    meta: { titleSuffix: " — Biomax CMS" },
   },
   collections: [Users, Media, Products, ProductCategories, News, ContactMessages, Subscribers],
   globals: [SiteSettings, Header, Footer, HomePage, ProductsPage, FarmersPage, ContactPage],

@@ -22,7 +22,7 @@ export default function Footer({ data: f, header }: { data: Site["footer"]; head
           <div className="footer-address" data-reveal>
             {logo && (
               <div className="image">
-                <Image src={logo} alt={f.companyName} fill sizes="100px" />
+                <Image src={logo} alt={f.companyName} fill sizes="180px" />
               </div>
             )}
             <div className="caption">

@@ -6,7 +6,7 @@ export default function NotFound() {
     <Shell>
       <section className="empty-page">
         <div className="container">
-          <p className="eyebrow">Phân Bón Miền Nam</p>
+          <p className="eyebrow">Biomax</p>
           <h1 className="site-title">Trang đang được cập nhật</h1>
           <p className="site-desc">Nội dung này chưa có hoặc đường dẫn không đúng. Bạn có thể quay lại trang chủ hoặc xem danh sách sản phẩm.</p>
           <div className="actions">

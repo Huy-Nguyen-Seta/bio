@@ -18,8 +18,8 @@ export default function Header({ data }: { data: HeaderData }) {
   const [sub, setSub] = useState<number | null>(null);
   const pathname = usePathname();
   const isActive = (href: string) => {
-    const h = href.replace(/\/$/, "") || "/";
-    return h !== "/" && h !== "#" && (pathname === h || pathname.startsWith(h + "/"));
+    const h = link(href).replace(/\/$/, "") || "/";
+    return h === "/" ? pathname === "/" : h !== "#" && (pathname === h || pathname.startsWith(h + "/"));
   };
 
   useEffect(() => {
@@ -43,8 +43,8 @@ export default function Header({ data }: { data: HeaderData }) {
         </div>
         <div className="header-wrap container-fluid">
           <div className="header-logo">
-            <Link href="/" aria-label="Phân Bón Miền Nam">
-              {h.logo && <Image src={h.logo} alt="Phân Bón Miền Nam" width={432} height={424} priority />}
+            <Link href="/" aria-label="Biomax — Trang chủ">
+              {h.logo && <Image src={h.logo} alt="Biomax" width={432} height={144} sizes="(min-width: 1200px) 240px, 160px" priority />}
             </Link>
           </div>
           <div className="header-group-logo is-left">

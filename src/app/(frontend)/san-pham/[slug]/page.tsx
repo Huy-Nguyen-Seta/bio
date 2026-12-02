@@ -13,7 +13,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const p = await getProduct((await props.params).slug);
-  return p ? { title: `${p.title} | Phân Bón Miền Nam`, openGraph: p.image ? { images: [p.image] } : undefined } : {};
+  return p ? { title: `${p.title} | Biomax`, openGraph: p.image ? { images: [p.image] } : undefined } : {};
 }
 
 const pick = (lines: { kind: string; items: { label: string; href?: string }[] }[], kind: string) => lines.filter((l) => l.kind === kind).flatMap((l) => l.items.map((i) => i.label));

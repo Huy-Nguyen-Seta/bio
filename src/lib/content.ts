@@ -200,6 +200,7 @@ export type Cat = { id: string; label: string; path: string; children: Cat[] };
 export type CatalogProduct = CardProduct & { slug: string; cats: string[]; brand: string; main: boolean };
 
 export const BRANDS = [
+  { id: "biomax", label: "Biomax" },
   { id: "phan-bon-mien-nam", label: "Phân Bón Miền Nam" },
   { id: "phan-bon-con-en-do", label: "Phân Bón Con Én Đỏ" },
   { id: "supe-lan-long-thanh", label: "Supe Lân Long Thành" },
@@ -248,7 +249,8 @@ export const getCatalog = cache(async (): Promise<CatalogProduct[]> => {
   return (docs as Doc[]).map((p) => {
     const slugs = new Set<string>();
     for (const c of relList(p.categories)) for (const s of cats.ancestors.get(c.slug) ?? [c.slug]) slugs.add(s);
-    return { ...cardProduct(p), slug: p.slug as string, cats: [...slugs], brand: (p.brand as string) || "khac", main: p.inMainList !== false };
+    const brand = /biomax/i.test(`${p.line1 ?? ""} ${p.slug ?? ""}`) ? "biomax" : (p.brand as string) || "khac";
+    return { ...cardProduct(p), slug: p.slug as string, cats: [...slugs], brand, main: p.inMainList !== false };
   });
 });
 

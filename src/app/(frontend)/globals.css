@@ -39,7 +39,7 @@ body {
   overflow-x: hidden;
 }
 main {
-  font-size: clamp(10px, 0.8333rem, 0.8333rem);
+  font-size: 16px;
   padding-top: 76px;
 }
 @media (min-width: 1200px) {
@@ -4011,4 +4011,31 @@ a.qr-item:hover {
   background: #fff;
   color: #555;
   font-style: italic;
+}
+
+/* Biomax: readable contact text and sharper logos at every viewport. */
+.footer-address, .footer-menu a, .footer-bottom { font-size: 16px; line-height: 1.7; }
+.footer-address strong, .footer-title { font-size: 18px; }
+.footer-top .footer-address .image { width: 160px; height: 70px; flex: 0 0 160px; }
+.home-6-wrap .is-big .desc { font-size: 17px; line-height: 1.65; }
+.shareholder-item .title { font-size: 18px; line-height: 1.5; }
+@media (max-width: 767px) {
+  .footer-top .footer-address .image { width: 130px; flex-basis: 130px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media (max-width: 767px) {
+  .footer-top .footer-address { width: 100%; flex-wrap: wrap; padding-left: 0; border-left: 0; gap: 20px; }
+  .footer-top .footer-address .caption { flex: 1 1 220px; min-width: 0; }
+  .footer-address a { overflow-wrap: anywhere; }
+}
+
+.biomax-mobile-contact { display: none; }
+.facebook-letter { font: 700 26px/1 Arial, sans-serif; color: white; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  .cta-fixed, .chat-bubble { display: none; }
+  .biomax-mobile-contact { position: fixed; z-index: 100; bottom: 0; left: 0; right: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid #d5dfd2; box-shadow: 0 -3px 18px #173a2810; }
+  .biomax-mobile-contact a { display: flex; justify-content: center; align-items: center; gap: 8px; min-height: 46px; border-radius: 7px; background: #075c35; color: #fff; font-size: 15px; font-weight: 700; }
+  .biomax-mobile-contact a + a { background: #edf2e6; color: #075c35; }
 }
