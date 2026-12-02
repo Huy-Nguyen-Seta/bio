@@ -6,7 +6,17 @@ Nhánh chỉnh sửa: `codex/biomax-homepage-flow`. PR: https://github.com/Huy-N
 
 Bản thiết kế tại commit `6ac4b55` đã được triển khai lên https://biomax.vn và https://www.biomax.vn ngày 02/12/2026. Mã nguồn vẫn nằm trên nhánh PR, chưa merge vào main. Sau đó đã cập nhật bản sửa chữ `e2cbb99`. Thông tin triển khai và cách quay lui thực tế được ghi bên dưới.
 
-## Bản hiện tại — chữ trả lời trong thẻ giải đáp, 02/12/2026
+## Bản hiện tại — nội dung hai sản phẩm, 02/12/2026
+
+- Commit giao diện: `dec90df`, thư mục production `/opt/phanbon-web-release-dec90df`.
+- Cập nhật CMS sản phẩm 120 (Rầy Rệp), 121 (BL90): câu chuyện, điểm khác biệt, công dụng, thành phần, đối tượng, hướng dẫn, bảo quản, giá “Liên hệ tư vấn” và kênh liên hệ.
+- Giao diện chi tiết thay thông tin doanh nghiệp/nhà máy nguồn bằng Công ty TNHH Phân bón Biomax và tư vấn báo giá; chỉnh chữ mô tả/bảng hướng dẫn dễ đọc theo tỷ lệ gốc.
+- Bản nội dung trước/sau và cách khôi phục từng trường: [docs/product-content-2026-12-02](docs/product-content-2026-12-02/README.md).
+- Backup database trước cập nhật CMS: `/var/backups/biomax/product-content-20261202/payload-before.db`. Không khôi phục toàn bộ database chỉ để hoàn tác hai trang vì sẽ ảnh hưởng nội dung/khách hàng phát sinh sau đó.
+- Quay lui giao diện: đặt `WorkingDirectory=/opt/phanbon-web-release-480b2ae` trong `/etc/systemd/system/phanbon-web.service.d/biomax-release.conf`, sau đó `systemctl daemon-reload` và `systemctl restart phanbon-web`. Cấu hình trước sửa nằm ở file cùng đường dẫn thêm hậu tố `.before-dec90df`.
+- Quay lui giao diện không hoàn tác dữ liệu CMS; cần khôi phục các trường sản phẩm riêng từ bản before nếu muốn trả lại cả nội dung.
+
+## Bản trước — chữ trả lời trong thẻ giải đáp, 02/12/2026
 
 - Commit giao diện: `480b2ae`, thư mục production `/opt/phanbon-web-release-480b2ae`.
 - Tăng chữ trả lời trong bốn thẻ giải đáp: 20 px tại màn hình 1920 px, tối thiểu 18 px trên desktop/tablet và 17 px trên điện thoại; desktop co giãn theo cùng đơn vị rem của giao diện gốc.

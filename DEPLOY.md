@@ -1,4 +1,4 @@
-> Cập nhật 02/12/2026: bản production hiện chạy tại `/opt/phanbon-web-release-480b2ae` qua systemd drop-in. `/opt/phanbon-web` được giữ làm bản cũ và chứa file môi trường service. Xem mục “Bản đang chạy trên server” trong [README.md](README.md) trước khi cập nhật; các lệnh triển khai bên dưới là quy trình ban đầu.
+> Cập nhật 02/12/2026: bản production hiện chạy tại `/opt/phanbon-web-release-dec90df` qua systemd drop-in. `/opt/phanbon-web` được giữ làm bản cũ và chứa file môi trường service. Xem mục “Bản đang chạy trên server” trong [README.md](README.md) trước khi cập nhật; các lệnh triển khai bên dưới là quy trình ban đầu.
 
 # Deploy lên server (Ubuntu 24.04)
 
