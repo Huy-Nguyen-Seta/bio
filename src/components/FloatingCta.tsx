@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ArrowUpRight, ChevronUp, Mail, Phone } from "./Icons";
-import s from "./FloatingCta.module.css";
+import { Mail, Phone, ChevronUp, Zalo } from "./Icons";
 
 type Cta = {
   email: string;
@@ -11,90 +10,101 @@ type Cta = {
   chatHref: string;
   scanTitle: string;
 };
-const facebook = "https://www.facebook.com/biomax14";
 
 export default function FloatingCta({ data }: { data: Cta }) {
   const [top, setTop] = useState(false);
-  const phone = data.phone.replace(/[^\d+]/g, "");
+
   useEffect(() => {
-    const onScroll = () => {
-      const inView = (id: string) => {
-        const element = document.getElementById(id);
-        if (!element) return false;
-        const rect = element.getBoundingClientRect();
-        return rect.top < window.innerHeight && rect.bottom > 0;
-      };
-      setTop(
-        window.scrollY > 600 && !inView("biomax-intro") && !inView("tu-van"),
-      );
-    };
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    const on = () => setTop(window.scrollY > 600);
+    on();
+    window.addEventListener("scroll", on, { passive: true });
+    return () => window.removeEventListener("scroll", on);
   }, []);
+
   return (
     <>
-      {top && (
-        <aside className={s.dock} aria-label="Liên hệ nhanh Biomax">
-          <a className={s.call} href={`tel:${phone}`} aria-label="Gọi Biomax">
-            <span className={s.callIcon}>
-              <Phone width={20} height={20} />
-            </span>
-            <span>
-              Gọi Biomax
-              <small>
-                {phone === "0365164301" ? "0365 164 301" : data.phone}
-              </small>
-            </span>
+      <a
+        className="chat-bubble"
+        href={data.chatHref}
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Liên hệ Biomax"
+        title="Liên hệ Biomax"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.6"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-8l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z" />
+          <path d="M8.5 11h.01M12 11h.01M15.5 11h.01" strokeWidth="2.4" />
+        </svg>
+      </a>
+      <div className="cta-fixed">
+        <div className="cta-list">
+          <a
+            href={`mailto:${data.email}`}
+            style={{ ["--bg-color" as string]: "#ffcb04" }}
+            aria-label="Email"
+          >
+            <Mail />
           </a>
-          <div className={s.links}>
+          <a
+            href={`tel:${data.phone}`}
+            style={{ ["--bg-color" as string]: "#f5821f" }}
+            aria-label="Gọi điện"
+          >
+            <Phone />
+          </a>
+          {data.zalo && (
             <a
-              href={facebook}
+              href={data.zalo}
               target="_blank"
               rel="noreferrer"
-              aria-label="Nhắn Facebook Biomax"
+              style={{ ["--bg-color" as string]: "#00a650" }}
+              aria-label="Zalo"
             >
-              Nhắn Facebook
-              <ArrowUpRight width={16} height={16} />
+              <Zalo />
             </a>
-            {data.email && (
-              <a
-                className={s.email}
-                href={`mailto:${data.email}`}
-                aria-label="Gửi email Biomax"
-              >
-                <Mail width={19} height={19} />
-              </a>
-            )}
-          </div>
-        </aside>
-      )}
-      {top && (
+          )}
+          <a
+            href="https://www.facebook.com/biomax14"
+            target="_blank"
+            rel="noreferrer"
+            style={{ ["--bg-color" as string]: "#1877f2" }}
+            aria-label="Facebook Biomax"
+          >
+            <span className="facebook-letter" aria-hidden="true">
+              f
+            </span>
+          </a>
+        </div>
         <button
           type="button"
-          className={s.toTop}
+          className={`back-to-top${top ? " active" : ""}`}
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           aria-label="Lên đầu trang"
-          onClick={() =>
-            window.scrollTo({
-              top: 0,
-              behavior: window.matchMedia("(prefers-reduced-motion: reduce)")
-                .matches
-                ? "auto"
-                : "smooth",
-            })
-          }
         >
-          <ChevronUp width={19} height={19} />
+          <span className="ic">
+            <ChevronUp />
+          </span>
         </button>
-      )}
-      <div className={s.mobile} aria-label="Liên hệ nhanh trên điện thoại">
-        <a href={`tel:${phone}`}>
+      </div>
+
+      <div className="biomax-mobile-contact" aria-label="Liên hệ nhanh Biomax">
+        <a href={`tel:${data.phone}`}>
           <Phone width={18} height={18} />
           Gọi Biomax
         </a>
-        <a href={facebook} target="_blank" rel="noreferrer">
-          Nhắn Facebook
-          <ArrowUpRight width={17} height={17} />
+        <a
+          href="https://www.facebook.com/biomax14"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Nhắn Facebook ↗
         </a>
       </div>
     </>

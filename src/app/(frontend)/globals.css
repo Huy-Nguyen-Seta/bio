@@ -4040,10 +4040,87 @@ a.qr-item:hover {
   .biomax-mobile-contact a + a { background: #edf2e6; color: #075c35; }
 }
 
-/* Compact Biomax header replaces the clone navigation. */
-main { padding-top:88px; }
-html { scroll-padding-top:100px; }
-@media(max-width:1099px) { main { padding-top:76px; } html { scroll-padding-top:88px; } }
+/* Biomax retains the original website's green/yellow, photography and glass panels. */
+.biomax-classic-home section[id] { scroll-margin-top:100px; }
+.biomax-classic-home .home-3-list { max-width:1100px; margin-inline:auto; gap:24px; }
+.biomax-classic-home .home-3-list> * { width:calc(50% - 12px); }
+.biomax-classic-home .home-3-item .image { aspect-ratio:520/300; }
+.biomax-classic-home .home-3-item .caption { padding:28px; }
+.biomax-classic-home .home-3-item .title { font-size:26px; line-height:1.3; }
+.biomax-classic-home .home-3-item .link { font-size:16px; }
+.biomax-classic-home .home-8-item .image img { object-fit:contain; background:#fff; }
+.biomax-classic-home .site-desc { font-size:18px; line-height:1.65; }
+.biomax-classic-home .home-9-item .title { font-size:22px; line-height:1.4; }
+.biomax-classic-home .home-10-item:focus-within .toggle { grid-template-rows:1fr; opacity:1; }
+.biomax-classic-home .home-10-item:focus-visible { outline:3px solid var(--c-green); outline-offset:4px; }
+.classic-product-story { background:#f4faf1; border-bottom:1px solid #e4efdf; }
+.classic-product-story.is-reverse { background:#fff; }
+.classic-story-grid { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:70px; align-items:center; }
+.classic-story-gallery { position:relative; background:linear-gradient(145deg,#e7f5df,#fff9db); border-top-left-radius:70px; border-bottom-right-radius:70px; overflow:hidden; padding:24px 24px 0; }
+.classic-bottle { position:relative; height:520px; }
+.classic-bottle img { object-fit:contain; padding:10px 35px 24px; }
+.classic-image-note { display:block; text-align:center; font-size:12px; margin-bottom:18px; color:#607159; }
+.classic-product-name { display:flex; justify-content:space-between; align-items:center; gap:24px; margin-inline:-24px; padding:20px 30px; background:var(--c-green); color:#fff; }
+.classic-product-name>span { font-size:13px; font-weight:800; letter-spacing:.08em; }
+.classic-product-name>strong { font-size:20px; line-height:1.4; }
+.is-reverse .classic-story-gallery { grid-column:2; grid-row:1; background:linear-gradient(145deg,#fdf5d9,#eff7e7); }
+.is-reverse .classic-product-name { background:#ffcb04; color:#173d20; }
+.classic-story-copy .eyebrow { color:var(--c-green); font-size:17px; }
+.classic-story-copy .site-title { font-size:clamp(30px,3.1vw,46px); line-height:1.2; text-transform:uppercase; color:#242e24; }
+.classic-story-copy .site-desc { margin:22px 0 0; }
+.classic-product-points { list-style:none; padding:0; margin:28px 0; display:grid; gap:15px; font-size:18px; line-height:1.6; }
+.classic-product-points li { display:flex; gap:12px; align-items:baseline; }
+.classic-product-points li>span { color:var(--c-green); font-size:20px; font-weight:800; }
+.classic-composition { border-block:1px solid #cbdcc4; padding:16px 0; }
+.classic-composition summary { cursor:pointer; font-size:17px; font-weight:700; color:#216237; }
+.classic-composition dl { margin:18px 0 0; }
+.classic-composition dl>div { display:flex; justify-content:space-between; gap:16px; padding:8px 0; border-bottom:1px dashed #d1dfca; font-size:16px; }
+.classic-composition dd { white-space:nowrap; font-weight:700; }
+.classic-product-actions { display:flex; align-items:center; flex-wrap:wrap; gap:22px; margin-top:28px; }
+.classic-product-actions .btn-solid { font-size:17px; gap:15px; min-height:50px; }
+.classic-consult-link { color:var(--c-green); font-weight:700; font-size:17px; text-decoration:underline; text-underline-offset:5px; }
+.classic-product-actions a:focus-visible,.classic-composition summary:focus-visible { outline:3px solid #f6bd0a; outline-offset:4px; }
+@media(max-width:1199px) {
+ .classic-story-grid { gap:35px; }
+ .classic-bottle { height:460px; }
+ .classic-story-copy .site-title { font-size:32px; }
+ .biomax-classic-home .home-9-item .title { font-size:19px; }
+}
+@media(max-width:767px) {
+ .biomax-classic-home section[id] { scroll-margin-top:80px; }
+ .biomax-classic-home .home-3-list { gap:16px; }
+ .biomax-classic-home .home-3-list> * { width:100%; }
+ .biomax-classic-home .home-3-item .image { aspect-ratio:390/230; }
+ .biomax-classic-home .home-3-item .title { font-size:24px; }
+ .biomax-classic-home .site-desc { font-size:17px; }
+ .classic-story-grid { grid-template-columns:1fr; gap:30px; }
+ .is-reverse .classic-story-gallery { grid-column:auto; grid-row:auto; }
+ .classic-story-gallery { border-top-left-radius:45px; border-bottom-right-radius:45px; }
+ .classic-bottle { height:410px; }
+ .classic-bottle img { padding-inline:28px; }
+ .classic-product-name { gap:14px; padding:18px 23px; }
+ .classic-product-name>strong { font-size:18px; }
+ .classic-story-copy .site-title { font-size:30px; }
+ .classic-product-points { font-size:16px; }
+ .classic-product-actions { align-items:flex-start; flex-direction:column; }
+ .biomax-classic-home .home-10-list { grid-template-columns:1fr; gap:20px; }
+ .biomax-classic-home .home-10-item .image { aspect-ratio:390/440; }
+ .biomax-classic-home .home-10-item .toggle { grid-template-rows:1fr; opacity:1; }
+ .biomax-classic-home .home-10-item .title { font-size:23px; }
+ .biomax-classic-home .home-10-item .desc { font-size:16px; line-height:1.6; }
+ .biomax-classic-home .home-11-item .address { font-size:16px; line-height:1.6; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .biomax-classic-home [data-reveal] { opacity:1; transform:none; transition:none; }
+ .biomax-classic-home .item-hover img { transition:none; }
+}
 
-/* Footer follows the forest-green Biomax palette. */
-.site-footer { background:#0b3427; color:#e8eee2; }
+.classic-menu-close { position:absolute; top:22px; right:22px; width:38px; height:38px; display:grid; place-items:center; border:1px solid #d9e5d4; background:#fff; color:#008845; border-radius:50%; cursor:pointer; }
+@media(max-width:767px) { .footer-top .footer-address { width:100%; flex-wrap:wrap; padding-left:0; border-left:0; gap:20px; } .footer-top .footer-address .caption { flex:1 1 220px; min-width:0; } .footer-address a { overflow-wrap:anywhere; } }
+
+.biomax-classic-home .home-10-item:hover::after, .biomax-classic-home .home-10-item:focus-within::after { opacity:1; background:linear-gradient(180deg,#00000005,#000b); }
+@media(max-width:767px) { .biomax-classic-home .home-10-item::after { background:linear-gradient(180deg,#00000010,#000c); } }
+
+@media(max-width:767px) { .biomax-classic-home .home-banner .image { aspect-ratio:16/9; } }
+
+.classic-product-story { overflow:hidden; }

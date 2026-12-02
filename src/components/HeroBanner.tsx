@@ -21,31 +21,49 @@ export default function HeroBanner({ slides }: { slides: Slide[] }) {
         speed={1000}
         loop={multi}
         autoplay={multi ? { delay: 6000, disableOnInteraction: false } : false}
-        navigation={{ nextEl: ".banner-nav .next", prevEl: ".banner-nav .prev" }}
+        navigation={{
+          nextEl: ".banner-nav .next",
+          prevEl: ".banner-nav .prev",
+        }}
         pagination={{ el: ".banner-pagination", clickable: true }}
       >
         {slides.map((s, i) => (
           <SwiperSlide key={i}>
             <div className="image">
-              {s.image && <Image src={s.image} alt={s.alt} fill priority={i === 0} sizes="100vw" />}
+              {s.image && (
+                <Image
+                  src={s.image}
+                  alt={s.alt}
+                  fill
+                  priority={i === 0}
+                  sizes="100vw"
+                />
+              )}
             </div>
           </SwiperSlide>
         ))}
       </Swiper>
-      <div className="banner-nav">
-        <button className="nav-btn is-white prev" aria-label="Trước">
-          <ChevronLeft />
-        </button>
-        <button className="nav-btn is-white next" aria-label="Sau">
-          <ChevronRight />
-        </button>
-      </div>
+      {multi && (
+        <div className="banner-nav">
+          <button className="nav-btn is-white prev" aria-label="Trước">
+            <ChevronLeft />
+          </button>
+          <button className="nav-btn is-white next" aria-label="Sau">
+            <ChevronRight />
+          </button>
+        </div>
+      )}
       {multi && <div className="banner-pagination" />}
       <a className="next-section" href="#about" aria-label="Cuộn xuống">
         {[0, 1, 2].map((i) => (
           <span key={i}>
             <svg width="34" height="14" viewBox="0 0 34 14" fill="none">
-              <path d="M1 1.00006L16.625 11.9376L32.25 1.00006" stroke="white" strokeWidth={1 + i * 0.5} strokeLinecap="round" />
+              <path
+                d="M1 1.00006L16.625 11.9376L32.25 1.00006"
+                stroke="white"
+                strokeWidth={1 + i * 0.5}
+                strokeLinecap="round"
+              />
             </svg>
           </span>
         ))}

@@ -1,45 +1,30 @@
-# Trang chủ Biomax
+# Trang chủ Biomax — giữ phong cách website gốc
 
-## Hành trình nội dung
+## Giao diện
 
-Một ảnh mở đầu giữ bố cục gốc → chọn nhu cầu → BL90 → Rầy Rệp → nhóm cây → xem nhãn → Biomax đồng hành → câu hỏi thường gặp → tư vấn miễn phí.
+Trang chủ dùng lại các component và CSS gốc: HeroBanner toàn chiều ngang; About dạng ảnh ghép; Services dạng thẻ ảnh hover; Shareholders nền xanh với thẻ nhãn xanh/vàng/cam; Sustain nền ảnh toàn chiều ngang và bốn ô kính; Why dạng thẻ ảnh; Factories dạng banner liên hệ. Header và cụm liên hệ dùng lại hình thức gốc. Không dùng hệ thẻ tối giản/nền kem/pill của bản thiết kế thử trước.
 
-`BiomaxHome` thay bộ section của giao diện clone. Không render các khối số đếm, logo riêng hoặc cột tin rỗng. Không dùng ảnh banner chứa chữ để thay cho nội dung HTML. Các bảng thành phần và câu hỏi dùng `details/summary`, sử dụng được bằng bàn phím và trên điện thoại.
+Giữ các sửa lỗi cần thiết: chữ mô tả và liên hệ dễ đọc, logo đúng Biomax, không render section khi mảng dữ liệu trống, không hiển thị bộ điều khiển slider một ảnh, và không dẫn tới link Zalo trống hoặc giao diện QR rỗng. Thẻ thông tin đọc được khi focus bàn phím và hiện nội dung trên mobile.
 
-Ảnh banner đầu tiên, nhãn, ảnh doanh nghiệp, câu hỏi và đoạn mô tả sản phẩm tiếp tục đọc từ CMS. Hai sản phẩm được lấy từ danh mục thực tế, không phụ thuộc danh sách `featuredProducts` đang trống. Các USP mặc định trong component dựa trên nội dung nhãn đã đối chiếu; không có tuyên bố ổn định pH đất hoặc hiệu quả vượt trội chưa được chứng minh.
+## Flow
 
-## Dữ liệu đang dùng
+Banner → giới thiệu ảnh ghép → chọn nhu cầu → BL90 → Rầy Rệp → nhãn/bảng cây trồng → sứ mệnh/đồng hành → giải đáp → tư vấn miễn phí.
 
-- `home-page.banner[0]`: ảnh mở đầu.
-- Sản phẩm `phan-bon-bl90-biomax` và `vua-diet-ray-rep-biomax`: ảnh chai, đường dẫn, bảng thành phần.
-- `home-page.fieldBig`: đoạn giới thiệu BL90; `fieldList`: đoạn giới thiệu Rầy Rệp.
-- `home-page.shareholders.cards`: ảnh nhãn và bảng tham khảo; mở ảnh đầy đủ trong tab mới.
-- `home-page.about.imgMain`, `sustain`: ảnh minh họa và nội dung về doanh nghiệp.
-- `home-page.why.items`: câu hỏi và câu trả lời.
-- `site-settings`: số điện thoại, email, logo. Facebook dùng kênh đã xác nhận `facebook.com/biomax14`.
+ClassicProductStories bổ sung hai khối sản phẩm cùng ngôn ngữ xanh/vàng và hệ chữ gốc. Nội dung, ảnh chai, bảng thành phần và đường dẫn lấy từ CMS; USP mặc định bám thông tin nhãn đã đối chiếu. Không có tuyên bố ổn định pH đất hoặc vượt trội chưa được chứng minh.
 
-Các tên field cũ được giữ để không làm mất nội dung đã nhập. Không cần seed lại CMS.
+## Dữ liệu
 
-## Kiểm tra
+- home-page.banner: banner; about: nội dung và ảnh ghép; services: hai nhu cầu.
+- Sản phẩm phan-bon-bl90-biomax và vua-diet-ray-rep-biomax: ảnh, đường dẫn và bảng thành phần.
+- fieldBig/fieldList: đoạn mô tả BL90/Rầy Rệp.
+- shareholders: ảnh nhãn và bảng tham khảo; sustain: nền ảnh, sứ mệnh và bốn ô kính.
+- why: thẻ giải đáp; factories: banner và thông tin tư vấn.
+- site-settings/header/footer: nhận diện, menu và thông tin liên hệ.
 
-- ESLint, TypeScript và `npm run build`.
-- Trình duyệt ở 1440, 768, 390 và 360 px: không tràn ngang; ảnh tải được; một H1; các anchor cuộn đến đúng khối.
-- Mở bảng thành phần BL90 và câu hỏi thường gặp bằng thao tác click/chạm.
-- Kiểm tra trang chi tiết hai sản phẩm và danh sách sản phẩm trả 200 với bản sao dữ liệu công khai hiện tại.
-- Bộ lọc chỉ hiện nhãn có sản phẩm; dữ liệu Biomax cũ mang brand `khac` được nhận diện đúng mà không sửa hàng loạt dữ liệu.
-- Điện thoại dùng thanh gọi/Facebook cuối màn hình, không có nút nổi che nội dung. Bỏ giao diện truy xuất QR rỗng và liên kết Zalo trống của bản clone.
+Không đổi tên field hoặc seed lại CMS. Các tên tab cũ đã được sửa cho dễ nhận biết.
 
-## Triển khai
+## Kiểm tra và triển khai
 
-Giữ nguyên cơ sở dữ liệu, thư mục media và cấu hình môi trường hiện có. Không chạy `seed` hoặc `SEED_FORCE`. Bản thay đổi này không thêm bảng hay cột; repository đã có migration `20261201_100758_product_article_details` cho chức năng bài viết/chi tiết sản phẩm. Nếu môi trường production chưa áp dụng migration đó, cần áp dụng trước khi khởi động bản mã nguồn mới.
+Kiểm tra ESLint, TypeScript, production build và trình duyệt ở 1440/768/390/360 px: ảnh tải đủ, không tràn ngang, H1 duy nhất, khối rỗng không xuất hiện, anchor và bảng thành phần hoạt động; menu mobile đóng bằng Escape, giữ focus và trả focus. Kiểm tra các trang sản phẩm trả 200 với bản sao dữ liệu công khai hiện tại.
 
-Bản thử local sử dụng bản sao dữ liệu công khai, không truy cập database production. Việc merge/deploy là bước riêng sau khi duyệt nhánh.
-
-
-## Hoàn thiện diện mạo
-
-Menu đầu trang dùng module riêng: logo đúng tỷ lệ, điều hướng nền sáng, trạng thái trang hiện tại dạng pill và CTA tư vấn. Bỏ thanh ngôn ngữ/biểu tượng của mẫu clone. Menu mobile có Escape, giữ focus trong hộp thoại và trả focus về nút mở khi đóng; ô tìm kiếm dẫn tới kết quả sản phẩm.
-
-Diện mạo dùng xanh rừng, nền kem và điểm nhấn vàng nhẹ. Banner mở đầu giữ nguyên ảnh nhưng đặt trong khung bo góc; các khối sản phẩm/nhãn có kích thước và khoảng cách thống nhất. Phần doanh nghiệp tách ảnh đất lớn và nội dung nền xanh đậm, không dùng nhiều ô kính đè lên ảnh.
-
-Cụm gọi/Facebook/email trên desktop được thu gọn và tự ẩn khi hero hoặc khu vực tư vấn chính ở trong màn hình. Điện thoại dùng hai nút liên hệ dưới cùng. Đã kiểm tra tìm kiếm BL90, điều hướng, focus của menu mobile và vị trí cụm liên hệ bên cạnh bộ kiểm tra giao diện 1440/768/390/360 px.
+Giữ database/media/env production, không chạy seed hoặc SEED_FORCE. Bản thay đổi này không thêm bảng/cột. Repository đã có migration 20261201_100758_product_article_details; cần áp dụng migration đó nếu production chưa có chức năng chi tiết sản phẩm/bài viết. Bản local dùng dữ liệu công khai sao chép, không ghi database production. Merge/deploy là bước riêng.
