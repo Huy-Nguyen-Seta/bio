@@ -637,3 +637,407 @@
     transform: none;
   }
 }
+
+/* Biomax visual system: forest green, warm ivory, quiet gold accents. */
+.home {
+  --green: #0a5839;
+  --ink: #173e2c;
+  --soft: #f5f5ec;
+  background: #fcfcf8;
+}
+.hero {
+  background: #f8f8ef;
+  padding-top: 20px;
+  border-bottom: 1px solid #e6e9dc;
+}
+.heroImage {
+  width: calc(100% - 40px);
+  max-width: 1600px;
+  margin: auto;
+  border-radius: 22px;
+  box-shadow: 0 14px 42px #173f2110;
+}
+.heroIntro {
+  gap: 70px;
+  padding-block: 48px 58px;
+}
+.heroIntro h1 {
+  letter-spacing: -0.045em;
+}
+.button {
+  border-radius: 30px;
+  padding-inline: 25px;
+  box-shadow: 0 5px 12px #0a583908;
+}
+.secondary {
+  box-shadow: none;
+  border-color: #aebfa7;
+}
+.need {
+  position: relative;
+  border-radius: 22px;
+  padding: 34px;
+  background: #fff;
+  border-color: #dfe6d8;
+  box-shadow: 0 8px 30px #173c2310;
+}
+.need:hover {
+  transform: translateY(-3px);
+  background: #fff;
+  border-color: #91ae83;
+}
+.needNumber {
+  width: 35px;
+  height: 35px;
+  flex: 0 0 35px;
+  border: 0;
+  background: #f5f0dd;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #827244;
+  font-size: 12px;
+  font-weight: 750;
+}
+.need h3 {
+  max-width: 410px;
+}
+.product {
+  gap: 60px;
+  padding: 36px;
+  border: 1px solid #e2e7dc;
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 12px 48px #163c2010;
+  grid-template-columns: 350px minmax(0, 1fr);
+}
+.reverse {
+  grid-template-columns: minmax(0, 1fr) 350px;
+}
+.bottle {
+  background: radial-gradient(ellipse at 50% 35%, #fff8df, #eef2e5 70%);
+  min-height: 560px;
+  border-radius: 20px;
+  box-shadow: inset 0 0 0 1px #e8ecdf;
+}
+.bottle img {
+  padding: 34px 25px 48px;
+}
+.productCopy h2 {
+  font-size: clamp(28px, 2.8vw, 38px);
+}
+.benefits li > span {
+  width: 21px;
+  height: 21px;
+  line-height: 21px;
+  border-radius: 50%;
+  background: #edf3e5;
+  text-align: center;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+.composition {
+  border: 1px solid #e1e8d9;
+  border-radius: 12px;
+  padding: 17px 18px;
+  background: #f9faf5;
+}
+.cropMain,
+.cropAside {
+  border-radius: 22px;
+  padding: 34px;
+}
+.cropAside {
+  background: #e9efdf;
+  border-color: #d3ddc5;
+}
+.cropGroups span {
+  background: #f1f4e9;
+  border: 1px solid #dde6d4;
+  border-radius: 25px;
+}
+.labelCard {
+  background: white;
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: 0 6px 30px #163c2008;
+}
+.labelCard > div {
+  background: #f7f7ef;
+  border-radius: 14px;
+}
+.labelCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 32px #163c2014;
+}
+.company {
+  background: #f5f5ec;
+}
+.companyGrid {
+  position: relative;
+  isolation: isolate;
+  background: #0d3528;
+  color: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 0;
+  align-items: stretch;
+}
+.companyPhoto {
+  height: 100%;
+  min-height: 620px;
+  border-radius: 0;
+}
+.companyPhoto::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 35%, #092b21d9);
+  pointer-events: none;
+}
+.photoCaption {
+  position: absolute;
+  z-index: 1;
+  left: 34px;
+  right: 34px;
+  bottom: 38px;
+}
+.photoCaption span {
+  display: block;
+  color: #d5cdab;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  margin-bottom: 12px;
+}
+.photoCaption strong {
+  display: block;
+  max-width: 300px;
+  color: #fff;
+  font-size: 29px;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+.companyGrid > div:last-child {
+  padding: 46px 42px;
+}
+.company .eyebrow {
+  color: #c2ce9e;
+  font-size: 11px;
+}
+.company h2 {
+  font-size: clamp(29px, 2.7vw, 39px);
+}
+.company .lead {
+  color: #ccdbd1;
+  font-size: 16px;
+  line-height: 1.8;
+}
+.companySteps {
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 26px;
+  margin: 28px 0;
+}
+.companySteps li {
+  display: block;
+  padding: 15px 0 0;
+  border-top: 1px solid #456250;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e6ece0;
+}
+.companySteps span {
+  display: block;
+  color: #bfc59b;
+  font-size: 11px;
+  margin-bottom: 7px;
+  letter-spacing: 0.05em;
+}
+.company .textLink {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #5c7562;
+  padding: 12px 19px;
+  border-radius: 30px;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+}
+.company .textLink:hover {
+  background: #244e3c;
+}
+.faq details {
+  padding: 23px 20px;
+  border: 1px solid #e2e8da;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  background: #fff;
+}
+.faq details:first-child {
+  border-top: 1px solid #e2e8da;
+}
+.faq details[open] {
+  background: #f1f5e9;
+  border-color: #d8e1cc;
+}
+.faq summary {
+  font-size: 17px;
+}
+.consult {
+  background:
+    radial-gradient(ellipse at 0% 0%, #1d6944, transparent 60%), #0a382a;
+}
+.contactCard {
+  border: 1px solid #dce3cc;
+  background: #f7f7ec;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px #001f182b;
+  padding: 38px;
+}
+.consult .eyebrow {
+  color: #c2ce9e;
+}
+@media (max-width: 1000px) {
+  .product,
+  .reverse {
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 30px;
+    padding: 26px;
+  }
+  .companyGrid {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 0;
+  }
+  .companyGrid > div:last-child {
+    padding: 32px;
+  }
+  .companySteps {
+    gap: 16px;
+  }
+  .companyPhoto {
+    min-height: 600px;
+  }
+  .photoCaption {
+    left: 26px;
+    right: 26px;
+  }
+  .photoCaption strong {
+    font-size: 25px;
+  }
+}
+@media (max-width: 720px) {
+  .hero {
+    padding-top: 10px;
+  }
+  .heroImage {
+    width: calc(100% - 20px);
+    border-radius: 12px;
+  }
+  .heroIntro {
+    padding-block: 30px 34px;
+  }
+  .need {
+    padding: 25px 22px;
+    gap: 16px;
+    border-radius: 18px;
+  }
+  .needNumber {
+    width: 29px;
+    height: 29px;
+    flex-basis: 29px;
+  }
+  .need h3 {
+    font-size: 21px;
+  }
+  .product,
+  .reverse {
+    grid-template-columns: 1fr;
+    padding: 18px;
+    border-radius: 24px;
+    gap: 28px;
+  }
+  .productCopy {
+    padding: 0 5px 12px;
+  }
+  .bottle {
+    min-height: 390px;
+  }
+  .bottle img {
+    padding: 22px 30px 40px;
+  }
+  .productCopy h2 {
+    font-size: 27px;
+  }
+  .productCopy .lead {
+    font-size: 16px;
+  }
+  .benefits {
+    font-size: 15px;
+  }
+  .actions {
+    gap: 18px;
+  }
+  .composition {
+    padding: 14px;
+  }
+  .composition summary {
+    font-size: 15px;
+  }
+  .cropMain,
+  .cropAside {
+    padding: 25px;
+  }
+  .labelCard {
+    padding: 16px;
+    border-radius: 18px;
+  }
+  .companyGrid {
+    grid-template-columns: 1fr;
+    border-radius: 24px;
+  }
+  .companyPhoto {
+    height: 310px;
+    min-height: 310px;
+  }
+  .companyGrid > div:last-child {
+    padding: 30px 25px;
+  }
+  .company h2 {
+    font-size: 29px;
+  }
+  .photoCaption {
+    left: 25px;
+    right: 25px;
+    bottom: 28px;
+  }
+  .photoCaption strong {
+    font-size: 26px;
+  }
+  .companySteps {
+    gap: 18px;
+  }
+  .companySteps li {
+    font-size: 14px;
+  }
+  .faq details {
+    padding: 21px 17px;
+  }
+  .faqGrid {
+    gap: 20px;
+  }
+  .contactCard {
+    padding: 27px;
+    border-radius: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .need:hover,
+  .labelCard:hover {
+    transform: none;
+  }
+}
+
+.companySteps li {
+  font-size: 15px;
+}

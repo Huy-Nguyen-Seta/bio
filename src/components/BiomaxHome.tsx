@@ -136,7 +136,11 @@ export default function BiomaxHome({
   const questions = home.why.items.filter((q) => q.title && q.desc);
   return (
     <div className={s.home}>
-      <section className={s.hero} aria-labelledby="biomax-title">
+      <section
+        id="biomax-intro"
+        className={s.hero}
+        aria-labelledby="biomax-title"
+      >
         {hero?.image && (
           <div className={s.heroImage}>
             <Image
@@ -331,21 +335,26 @@ export default function BiomaxHome({
       {home.sustain.desc && (
         <section
           className={`${s.section} ${s.company}`}
+          id="ve-biomax"
           aria-labelledby="company-title"
         >
           <div className={`${s.wrap} ${s.companyGrid}`}>
             {home.about.imgMain && (
               <div className={s.companyPhoto}>
                 <Image
-                  src={home.about.imgMain}
+                  src={home.sustain.bg || home.about.imgMain}
                   alt="Ảnh minh họa chăm sóc cây trồng và đất"
                   fill
                   sizes="(min-width: 900px) 42vw, 100vw"
                 />
+                <div className={s.photoCaption}>
+                  <span>TỪ ĐẤT VÀ BỘ RỄ</span>
+                  <strong>Chăm cây bắt đầu từ sự thấu hiểu.</strong>
+                </div>
               </div>
             )}
             <div>
-              <p className={s.eyebrow}>Công ty TNHH Phân bón Biomax</p>
+              <p className={s.eyebrow}>Tinh thần Biomax / Cùng nhà nông</p>
               <h2 id="company-title">{home.sustain.title}</h2>
               <p className={s.lead}>{home.sustain.desc}</p>
               <ul className={s.companySteps}>

@@ -34,3 +34,12 @@ Các tên field cũ được giữ để không làm mất nội dung đã nhậ
 Giữ nguyên cơ sở dữ liệu, thư mục media và cấu hình môi trường hiện có. Không chạy `seed` hoặc `SEED_FORCE`. Bản thay đổi này không thêm bảng hay cột; repository đã có migration `20261201_100758_product_article_details` cho chức năng bài viết/chi tiết sản phẩm. Nếu môi trường production chưa áp dụng migration đó, cần áp dụng trước khi khởi động bản mã nguồn mới.
 
 Bản thử local sử dụng bản sao dữ liệu công khai, không truy cập database production. Việc merge/deploy là bước riêng sau khi duyệt nhánh.
+
+
+## Hoàn thiện diện mạo
+
+Menu đầu trang dùng module riêng: logo đúng tỷ lệ, điều hướng nền sáng, trạng thái trang hiện tại dạng pill và CTA tư vấn. Bỏ thanh ngôn ngữ/biểu tượng của mẫu clone. Menu mobile có Escape, giữ focus trong hộp thoại và trả focus về nút mở khi đóng; ô tìm kiếm dẫn tới kết quả sản phẩm.
+
+Diện mạo dùng xanh rừng, nền kem và điểm nhấn vàng nhẹ. Banner mở đầu giữ nguyên ảnh nhưng đặt trong khung bo góc; các khối sản phẩm/nhãn có kích thước và khoảng cách thống nhất. Phần doanh nghiệp tách ảnh đất lớn và nội dung nền xanh đậm, không dùng nhiều ô kính đè lên ảnh.
+
+Cụm gọi/Facebook/email trên desktop được thu gọn và tự ẩn khi hero hoặc khu vực tư vấn chính ở trong màn hình. Điện thoại dùng hai nút liên hệ dưới cùng. Đã kiểm tra tìm kiếm BL90, điều hướng, focus của menu mobile và vị trí cụm liên hệ bên cạnh bộ kiểm tra giao diện 1440/768/390/360 px.

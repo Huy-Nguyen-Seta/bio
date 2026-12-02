@@ -4039,3 +4039,11 @@ a.qr-item:hover {
   .biomax-mobile-contact a { display: flex; justify-content: center; align-items: center; gap: 8px; min-height: 46px; border-radius: 7px; background: #075c35; color: #fff; font-size: 15px; font-weight: 700; }
   .biomax-mobile-contact a + a { background: #edf2e6; color: #075c35; }
 }
+
+/* Compact Biomax header replaces the clone navigation. */
+main { padding-top:88px; }
+html { scroll-padding-top:100px; }
+@media(max-width:1099px) { main { padding-top:76px; } html { scroll-padding-top:88px; } }
+
+/* Footer follows the forest-green Biomax palette. */
+.site-footer { background:#0b3427; color:#e8eee2; }

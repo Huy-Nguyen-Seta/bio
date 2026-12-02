@@ -1,0 +1,126 @@
+.dock {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 100;
+  width: 194px;
+  border-radius: 19px;
+  background: #fff;
+  border: 1px solid #e0e8db;
+  box-shadow: 0 12px 44px #123a2420;
+  color: #153d2a;
+  font-size: 14px;
+  overflow: hidden;
+}
+.call {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #f7f9f1;
+  font-weight: 750;
+}
+.callIcon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #075c35;
+  color: #fff;
+  flex-shrink: 0;
+}
+.call small {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 3px;
+  color: #5f7564;
+}
+.links {
+  display: flex;
+  align-items: center;
+  padding: 10px 14px;
+  gap: 12px;
+  border-top: 1px solid #e2e9dd;
+}
+.links > a:first-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  font-size: 12px;
+  font-weight: 700;
+}
+.email {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-left: 1px solid #dbe4d6;
+  padding-left: 8px;
+}
+.dock a:hover {
+  color: #0b8a4d;
+}
+.toTop {
+  position: fixed;
+  right: 30px;
+  bottom: 164px;
+  z-index: 99;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid #d7e3d1;
+  border-radius: 50%;
+  background: #fffffff0;
+  color: #075c35;
+  cursor: pointer;
+  box-shadow: 0 4px 16px #123a2410;
+}
+.mobile {
+  display: none;
+}
+.dock a:focus-visible,
+.toTop:focus-visible,
+.mobile a:focus-visible {
+  outline: 3px solid #d8b84c;
+  outline-offset: -3px;
+}
+@media (max-width: 767px) {
+  .dock,
+  .toTop {
+    display: none;
+  }
+  .mobile {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: #fffffff5;
+    border-top: 1px solid #dfe7d7;
+    backdrop-filter: blur(16px);
+  }
+  .mobile a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    min-height: 46px;
+    border-radius: 30px;
+    background: #075c35;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .mobile a + a {
+    background: #eef3e6;
+    color: #075c35;
+  }
+}
