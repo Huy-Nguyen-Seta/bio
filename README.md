@@ -6,7 +6,15 @@ Nhánh chỉnh sửa: `codex/biomax-homepage-flow`. PR: https://github.com/Huy-N
 
 Bản thiết kế tại commit `6ac4b55` đã được triển khai lên https://biomax.vn và https://www.biomax.vn ngày 02/12/2026. Mã nguồn vẫn nằm trên nhánh PR, chưa merge vào main. Sau đó đã cập nhật bản sửa chữ `e2cbb99`. Thông tin triển khai và cách quay lui thực tế được ghi bên dưới.
 
-## Cập nhật CMS mới nhất — BL90 hỗ trợ từng cây, 02/12/2026
+## Cập nhật CMS mới nhất — ba ảnh trang chủ, giữ 02, 02/12/2026
+
+- Theo lựa chọn của người dùng, giữ ảnh trồng cây bên trái (media 249), ảnh hai tay nâng đất bên phải (251), số `02`, phần chữ và bố cục hiện có.
+- Chỉ thay about.imgGreenhouse=607 (đọt non), about.imgSpray=608 (minh họa rầy trên lúa), about.imgCard=609 (minh họa trao đổi tại vườn, tiếp tục phủ số 02 và mô tả bằng giao diện).
+- Ba ảnh dựng riêng bằng built-in image_gen theo bản xem trước, không có chai sản phẩm, chữ hoặc logo trong ảnh. File ảnh nguồn nằm trong public/images/biomax/about-20261202.
+- Quan hệ ảnh trước/sau, prompt set, metadata upload và cách hoàn tác: [docs/homepage-about-images-2026-12-02](docs/homepage-about-images-2026-12-02/README.md).
+- Đây là thay đổi CMS, không thay code đang chạy. Khi hoàn tác chỉ đổi lại ba trường ảnh theo before.json, không thay các mục homepage khác hoặc restore database.
+
+## Cập nhật trước — BL90 hỗ trợ từng cây, 02/12/2026
 
 - Viết lại đúng 72 bài của đợt sửa thông tin thương hiệu: 38 bài theo cây/giai đoạn, 34 bài theo chủ đề, dùng 22 hồ sơ cây và 12 hồ sơ chủ đề.
 - Đưa công dụng BL90 lên đầu: nhu cầu cụ thể → vai trò humic, Bacillus spp., NPK và trung vi lượng → giai đoạn → cách dùng theo nhóm → theo dõi → tư vấn. Bỏ đoạn giới thiệu chung lặp của bản trước; giữ kiến thức tham khảo phù hợp ở sau.

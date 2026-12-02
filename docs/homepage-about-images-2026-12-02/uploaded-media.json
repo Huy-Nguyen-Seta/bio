@@ -1,0 +1,23 @@
+[
+  {
+    "field": "imgGreenhouse",
+    "id": 607,
+    "url": "/api/media/file/about-new-shoot.png",
+    "filename": "about-new-shoot.png",
+    "alt": "Ảnh dựng minh họa đọt non và lá cây cà phê"
+  },
+  {
+    "field": "imgSpray",
+    "id": 608,
+    "url": "/api/media/file/about-rice-planthopper.png",
+    "filename": "about-rice-planthopper.png",
+    "alt": "Ảnh dựng minh họa rầy trên thân lúa"
+  },
+  {
+    "field": "imgCard",
+    "id": 609,
+    "url": "/api/media/file/about-orchard-consultation.png",
+    "filename": "about-orchard-consultation.png",
+    "alt": "Ảnh dựng minh họa người trồng và người tư vấn cùng quan sát cây tại vườn"
+  }
+]
