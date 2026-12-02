@@ -6,9 +6,18 @@ Nhánh chỉnh sửa: `codex/biomax-homepage-flow`. PR: https://github.com/Huy-N
 
 Bản thiết kế tại commit `6ac4b55` đã được triển khai lên https://biomax.vn và https://www.biomax.vn ngày 02/12/2026. Mã nguồn vẫn nằm trên nhánh PR, chưa merge vào main. Sau đó đã cập nhật bản sửa chữ `e2cbb99`. Thông tin triển khai và cách quay lui thực tế được ghi bên dưới.
 
-## Bản đang chạy trên server — sửa cỡ chữ 02/12/2026
+## Bản hiện tại — chữ trả lời trong thẻ giải đáp, 02/12/2026
 
-- Commit hiện tại: `e2cbb99` (kèm sửa bố cục `770a576`). Thư mục: `/opt/phanbon-web-release-e2cbb99-fresh`.
+- Commit giao diện: `480b2ae`, thư mục production `/opt/phanbon-web-release-480b2ae`.
+- Tăng chữ trả lời trong bốn thẻ giải đáp: 20 px tại màn hình 1920 px, tối thiểu 18 px trên desktop/tablet và 17 px trên điện thoại; desktop co giãn theo cùng đơn vị rem của giao diện gốc.
+- Tăng chiều cao thẻ và điều chỉnh khoảng đệm để phần trả lời lớn hơn không che/cắt tiêu đề hoặc nút khi hover/focus.
+- Build sạch trên server; giữ nguyên CMS, media và cấu hình môi trường.
+- Quay về bản trước lần sửa này: đặt `WorkingDirectory=/opt/phanbon-web-release-e2cbb99-fresh` trong `/etc/systemd/system/phanbon-web.service.d/biomax-release.conf`, sau đó `systemctl daemon-reload` và `systemctl restart phanbon-web`.
+- Drop-in trước thay đổi được lưu tại `/etc/systemd/system/phanbon-web.service.d/biomax-release.conf.before-480b2ae`.
+
+## Bản trước — sửa cỡ chữ sản phẩm 02/12/2026
+
+- Commit: `e2cbb99` (kèm sửa bố cục `770a576`). Thư mục: `/opt/phanbon-web-release-e2cbb99-fresh`.
 - Chữ và kích thước khối mới dùng cùng tỷ lệ `rem`/viewport với giao diện gốc trên desktop; chữ mô tả có ngưỡng tối thiểu để vẫn dễ đọc trên laptop. Tăng cỡ chữ tiêu đề, mô tả, điểm nổi bật và nút; đồng bộ kích thước ảnh chai và thẻ nhu cầu khi trình duyệt thu nhỏ trang.
 - Build sạch trên server (không sao chép `.next` cũ) đạt; cấu hình service chỉ chuyển `WorkingDirectory`, giữ nguyên database/media/env production.
 - Muốn quay về giao diện ngay trước lần sửa chữ: đặt `WorkingDirectory=/opt/phanbon-web-staging-6ac4b55` trong `/etc/systemd/system/phanbon-web.service.d/biomax-release.conf`, sau đó `systemctl daemon-reload` và `systemctl restart phanbon-web`.
