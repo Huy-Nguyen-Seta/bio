@@ -4185,3 +4185,23 @@ a.qr-item:hover {
 @media(max-width:767px) {
  .biomax-classic-home .home-10-item .desc { font-size:17px; }
 }
+
+/* Product detail copy follows the same readable scale as the homepage. */
+.pdt-facts dt, .pdt-facts dd, .pdt-packs h3 { font-size:17px; line-height:1.6; }
+.acc-head { font-size:19px; line-height:1.45; }
+.acc-body>ul { font-size:18px; line-height:1.7; }
+.acc-body>ul li+li { margin-top:.65em; }
+.usage-table { font-size:17px; line-height:1.65; }
+.usage-note, .pdt-card { font-size:17px; line-height:1.65; }
+.pdt-card li a { display:inline-flex; align-items:center; gap:.5em; overflow-wrap:anywhere; }
+@media(min-width:1200px) {
+ .pdt-facts dt, .pdt-facts dd, .pdt-packs h3 { font-size:clamp(16px,.9375rem,.9375rem); }
+ .acc-head { font-size:clamp(18px,1.145833rem,1.145833rem); }
+ .acc-body>ul { font-size:clamp(18px,1.041667rem,1.041667rem); }
+ .usage-table, .usage-note, .pdt-card { font-size:clamp(17px,.989583rem,.989583rem); }
+ .pdt-card h3 { font-size:clamp(20px,1.25rem,1.25rem); line-height:1.4; }
+}
+@media(max-width:767px) {
+ .acc-body>ul, .pdt-facts dt, .pdt-facts dd { font-size:17px; }
+ .usage-table { font-size:16px; }
+}

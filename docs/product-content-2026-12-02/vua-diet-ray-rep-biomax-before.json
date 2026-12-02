@@ -1,0 +1,42 @@
+{
+  "id": 120,
+  "name": "BIOMAX Vua Diệt Rầy Rệp",
+  "line1": "BIOMAX",
+  "line2": "Vua Diệt Rầy Rệp",
+  "slug": "vua-diet-ray-rep-biomax",
+  "image": 269,
+  "alt": "Vua Diệt Rầy Rệp Biomax",
+  "categories": [
+    17
+  ],
+  "brand": "khac",
+  "inMainList": true,
+  "sortOrder": -20,
+  "groupLabel": null,
+  "info": [],
+  "gallery": [],
+  "packs": [],
+  "accordions": [],
+  "usageTitle": "Hướng dẫn sử dụng",
+  "usageTable": [],
+  "usageNote": null,
+  "rows": [
+    {
+      "id": "6b0e7489b2d26d73c081b313",
+      "k": "Hoạt chất Thiamethoxam",
+      "v": "350 g/l"
+    },
+    {
+      "id": "6b0e7489b2d26d73c081b314",
+      "k": "Dạng sản phẩm",
+      "v": "SC"
+    },
+    {
+      "id": "6b0e7489b2d26d73c081b315",
+      "k": "Quy cách",
+      "v": "450 ml"
+    }
+  ],
+  "updatedAt": "2026-12-01T08:00:20.346Z",
+  "createdAt": "2026-12-01T07:02:12.182Z"
+}
