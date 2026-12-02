@@ -33,7 +33,7 @@ export default function Services({ home }: { home: Home }) {
                         src={s.image}
                         alt={s.title}
                         fill
-                        sizes="(min-width:1200px) 16vw, 45vw"
+                        sizes="(min-width:1200px) 29vw, (min-width:768px) 45vw, 95vw"
                       />
                     )}
                   </div>
