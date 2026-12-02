@@ -4,13 +4,21 @@ Cập nhật ngày 02/12/2026. Repository: https://github.com/Huy-Nguyen-Seta/bi
 
 Nhánh chỉnh sửa: `codex/biomax-homepage-flow`. PR: https://github.com/Huy-Nguyen-Seta/bio/pull/1
 
-Bản thiết kế tại commit `6ac4b55` đã được triển khai lên https://biomax.vn và https://www.biomax.vn ngày 02/12/2026. Mã nguồn vẫn nằm trên nhánh PR, chưa merge vào main. Thông tin triển khai và cách quay lui thực tế được ghi bên dưới.
+Bản thiết kế tại commit `6ac4b55` đã được triển khai lên https://biomax.vn và https://www.biomax.vn ngày 02/12/2026. Mã nguồn vẫn nằm trên nhánh PR, chưa merge vào main. Sau đó đã cập nhật bản sửa chữ `e2cbb99`. Thông tin triển khai và cách quay lui thực tế được ghi bên dưới.
 
-## Bản đang chạy trên server — 02/12/2026
+## Bản đang chạy trên server — sửa cỡ chữ 02/12/2026
+
+- Commit hiện tại: `e2cbb99` (kèm sửa bố cục `770a576`). Thư mục: `/opt/phanbon-web-release-e2cbb99`.
+- Chữ và kích thước khối mới dùng cùng tỷ lệ `rem`/viewport với giao diện gốc trên desktop; chữ mô tả có ngưỡng tối thiểu để vẫn dễ đọc trên laptop. Tăng cỡ chữ tiêu đề, mô tả, điểm nổi bật và nút; đồng bộ kích thước ảnh chai và thẻ nhu cầu khi trình duyệt thu nhỏ trang.
+- Build trên server đạt; cấu hình service chỉ chuyển `WorkingDirectory`, giữ nguyên database/media/env production.
+- Muốn quay về giao diện ngay trước lần sửa chữ: đặt `WorkingDirectory=/opt/phanbon-web-staging-6ac4b55` trong `/etc/systemd/system/phanbon-web.service.d/biomax-release.conf`, sau đó `systemctl daemon-reload` và `systemctl restart phanbon-web`.
+- Bản cấu hình trước sửa chữ được lưu tại `/etc/systemd/system/phanbon-web.service.d/biomax-release.conf.before-e2cbb99`.
+
+## Lần triển khai đầu tiên — 02/12/2026
 
 - Commit triển khai: `6ac4b55` (giao diện `812a25f` cùng README hướng dẫn).
 - Service: `phanbon-web`, cổng nội bộ `127.0.0.1:3010`.
-- Thư mục bản mới: `/opt/phanbon-web-staging-6ac4b55`. Đây hiện là thư mục production dù tên có chữ staging.
+- Thư mục bản mới: `/opt/phanbon-web-staging-6ac4b55`. Đây là bản trước khi sửa cỡ chữ, được giữ để quay lui.
 - Bản ứng dụng trước khi triển khai vẫn nằm ở `/opt/phanbon-web`.
 - Cấu hình chuyển phiên bản: `/etc/systemd/system/phanbon-web.service.d/biomax-release.conf`, chỉ ghi đè `WorkingDirectory`.
 - Cấu hình môi trường service vẫn dùng `/opt/phanbon-web/.env.production`; database và media tiếp tục dùng đường dẫn production hiện có. Không xóa thư mục ứng dụng cũ vì service còn dùng file môi trường ở đó.
